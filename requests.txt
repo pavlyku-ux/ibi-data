@@ -1,4 +1,19 @@
 # тикеры для разового разбора, по одному на строку
 ACN
-CHYM 
+CHYM
 OSCR
+XLP
+XLV
+XLK
+XLE
+XLC
+GLD
+WMT
+COST
+PG
+KO
+PM
+LLY
+AMGN
+GILD
+VRTX
