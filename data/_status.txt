@@ -22,104 +22,104 @@ AVGO_1h: OK, 2000 bars
 CEG: OK [twelvedata], 500 bars, last 2026-12-11
 CEG_1h: OK, 2000 bars
 CHKP: OK [twelvedata], 500 bars, last 2026-12-11
-CHKP_1h: OK, 2000 bars
-CHYM: OK [twelvedata], 378 bars, last 2026-12-11
+CHKP_1h: FAIL — HTTP Error 429: Too Many Requests
+CHYM: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 CHYM_1h: OK, 2000 bars
-CLX: OK [twelvedata], 500 bars, last 2026-12-11
-CLX_1h: OK, 2000 bars
-COIN: OK [twelvedata], 500 bars, last 2026-12-11
-COIN_1h: OK, 2000 bars
-COST: OK [twelvedata], 500 bars, last 2026-12-11
-COST_1h: OK, 2000 bars
+CLX: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+CLX_1h: FAIL — HTTP Error 429: Too Many Requests
+COIN: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+COIN_1h: FAIL — HTTP Error 429: Too Many Requests
+COST: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+COST_1h: FAIL — HTTP Error 429: Too Many Requests
 CRWD: OK [twelvedata], 500 bars, last 2026-12-11
-CRWD_1h: OK, 2000 bars
-DINO: OK [twelvedata], 500 bars, last 2026-12-11
-DINO_1h: OK, 2000 bars
-GE: OK [twelvedata], 500 bars, last 2026-12-11
-GE_1h: OK, 2000 bars
+CRWD_1h: FAIL — HTTP Error 429: Too Many Requests
+DINO: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+DINO_1h: FAIL — HTTP Error 429: Too Many Requests
+GE: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+GE_1h: FAIL — HTTP Error 429: Too Many Requests
 GEV: OK [twelvedata], 500 bars, last 2026-12-11
-GEV_1h: OK, 2000 bars
-GLD: OK [twelvedata], 500 bars, last 2026-12-11
-GLD_1h: OK, 2000 bars
-GOOG: OK [twelvedata], 500 bars, last 2026-12-11
-GOOG_1h: OK, 2000 bars
-HOOD: OK [twelvedata], 500 bars, last 2026-12-11
+GEV_1h: FAIL — HTTP Error 429: Too Many Requests
+GLD: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+GLD_1h: FAIL — HTTP Error 429: Too Many Requests
+GOOG: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+GOOG_1h: FAIL — HTTP Error 429: Too Many Requests
+HOOD: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 HOOD_1h: OK, 2000 bars
-HPQ: OK [twelvedata], 500 bars, last 2026-12-11
-HPQ_1h: OK, 2000 bars
-HUBS: OK [twelvedata], 500 bars, last 2026-12-11
-HUBS_1h: OK, 2000 bars
-IBB: OK [twelvedata], 500 bars, last 2026-12-11
+HPQ: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+HPQ_1h: FAIL — HTTP Error 429: Too Many Requests
+HUBS: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+HUBS_1h: FAIL — HTTP Error 429: Too Many Requests
+IBB: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 IBB_1h: OK, 2000 bars
-IGV: OK [twelvedata], 500 bars, last 2026-12-11
-IGV_1h: OK, 2000 bars
-INTC: OK [twelvedata], 500 bars, last 2026-12-11
-INTC_1h: OK, 2000 bars
-IONQ: OK [twelvedata], 500 bars, last 2026-12-11
+IGV: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+IGV_1h: FAIL — HTTP Error 429: Too Many Requests
+INTC: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+INTC_1h: FAIL — HTTP Error 429: Too Many Requests
+IONQ: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 IONQ_1h: OK, 2000 bars
-ISRG: OK [twelvedata], 500 bars, last 2026-12-11
-ISRG_1h: OK, 2000 bars
-IWM: OK [twelvedata], 500 bars, last 2026-12-11
-IWM_1h: OK, 2000 bars
-JNJ: OK [twelvedata], 500 bars, last 2026-12-11
-JNJ_1h: OK, 2000 bars
+ISRG: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+ISRG_1h: FAIL — HTTP Error 429: Too Many Requests
+IWM: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+IWM_1h: FAIL — HTTP Error 429: Too Many Requests
+JNJ: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+JNJ_1h: FAIL — HTTP Error 429: Too Many Requests
 LEN: OK [twelvedata], 500 bars, last 2026-12-11
-LEN_1h: OK, 2000 bars
-LOW: OK [twelvedata], 500 bars, last 2026-12-11
-LOW_1h: OK, 2000 bars
-LPG: OK [twelvedata], 500 bars, last 2026-12-11
-LPG_1h: OK, 2000 bars
+LEN_1h: FAIL — HTTP Error 429: Too Many Requests
+LOW: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+LOW_1h: FAIL — HTTP Error 429: Too Many Requests
+LPG: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+LPG_1h: FAIL — HTTP Error 429: Too Many Requests
 META: OK [twelvedata], 500 bars, last 2026-12-11
 META_1h: OK, 2000 bars
-MPC: OK [twelvedata], 500 bars, last 2026-12-11
-MPC_1h: OK, 2000 bars
-MRK: OK [twelvedata], 500 bars, last 2026-12-11
-MRK_1h: OK, 2000 bars
+MPC: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+MPC_1h: FAIL — HTTP Error 429: Too Many Requests
+MRK: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+MRK_1h: FAIL — HTTP Error 429: Too Many Requests
 MRNA: OK [twelvedata], 500 bars, last 2026-12-11
 MRNA_1h: OK, 2000 bars
-MU: OK [twelvedata], 500 bars, last 2026-12-11
-MU_1h: OK, 2000 bars
-NKE: OK [twelvedata], 500 bars, last 2026-12-11
-NKE_1h: OK, 2000 bars
-NVDA: OK [twelvedata], 500 bars, last 2026-12-11
+MU: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+MU_1h: FAIL — HTTP Error 429: Too Many Requests
+NKE: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+NKE_1h: FAIL — HTTP Error 429: Too Many Requests
+NVDA: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 NVDA_1h: OK, 2000 bars
-NVO: OK [twelvedata], 500 bars, last 2026-12-11
-NVO_1h: OK, 2000 bars
-OUST: OK [twelvedata], 500 bars, last 2026-12-11
-OUST_1h: OK, 2000 bars
-PANW: OK [twelvedata], 500 bars, last 2026-12-11
+NVO: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+NVO_1h: FAIL — HTTP Error 429: Too Many Requests
+OUST: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+OUST_1h: FAIL — HTTP Error 429: Too Many Requests
+PANW: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 PANW_1h: OK, 2000 bars
-PLTR: OK [twelvedata], 500 bars, last 2026-12-11
-PLTR_1h: OK, 2000 bars
-QQQ: OK [twelvedata], 500 bars, last 2026-12-11
-QQQ_1h: OK, 2000 bars
-RBLX: OK [twelvedata], 500 bars, last 2026-12-11
+PLTR: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+PLTR_1h: FAIL — HTTP Error 429: Too Many Requests
+QQQ: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+QQQ_1h: FAIL — HTTP Error 429: Too Many Requests
+RBLX: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 RBLX_1h: OK, 2000 bars
 RBRK: OK [twelvedata], 500 bars, last 2026-12-11
-RBRK_1h: OK, 2000 bars
-SNDK: OK [twelvedata], 460 bars, last 2026-12-11
-SNDK_1h: OK, 2000 bars
-SOFI: OK [twelvedata], 500 bars, last 2026-12-11
+RBRK_1h: FAIL — HTTP Error 429: Too Many Requests
+SNDK: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+SNDK_1h: FAIL — HTTP Error 429: Too Many Requests
+SOFI: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
 SOFI_1h: OK, 2000 bars
 SPY: OK [twelvedata], 500 bars, last 2026-12-11
-SPY_1h: OK, 2000 bars
-STX: OK [twelvedata], 500 bars, last 2026-12-11
-STX_1h: OK, 2000 bars
-T: OK [twelvedata], 500 bars, last 2026-12-11
-T_1h: OK, 2000 bars
+SPY_1h: FAIL — HTTP Error 429: Too Many Requests
+STX: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+STX_1h: FAIL — HTTP Error 429: Too Many Requests
+T: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+T_1h: FAIL — HTTP Error 429: Too Many Requests
 TGT: OK [twelvedata], 500 bars, last 2026-12-11
 TGT_1h: OK, 2000 bars
-TSM: OK [twelvedata], 500 bars, last 2026-12-11
-TSM_1h: OK, 2000 bars
-W: OK [twelvedata], 500 bars, last 2026-12-11
-W_1h: OK, 2000 bars
+TSM: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+TSM_1h: FAIL — HTTP Error 429: Too Many Requests
+W: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+W_1h: FAIL — HTTP Error 429: Too Many Requests
 WDC: OK [twelvedata], 500 bars, last 2026-12-11
 WDC_1h: OK, 2000 bars
-XLF: OK [twelvedata], 500 bars, last 2026-12-11
-XLF_1h: OK, 2000 bars
-XLP: OK [twelvedata], 500 bars, last 2026-12-11
-XLP_1h: OK, 2000 bars
+XLF: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+XLF_1h: FAIL — HTTP Error 429: Too Many Requests
+XLP: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+XLP_1h: FAIL — HTTP Error 429: Too Many Requests
 XLU: OK [twelvedata], 500 bars, last 2026-12-11
 XLU_1h: OK, 2000 bars
-ZS: OK [twelvedata], 500 bars, last 2026-12-11
-ZS_1h: OK, 2000 bars
+ZS: FAIL — twelvedata: HTTP Error 429: Too Many Requests // stooq: bad payload (3 lines): '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"></head><body><noscript>This site requires JavaScript to verify y' // yahoo: HTTP Error 429: Too Many Requests
+ZS_1h: FAIL — HTTP Error 429: Too Many Requests
