@@ -1,4 +1,4 @@
-run: 2026-12-11T23:58:09 (mac backup)
+run: 2026-12-12T12:57:56 (mac backup)
 AAPL: OK [twelvedata], 500 bars, last 2026-12-11
 AAPL_1h: OK, 2000 bars
 ABBV: OK [twelvedata], 500 bars, last 2026-12-11
