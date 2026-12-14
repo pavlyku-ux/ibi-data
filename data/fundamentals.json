@@ -1,16 +1,45 @@
 {
- "run": "2026-12-14T08:25:45",
- "note": "EDGAR: GAAP-факты из 10-Q/10-K (без гайденса/консенсуса/non-GAAP); Finnhub: дата след. отчёта и EPS-сюрпризы. Иностранные эмитенты (20-F) могут не иметь квартальных данных EDGAR.",
+ "run": "2026-12-14T19:49:18",
+ "version": "3.3.2",
+ "note": "EDGAR: GAAP-факты из 10-Q/10-K (Q4 выводится из 10-K: год минус 9 мес); P/E = цена из репо / GAAP EPS за 12 мес; EBITDA = опер. прибыль + амортизация; чистый долг без аренды. guidance — фразы из последних двух пресс-релизов (8-K 2.02), классификацию делает разбор. Finnhub: ближайший отчёт и EPS-сюрпризы (non-GAAP). Иностранные эмитенты (20-F/6-K) — без квартальных данных и релизов.",
  "tickers": {
   "AAPL": {
    "edgar": {
-    "rev_q_end": "2026-06-27",
-    "rev_q_usd": 109417000000,
-    "rev_yoy_pct": 16.4,
-    "eps_q_end": "2026-06-27",
-    "eps_gaap_diluted": 2.02,
-    "eps_yoy_pct": 28.7
+    "rev_q_end": "2026-09-26",
+    "rev_q_usd": 114477000000,
+    "rev_yoy_pct": 11.7,
+    "rev_q_derived": true,
+    "eps_q_end": "2026-09-26",
+    "eps_gaap_diluted": 2.1,
+    "eps_yoy_pct": 14.1,
+    "eps_q_derived": true,
+    "eps_ttm": 8.97,
+    "price": 338.65,
+    "price_date": "2026-12-11",
+    "pe_ttm": 37.8,
+    "pe_ttm_1y_ago": 37.3,
+    "op_income_ttm": 158063000000,
+    "ebitda_ttm": 171486000000,
+    "debt_usd": 80111000000,
+    "cash_usd": 36305000000,
+    "net_debt_usd": 43806000000,
+    "net_debt_ebitda": 0.26,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+     "snippets": [
+      "Our record September quarter capped off a strong fiscal 2026, with all-time record revenue of $479 billion and double-digit EPS growth,” said Kevan Parekh, Apple’s CFO."
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/a8-kex991q3202606272026.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-01-27",
    "eps_surprises": [
     {
@@ -42,8 +71,40 @@
     "rev_yoy_pct": 10.3,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.37,
-    "eps_yoy_pct": 2270.0
+    "eps_yoy_pct": 2270.0,
+    "eps_ttm": 5.81,
+    "price": 290.78,
+    "price_date": "2026-12-11",
+    "pe_ttm": 50.0,
+    "pe_ttm_1y_ago": 169.7,
+    "op_income_ttm": 21233000000,
+    "ebitda_ttm": 22010000000,
+    "debt_usd": 67002000000,
+    "cash_usd": 10774000000,
+    "net_debt_usd": 56228000000,
+    "net_debt_ebitda": 2.55,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+     "snippets": [
+      "AbbVie is raising its adjusted diluted EPS guidance for the full year 2026 from $13.76 - $13.96 to $13.95 - $13.99, which includes an unfavorable impact of $0.69 per share related to acquired IPR&D and milestones expense incurred year-to-date through the third quarter 2026.",
+      "AbbVie is announcing today that its board of directors declared an increase in the company's quarterly cash dividend from $1.73 per share to $1.82 per share beginning with the dividend payable on February 16, 2027 to shareholders of record as of January 15, 2027.",
+      "• Raises 2026 Adjusted Diluted EPS Guidance Range from $13.76 - $13.96 to $13.95 - $13.99, which Includes an Unfavorable Impact of $0.69 Per Share Related to Acquired IPR&D and Milestones Expense Incurred Year-To-Date Through the Third Quarter 2026"
+     ]
+    },
+    {
+     "date": "2026-10-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000030/abbv-20260930nonxgaapxex991.htm",
+     "snippets": [
+      "$ — $ 3.84 $ 3.88 $ 1,035 $ 13.87 $ 14.07",
+      "Q3 2026 acquired IPR&D and milestones expense 216 (0.11) (0.11) 216 (0.11) (0.11)",
+      "$ 216 $ 3.73 $ 3.77 $ 1,251 $ 13.76 $ 13.96"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-02",
    "eps_surprises": [
     {
@@ -75,8 +136,38 @@
     "rev_yoy_pct": 11.3,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.21,
-    "eps_yoy_pct": 45.8
+    "eps_yoy_pct": 45.8,
+    "eps_ttm": 3.36,
+    "price": 100.38,
+    "price_date": "2026-12-11",
+    "pe_ttm": 29.9,
+    "pe_ttm_1y_ago": 21.1,
+    "op_income_ttm": 91746000,
+    "ebitda_ttm": 109543000,
+    "debt_usd": 14530000,
+    "cash_usd": 190769000,
+    "net_debt_usd": -176239000,
+    "net_debt_ebitda": -1.61,
+    "debt_tag": "parts"
    },
+   "guidance": [
+    {
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926123080/tm2629011d1_ex99-1.htm",
+     "snippets": [
+      "fourth quarter ending December 31, 2026, Axcelis expects revenues of approximately $275 million, GAAP earnings per diluted share",
+      "of approximately $1.15, and non-GAAP earnings per share of approximately $1.50."
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926091697/tm2622315d1_ex99-1.htm",
+     "snippets": [
+      "For the third quarter ending September 30, 2026, Axcelis expects revenues of approximately $230 million, GAAP earnings per diluted",
+      "share of approximately $0.76, and non-GAAP earnings per share of approximately $1.11."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-15",
    "eps_surprises": [
     {
@@ -108,8 +199,54 @@
     "rev_yoy_pct": 6.2,
     "eps_q_end": "2026-08-31",
     "eps_gaap_diluted": 3.29,
-    "eps_yoy_pct": 46.2
+    "eps_yoy_pct": 46.2,
+    "eps_ttm": 13.56,
+    "price": 238.93,
+    "price_date": "2026-12-11",
+    "pe_ttm": 17.6,
+    "pe_ttm_1y_ago": 22.3,
+    "op_income_ttm": 11405960000,
+    "ebitda_ttm": 11986489000,
+    "debt_usd": 1956364000,
+    "cash_usd": 12831471000,
+    "net_debt_usd": -10875107000,
+    "net_debt_ebitda": -0.91,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "guidance": [
+    {
+     "date": "2026-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
+     "snippets": [
+      "• Company expects full-year revenue growth of 3% to 6% in local currency",
+      "• Expects full-year GAAP diluted EPS of $14.39 to $14.81, a 6% to 9% increase, and a 3% to 6% increase over adjusted EPS",
+      "• Company expects to return at least $9.5 billion in cash to shareholders in fiscal year 2027",
+      "New bookings for the fourth quarter of fiscal 2026 were $22.17 billion, an increase of 4% in U.S.",
+      "dollars and 5% in local currency over the fourth quarter of fiscal 2025, with a book-to-bill of 1.2.",
+      "• Consulting new bookings were $9.40 billion, with a book-to-bill of 1.0.",
+      "• Managed Services new bookings were $12.77 billion, with a book-to-bill of 1.4.",
+      "Revenues for the fourth quarter of fiscal 2026 were $18.68 billion, an increase of 6% in U.S.",
+      "dollars and 7% in local currency, and were above the company’s guided range of $17.75 billion to $18.40 billion, or 1% to 5% growth in local currency.",
+      "Revenues reflect a foreign-exchange impact of approximately negative 0.8%, compared to the approximately negative 0.5% assumption provided in the company’s third-quarter earnings release."
+     ]
+    },
+    {
+     "date": "2026-06-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
+     "snippets": [
+      "• Company now expects full-year revenue growth to be 3% to 4% in local currency.",
+      "Excluding an estimated 1% impact from its U.S.",
+      "federal business, company now expects revenue growth to be 4% to 5% in local currency",
+      "• Now expects full-year GAAP diluted earnings per share to be in the range of $13.38 to $13.50, a 10% to 11% increase; now expects full-year adjusted 1 earnings per share to be in the range of $13.78 to $13.90, a 7% to 8% increase",
+      "• Continues to expect free cash flow to be in the range of $10.8 billion to $11.5 billion",
+      "New bookings for the third quarter of fiscal 2026 were $19.32 billion, a decrease of 2% in U.S.",
+      "dollars and 3% in local currency compared to the third quarter of fiscal 2025.",
+      "• Consulting new bookings were $10.26 billion.",
+      "• Managed Services new bookings were $9.06 billion.",
+      "Revenues for the third quarter of fiscal 2026 were $18.72 billion, an increase of 6% in U.S."
+     ]
+    }
+   ],
    "next_earnings": "2026-12-17",
    "eps_surprises": [
     {
@@ -141,8 +278,34 @@
     "rev_yoy_pct": 12.9,
     "eps_q_end": "2026-08-28",
     "eps_gaap_diluted": 4.62,
-    "eps_yoy_pct": 10.5
+    "eps_yoy_pct": 10.5,
+    "eps_ttm": 17.91,
+    "price": 207.89,
+    "price_date": "2026-12-11",
+    "pe_ttm": 11.6,
+    "pe_ttm_1y_ago": 21.8,
+    "op_income_ttm": 9271000000,
+    "ebitda_ttm": 10037000000,
+    "debt_usd": 4766000000,
+    "cash_usd": 4359000000,
+    "net_debt_usd": 407000000,
+    "net_debt_ebitda": 0.04,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+     "snippets": [
+      "We expect the additional week to contribute approximately $520 million to Q1 and full-year revenue compared to a typical 52-week fiscal year."
+     ]
+    },
+    {
+     "date": "2026-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-03-10",
    "eps_surprises": [
     {
@@ -174,8 +337,39 @@
     "rev_yoy_pct": 44.7,
     "eps_q_end": "2026-09-26",
     "eps_gaap_diluted": 1.46,
-    "eps_yoy_pct": 94.7
+    "eps_yoy_pct": 94.7,
+    "eps_ttm": 4.6,
+    "price": 420.28,
+    "price_date": "2026-12-11",
+    "pe_ttm": 91.4,
+    "pe_ttm_1y_ago": 109.6,
+    "op_income_ttm": 8050000000,
+    "ebitda_ttm": 8314000000,
+    "debt_usd": 7079000000,
+    "cash_usd": 7404000000,
+    "net_debt_usd": -325000000,
+    "net_debt_ebitda": -0.04,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "flags": [
+    "P/E 91.4 > 60"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+     "snippets": [
+      "For fiscal 2026, AMD uses a projected non-GAAP tax rate of 13%, which excludes the tax impact of pre-tax non-GAAP adjustments."
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
+     "snippets": [
+      "For fiscal 2026, AMD uses a projected non-GAAP tax rate of 13%, which excludes the tax impact of pre-tax non-GAAP adjustments."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-01",
    "eps_surprises": [
     {
@@ -207,8 +401,54 @@
     "rev_yoy_pct": 8.5,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 7.08,
-    "eps_yoy_pct": 19.4
+    "eps_yoy_pct": 19.4,
+    "eps_ttm": 17.25,
+    "price": 472.32,
+    "price_date": "2026-12-11",
+    "pe_ttm": 27.4,
+    "pe_ttm_1y_ago": 24.5,
+    "op_income_ttm": 12610000000,
+    "ebitda_ttm": 17092000000,
+    "debt_usd": 54007000000,
+    "cash_usd": 13190000000,
+    "net_debt_usd": 40817000000,
+    "net_debt_ebitda": 2.39,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+     "snippets": [
+      "• Total revenues in the range of $38.9 billion to $39.7 billion.",
+      "• On a GAAP basis, EPS in the range of $18.34 to $19.28, and a tax rate in the range of 14.5% to 16.0%.",
+      "• On a non-GAAP basis, EPS in the range of $22.90 to $23.70, and a tax rate in the range of 15.0% to 16.5%.",
+      "• Capital expenditures to be approximately $2.6 billion.",
+      "• Share repurchases not to exceed $3.0 billion.",
+      "GAAP diluted EPS guidance $ 18.34 — $ 19.28",
+      "Acquisition-related expenses (a) 5.99 — 6.13",
+      "Net gains from equity investments (1.70)",
+      "Other 0.13",
+      "Non-GAAP diluted EPS guidance $ 22.90 — $ 23.70"
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260630earningsrelea.htm",
+     "snippets": [
+      "• Total revenues in the range of $38.2 billion to $39.4 billion.",
+      "• On a GAAP basis, EPS in the range of $15.80 to $17.08, and a tax rate in the range of 14.5% to 16.0%.",
+      "• On a non-GAAP basis, EPS in the range of $22.30 to $23.50, and a tax rate in the range of 15.0% to 16.5%.",
+      "• Capital expenditures to be approximately $2.6 billion.",
+      "• Share repurchases not to exceed $3.0 billion.",
+      "GAAP diluted EPS guidance $ 15.80 — $ 17.08",
+      "Acquisition-related expenses (a) 6.04 — 6.12",
+      "Net losses from equity investments 0.42",
+      "Other (0.04)",
+      "Non-GAAP diluted EPS guidance $ 22.30 — $ 23.50"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-01",
    "eps_surprises": [
     {
@@ -240,8 +480,45 @@
     "rev_yoy_pct": 12.1,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.89,
-    "eps_yoy_pct": -3.1
+    "eps_yoy_pct": -3.1,
+    "eps_ttm": 12.37,
+    "price": 252.39,
+    "price_date": "2026-12-11",
+    "pe_ttm": 20.4,
+    "pe_ttm_1y_ago": 32.5,
+    "op_income_ttm": 104366000000,
+    "ebitda_ttm": 183719000000,
+    "debt_usd": 181267000000,
+    "cash_usd": 55783000000,
+    "net_debt_usd": 125484000000,
+    "net_debt_ebitda": 0.68,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "EPS г/г -3.1%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+     "snippets": [
+      "• Increased selection from notable brands like Banana Republic, Jean Paul Gaultier fragrances, Carolina Herrera fragrances, La-Z-Boy, The Farmer’s Dog, and FAO Schwarz by more than 20% year-over-year.",
+      "customers save billions—averaging over $1,000 per customer each year for 100 million+ customers—through everyday low prices, deals, free delivery, fuel savings, and prescription savings.",
+      "• Net sales are expected to be between $240.0 billion and $247.0 billion, or to grow between 12% and 16% compared with fourth quarter 2025.",
+      "Advertising revenue grew 12% year-over-year excluding changes in foreign exchange rates in the third quarter 2026 impacted by timing anomalies primarily related to Prime Day (and a couple other timing factors).",
+      "• Operating income is expected to be between $28.5 billion and $33.5 billion, compared with $25.0 billion in fourth quarter 2025.",
+      "• We continue to expect 2026 cash capital expenditures to be approximately $220 billion."
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260630xex991.htm",
+     "snippets": [
+      "• Net sales are expected to be between $197.0 billion and $202.0 billion, or to grow between 9% and 12% compared with third quarter 2025.",
+      "• Operating income is expected to be between $22.5 billion and $26.5 billion, compared with $17.4 billion in third quarter 2025."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-03",
    "eps_surprises": [
     {
@@ -299,8 +576,43 @@
     "rev_yoy_pct": 85.5,
     "eps_q_end": "2026-08-02",
     "eps_gaap_diluted": 2.68,
-    "eps_yoy_pct": 215.3
+    "eps_yoy_pct": 215.3,
+    "eps_ttm": 7.84,
+    "price": 350.8,
+    "price_date": "2026-12-11",
+    "pe_ttm": 44.7,
+    "pe_ttm_1y_ago": 103.7,
+    "op_income_ttm": 42814000000,
+    "ebitda_ttm": 43446000000,
+    "debt_usd": 59419000000,
+    "cash_usd": 23975000000,
+    "net_debt_usd": 35444000000,
+    "net_debt_ebitda": 0.82,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "snippets": [
+      "• First quarter revenue guidance of approximately $38.7 billion;",
+      "has approved a quarterly cash dividend of $0.72 per share.",
+      "The Board of Directors of Broadcom has authorized aggregate share repurchases of up to $20 billion of its common stock through December 31, 2027.",
+      "• First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period",
+      "“We expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at 66%.”"
+     ]
+    },
+    {
+     "date": "2026-09-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+     "snippets": [
+      "• Fourth quarter revenue guidance of approximately $34.8 billion;",
+      "The Board of Directors of Broadcom has approved a quarterly cash dividend of $0.65 per share.",
+      "• Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period",
+      "“In Q4 the momentum continues, and we expect AI semiconductor revenue to accelerate to $21.7 billion, up 236% year-over-year.”"
+     ]
+    }
+   ],
    "next_earnings": "2027-03-02",
    "eps_surprises": [
     {
@@ -328,12 +640,43 @@
   "CEG": {
    "edgar": {
     "rev_q_end": "2026-06-30",
-    "rev_q_usd": 7504000000,
-    "rev_yoy_pct": 23.0,
+    "rev_q_usd": 5843000000,
+    "rev_yoy_pct": 13.2,
     "eps_q_end": "2026-06-30",
     "eps_gaap_diluted": 1.42,
-    "eps_yoy_pct": -46.8
+    "eps_yoy_pct": -46.8,
+    "eps_ttm": 10.26,
+    "price": 225.93,
+    "price_date": "2026-12-11",
+    "pe_ttm": 22.0,
+    "pe_ttm_1y_ago": 39.5,
+    "op_income_ttm": 4596000000,
+    "ebitda_ttm": 8265000000,
+    "debt_usd": 9053000000,
+    "cash_usd": 697000000,
+    "net_debt_usd": 8356000000,
+    "net_debt_ebitda": 1.01,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "EPS г/г -46.8%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+     "snippets": [
+      "• Raising midpoint and narrowing full-year Adjusted (non-GAAP) Operating Earnings guidance range to $12.50 - $12.80 per share"
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000097/ceg-20260806991.htm",
+     "snippets": [
+      "• Raising full-year Adjusted (non-GAAP) Operating Earnings guidance range to $11.50 – $12.50 per share"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-22",
    "eps_surprises": [
     {
@@ -359,7 +702,17 @@
    ]
   },
   "CHKP": {
-   "edgar": "нет квартальных XBRL (вероятно, иностранный эмитент 20-F)",
+   "edgar": {
+    "rev_q_end": "2025-12-31",
+    "rev_q_usd": 744900000,
+    "rev_yoy_pct": 5.9,
+    "rev_q_derived": true,
+    "eps_q_end": "2025-12-31",
+    "eps_gaap_diluted": 2.81,
+    "eps_yoy_pct": 22.2,
+    "eps_q_derived": true,
+    "cash_usd": 1800000000
+   },
    "next_earnings": "2027-02-10",
    "eps_surprises": [
     {
@@ -391,8 +744,49 @@
     "rev_yoy_pct": 32.1,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.11,
-    "eps_yoy_pct": -173.3
+    "eps_yoy_pct": 173.3,
+    "eps_ttm": 1.14,
+    "price": 33.84,
+    "price_date": "2026-12-11",
+    "pe_ttm": 29.7,
+    "op_income_ttm": 48040000,
+    "ebitda_ttm": 79017000,
+    "cash_usd": 636656000
    },
+   "guidance": [
+    {
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000052/ex991q326.htm",
+     "snippets": [
+      "“We added a record 1.8 million net new Active Members over the past year, accelerated revenue growth to 32%, and delivered our third consecutive quarter of GAAP profitability.",
+      "• Revenue grew 32% year over year to $718 million, accelerating from 27% year-over-year growth in the second quarter.",
+      "◦ Payments revenue grew 22% year over year to $444 million, and 26% year over year when combined with Outbound Instant Transfer (OIT) revenue.",
+      "◦ Platform-related revenue grew 52% year over year to $274 million, reflecting the continued scaling of MyPay and Instant Loans.",
+      "• Gross profit was $646 million, yielding a 90% gross margin.",
+      "• Transaction profit (non-GAAP) grew 41% year over year to $530 million, yielding a 74% transaction margin.",
+      "• Net income was $44 million, marking our third consecutive quarter of GAAP profitability.",
+      "Net margin was 6%, up 16 percentage points year over year.",
+      "• Adjusted EBITDA (non-GAAP) was $137 million, representing a 19% adjusted EBITDA margin, up 14 percentage points year over year.",
+      "• Active Members grew 20% year over year to 10.9 million."
+     ]
+    },
+    {
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000046/ex991q226.htm",
+     "snippets": [
+      "• Revenue was $670 million, up 27% year over year.",
+      "◦ Payments revenue grew 17% year over year to $430 million, and 21% year over year when combined with Outbound Instant Transfer (OIT) revenue.",
+      "The launch of Chime Prime, our membership tier for members making qualifying direct deposits of $3,000 or more per month, contributed to an acceleration in Purchase Volume (PV) growth and, in turn, payments revenue growth.",
+      "◦ Platform-related revenue grew 48% year over year to $240 million.",
+      "• Gross profit was $595 million, yielding an 89% gross margin.",
+      "• Transaction profit (non-GAAP) grew 36% year over year to $492 million, yielding a 73% transaction margin.",
+      "• Net income was $28 million and net margin was 4%, delivering our second consecutive quarter of positive GAAP net income.",
+      "• Adjusted EBITDA (non-GAAP) was $102 million.",
+      "Adjusted EBITDA margin of 15% expanded more than 12 percentage points year over year, translating to a 60% incremental adjusted EBITDA margin.",
+      "• Active Members grew 20% year over year to 10.4 million."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-23",
    "eps_surprises": [
     {
@@ -424,8 +818,46 @@
     "rev_yoy_pct": 33.3,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.39,
-    "eps_yoy_pct": 113.8
+    "eps_yoy_pct": 113.8,
+    "debt_usd": 2488000000,
+    "cash_usd": 184000000,
+    "net_debt_usd": 2304000000,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000044/ex991-pressreleasedatednov.htm",
+     "snippets": [
+      "• Net sales increased 33% to $1.91 billion.",
+      "Organic sales 1 increased 18%, reflecting the impact of lapping the ERP transition-related inventory drawdown in the year-ago quarter.",
+      "• Gross margin decreased 130 basis points to 40.4% from 41.7% in the year-ago quarter, primarily driven by higher commodity costs and higher manufacturing and logistics costs, partially offset by higher volume and cost savings.",
+      "• Diluted net earnings per share (diluted EPS) increased 114% to $1.39 from $0.65 in the year-ago quarter.",
+      "• Adjusted EPS 1 increased 82% to $1.55 from $0.85 in the year-ago quarter, primarily driven by higher net sales, cost savings and a lower tax rate, partially offset by higher commodity costs and higher manufacturing and logistics costs.",
+      "Organic sales are expected to increase about 3.5% to 4.5%, including more than 3.5 points of benefit from lapping the ERP-related drawdown in the prior fiscal year.",
+      "• Gross margin is now expected to be about 41.5%, reflecting higher-than-normal inflationary headwinds and negative mix more than offsetting the benefits from cost savings and pricing actions.",
+      "• Selling and administrative expenses are now expected to be about 15.5% of net sales.",
+      "• Advertising and sales promotion spending is still expected to be about 10% of net sales.",
+      "This assumes about 12% of net sales for its retail businesses."
+     ]
+    },
+    {
+     "date": "2026-08-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000028/ex991-pressreleasedatedaug.htm",
+     "snippets": [
+      "• Net sales decreased 2% to $1.95 billion.",
+      "Organic sales 1 decreased 13%, primarily due to lapping the incremental shipments related to the ERP transition, which is about 13.5 points.",
+      "• Gross margin decreased 520 basis points to 41.3% from 46.5%, primarily driven by lower volume, impact from the inventory step-up of the GOJO acquisition, higher commodity costs and higher manufacturing and logistics costs, partially offset by cost savings.",
+      "• Diluted net earnings per share (diluted EPS) decreased 50% to $1.34 from $2.68 in the year-ago quarter.",
+      "Organic sales are expected to increase about 3.5% to 4.5%, including more than 3.5 points of benefit from lapping the ERP-related drawdown in the prior fiscal year.",
+      "• Gross margin is expected to be about 42%, reflecting higher-than-normal inflationary headwinds and negative mix more than offsetting the benefits from cost savings.",
+      "• Selling and administrative expenses are expected to be about 16% of net sales.",
+      "• Advertising and sales promotion spending is expected to be about 10% of net sales.",
+      "This assumes over 11% of net sales for its retail businesses.",
+      "• The company's effective tax rate is expected to be about 23%."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-01",
    "eps_surprises": [
     {
@@ -457,8 +889,48 @@
     "rev_yoy_pct": -35.0,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.51,
-    "eps_yoy_pct": 67.3
+    "eps_yoy_pct": 67.3,
+    "eps_ttm": -2.74,
+    "price": 97.53,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "pe_ttm_1y_ago": 23.2,
+    "op_income_ttm": 200513000,
+    "ebitda_ttm": 465252000,
+    "debt_usd": 6648778000,
+    "cash_usd": 8603791000,
+    "net_debt_usd": -1955013000,
+    "net_debt_ebitda": -4.2,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "выручка г/г -35.0%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm",
+     "snippets": [
+      "Q3 Report Card The business is healthy Continued Gains in Crypto Market Share Grew Coinbase Crypto Trading Volume Market Share4 for 4th consecutive quarter, gaining share in both Spot and Derivatives Prediction Markets are Scaling Rapidly $200M+ annualized revenue1; 82% quarterly compound growth2 Diversification through Subscription & Services S&S grew +3% Q/Q to 49% of net revenue Managing Expenses Adjusted Expenses3 lower than Q3 outlook Macro headwinds have begun to shift Q3 Showed Soft Crypto Market Conditions...",
+      "Q3 results reflect continued expense discipline in the face of macro headwinds Metric Q3 Outlook (July 2026) Q3 Actuals Subscription & Services Revenue Transaction Expenses Adjusted Expenses1 Stock-based Compensation $500-$580 million Mid-teens as a % of net revenue ~$245 million $980-$1,080 million $570 million 16.8% $233 million $975 million 19 Q3’26 EARNINGS [1] Adjusted Expenses is a non-GAAP financial measure.",
+      "Q3 Financial Outlook Metric Q4’26 Outlook Q4 Drivers Transaction Revenue S&S Revenue Transaction Expenses Adjusted Expenses1 Stock-based Compensation ~$165 million QTD Through October 25 $550-$630 million Mid-teens as a % of net revenue $1,007-$1,157 million ~$240 million Caution extrapolating results (+) Higher average interest rates (+) QTD average crypto asset prices Consistent vs.",
+      "$4,282 2025 Initial 2026 Outlook 2026 Outlook as of Q2’26 Current 2026 Outlook We are reducing and narrowing our 2026 Adjusted Expenses guidance range again Adjusted Expenses ($M)1 [1] Adjusted Expenses: Technology & Development, General & Administrative and Sales & Marketing Expenses excluding amortization of intangible assets.",
+      "[2] When setting our initial 2026 Outlook, we expected amortization of intangible assets of $140 million to $150 million for FY'26, implying GAAP Technology & Development, General & Administrative and Sales & Marketing expenses of $4,390 million to $4,750 million for FY'26."
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000087/q226earningsdeck_sec.htm",
+     "snippets": [
+      "2019 2020 2021 2022 2023 2024 2025 2026 2019 2020 2021 2022 2023 2024 2025 20262019 2020 2021 2022 2023 2024 2025 2026 Crypto is updating all aspects of the financial system; Agentic Finance is an accelerant AI Agentic Finance Agents forecast to process $3-5T of transactions by 20306.",
+      "Q2 results reflect expense execution despite macro headwinds Metric Q2 Outlook (May 2026) Q2 Actuals Subscription & Services Revenue Transaction Expenses Technology & Development + General & Administrative Expenses Sales and Marketing Expenses Stock-based Compensation $565-$645 million Low-to-Mid Teens as a % of net revenue $200-$300 million $820-$870 million ~$240 million $555 million 16.4% $240 million $830 million $238 million ✓ ✓ ✓ ✓ 23 Q2’26 EARNINGS",
+      "Outlook Metric Q3ʼ26 Outlook Q3 Drivers Transaction Revenue S&S Revenue Transaction Expenses Adjusted Expenses Stock-based Compensation ~$130M QTD Through July 26 $500-$580 million Mid-teens as a % of net revenue $980-$1,080 million1 ~$245 million Caution extrapolating results (+) Average USDC Market Cap & Average USDC Held in Coinbase Products (-) Roll-off of Q2 performance earn outs (-) QTD average crypto asset prices Approximately flat vs.",
+      "$4,282 $4,600 $4,450 2025 Initial 2026 Outlook Current 2026 Outlook We are reducing and narrowing our 2026 Adjusted Expenses guidance range Adjusted Expenses ($M)1 [1] Adjusted Expenses: Technology & Development, General & Administrative and Sales & Marketing Expenses excluding amortization of intangible assets.",
+      "[2] When setting our initial 2026 Outlook, we expected amortization of intangible assets of $140 million to $150 million for FY'26, implying GAAP Technology & Development, General & Administrative and Sales & Marketing expenses of $4,390 million to $4,750 million for FY'26."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-03",
    "eps_surprises": [
     {
@@ -485,13 +957,39 @@
   },
   "COST": {
    "edgar": {
-    "rev_q_end": "2026-05-10",
-    "rev_q_usd": 70527000000,
-    "rev_yoy_pct": 11.6,
-    "eps_q_end": "2026-05-10",
-    "eps_gaap_diluted": 4.93,
-    "eps_yoy_pct": 15.2
+    "rev_q_end": "2026-08-30",
+    "rev_q_usd": 95723000000,
+    "rev_yoy_pct": 11.1,
+    "rev_q_derived": true,
+    "eps_q_end": "2026-08-30",
+    "eps_gaap_diluted": 6.75,
+    "eps_yoy_pct": 15.0,
+    "eps_q_derived": true,
+    "eps_ttm": 20.76,
+    "price": 1048.88,
+    "price_date": "2026-12-11",
+    "pe_ttm": 50.5,
+    "pe_ttm_1y_ago": 48.6,
+    "op_income_ttm": 11685000000,
+    "ebitda_ttm": 14359000000,
+    "debt_usd": 6618000000,
+    "cash_usd": 20207000000,
+    "net_debt_usd": -13589000000,
+    "net_debt_ebitda": -0.95,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/costex9918-k92426.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-03-03",
    "eps_surprises": [
     {
@@ -523,8 +1021,54 @@
     "rev_yoy_pct": 28.3,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 0.02,
-    "eps_yoy_pct": -166.7
+    "eps_yoy_pct": 166.7,
+    "eps_ttm": -0.31,
+    "price": 231.4,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -71488000,
+    "debt_usd": 746588000,
+    "cash_usd": 5366651000,
+    "net_debt_usd": -4620063000,
+    "debt_tag": "parts"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+     "snippets": [
+      "CrowdStrike and Zscaler (Nasdaq: ZS), today announced that they have entered into a definitive agreement under which CrowdStrike will acquire Zscaler in an all-stock transaction that values Zscaler at approximately $43.9 billion.",
+      "Under the terms of the agreement, Zscaler shareholders will receive 1.135 shares of CrowdStrike common stock for each share of Zscaler common stock they own.",
+      "• Revenue: Total revenue was $1.58 billion, a 28% increase, compared to $1.23 billion in the third quarter of fiscal 2026.",
+      "Subscription revenue was $1.50 billion, a 29% increase, compared to $1.17 billion in the third quarter of fiscal 2026.",
+      "• Subscription Gross Margin: GAAP subscription gross margin was 79%, compared to 78% in the third quarter of fiscal 2026.",
+      "Non-GAAP subscription gross margin was 82%, compared to 81% in the third quarter of fiscal 2026.",
+      "• Income/Loss from Operations: GAAP loss from operations was $0.8 million, compared to $62.2 million in the third quarter of fiscal 2026.",
+      "Non-GAAP income from operations was $405.5 million, compared to $264.6 million in the third quarter of fiscal 2026.",
+      "• Net Income/Loss Attributable to CrowdStrike: GAAP net income attributable to CrowdStrike was $24.9 million, compared to a loss of $26.8 million in the third quarter of fiscal 2026.",
+      "Annual recurring revenue $6,712.2 - $6,716.2 million $6,712.2 - $6,716.2 million"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000029/crwd-20260826xex991.htm",
+     "snippets": [
+      "We achieved record net new ARR of $333 million alongside record net new ARR from new logos, increased dollar-based gross and net retention rates, and Q2 record cash flow from operations and free cash flow.",
+      "Given our strong Q2 results and record Q3 pipeline, we are raising our full-year fiscal 2027 net new ARR growth outlook to 34% at the midpoint, positioning us for continued durable, profitable growth.\"",
+      "• Revenue: Total revenue was $1.47 billion, a 26% increase, compared to $1.17 billion in the second quarter of fiscal 2026.",
+      "Subscription revenue was $1.40 billion, a 27% increase, compared to $1.10 billion in the second quarter of fiscal 2026.",
+      "• Subscription Gross Margin: GAAP subscription gross margin was 78%, compared to 77% in the second quarter of fiscal 2026.",
+      "Non-GAAP subscription gross margin was 81%, compared to 80% in the second quarter of fiscal 2026.",
+      "• Income/Loss from Operations: GAAP loss from operations was $33.2 million, compared to $105.5 million in the second quarter of fiscal 2026.",
+      "Non-GAAP income from operations was $371.6 million, compared to $255.0 million in the second quarter of fiscal 2026.",
+      "• Net Income/Loss Attributable to CrowdStrike: GAAP net income attributable to CrowdStrike was $5.3 million, compared to a loss of $70.2 million in the second quarter of fiscal 2026.",
+      "GAAP net income per share attributable to CrowdStrike common stockholders, diluted, was $0.01, compared to a loss of $0.07 in the second quarter of fiscal 2026."
+     ]
+    }
+   ],
    "next_earnings": "2027-03-01",
    "eps_surprises": [
     {
@@ -556,8 +1100,32 @@
     "rev_yoy_pct": 49.7,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 11.38,
-    "eps_yoy_pct": 429.3
+    "eps_yoy_pct": 429.3,
+    "eps_ttm": 19.74,
+    "price": 82.0,
+    "price_date": "2026-12-11",
+    "pe_ttm": 4.2,
+    "pe_ttm_1y_ago": 23.2,
+    "op_income_ttm": 4694000000,
+    "ebitda_ttm": 5657000000,
+    "debt_usd": 2774000000,
+    "cash_usd": 3333000000,
+    "net_debt_usd": -559000000,
+    "net_debt_ebitda": -0.1,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-07-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000046/dinoex99106-30x2026.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-02-22",
    "eps_surprises": [
     {
@@ -589,8 +1157,51 @@
     "rev_yoy_pct": 15.9,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.2,
-    "eps_yoy_pct": 8.9
+    "eps_yoy_pct": 8.9,
+    "eps_ttm": 8.66,
+    "price": 346.19,
+    "price_date": "2026-12-11",
+    "pe_ttm": 40.0,
+    "pe_ttm_1y_ago": 38.5,
+    "debt_usd": 19806000000,
+    "cash_usd": 8764000000,
+    "net_debt_usd": 11042000000,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "guidance": [
+    {
+     "date": "2026-10-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000063/ge3q2026earningsrelease.htm",
+     "snippets": [
+      "$14,118 $12,181 16 % $39,859 $33,138 20 %",
+      "Profit 2,805 2,515 12 % 7,804 7,149 9 %",
+      "Profit Margin 19.9 % 20.7 % (80) bps 19.6 % 21.6 % (200) bps",
+      "Continuing EPS 2.32 2.04 14 % 6.44 5.73 12 %",
+      "Cash from Operating Activities (CFOA) 2,203 2,556 (14) % 7,329 6,447 14 %",
+      "Adjusted Revenue $13,285 $11,305 18 % $37,533 $30,457 23 %",
+      "2,988 2,299 30 % 8,262 6,783 22 %",
+      "High-teens ~19-20%",
+      "$10.55 - $10.75B $10.9 - $11.0B",
+      "Adjusted EPS* $6.37 $7.65 - $7.85 $8.00 - $8.10"
+     ]
+    },
+    {
+     "date": "2026-07-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000047/ge2q2026earningsrelease.htm",
+     "snippets": [
+      "• Total orders of $16.5B, +17%;",
+      "• Total revenue (GAAP) of $13.3B, +21%; adjusted revenue* $12.6B, +24%;",
+      "• Profit (GAAP) of $2.8B, +17%; operating profit* $2.7B, +18%;",
+      "• Profit Margin (GAAP) of 21.0%, (70) bps; operating profit margin* 21.7%, (130) bps;",
+      "• Continuing EPS (GAAP) of $2.30, +23%; adjusted EPS* $2.02, +22%;",
+      "• Cash from operating activities (GAAP) of $3.3B, +39%; free cash flow* $3.0B, +43%",
+      "Lawrence Culp, Jr., said, “GE Aerospace delivered a strong second quarter with revenue and EPS both up more than 20% driven by robust commercial services growth.",
+      "FLIGHT DECK continues to fuel significant operational improvements across services and equipment with record internal shop visit output in the quarter and 31% growth in total engine deliveries in the first half.”",
+      "As we look forward, we remain focused on advancing what matters most for our customers: delivering on our over $210 billion backlog while investing in current and next-generation technology to improve time-on-wing and cost of ownership.”",
+      "• Increased material input from priority suppliers double-digits sequentially and year-over-year, contributing to Commercial Engines & Services (CES) services revenue up 32% in the first half of the year, including record internal shop visit output in the quarter."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-20",
    "eps_surprises": [
     {
@@ -622,8 +1233,54 @@
     "rev_yoy_pct": 26.8,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 4.81,
-    "eps_yoy_pct": 193.3
+    "eps_yoy_pct": 193.3,
+    "eps_ttm": 38.0,
+    "price": 684.93,
+    "price_date": "2026-12-11",
+    "pe_ttm": 18.0,
+    "pe_ttm_1y_ago": 114.7,
+    "op_income_ttm": 2827000000,
+    "ebitda_ttm": 3544000000,
+    "debt_usd": 63000000,
+    "cash_usd": 16764000000,
+    "net_debt_usd": -16701000000,
+    "net_debt_ebitda": -4.71,
+    "debt_tag": "parts"
    },
+   "guidance": [
+    {
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+     "snippets": [
+      "• Orders of $29 B, + 96% organically led by equipment at Power and continued services strength",
+      "• Backlog 1 growth of $ 20 B sequentially from equipment and services, reaching $ 197 B in total",
+      "• Revenue of $12.6 B, + 27% , + 18% organically* led by Power and Electrification",
+      "• Net income of $1.3 B; net income margin of 10.2%",
+      "• Adjusted EBITDA* of $1.9 B ; adjusted EBITDA margin* of 15.4% , up + 690 basis points organically*",
+      "• Cash from operating activities o f $6.1 B; free cash flow* of $ 5.4 B",
+      "• $16.8 B cash balance; $5.7B in capital returned to shareholders in the first nine months of 2026",
+      "• In October, the Board of Directors increased the share repurchase authorization to $20B, from $10B",
+      "In the quarter, orders of $29.3 billion increased + 96% organically, with robust equipment growth in Power and continued services",
+      "Revenue of $12.6 billion was up + 27% , + 18% organically*, led by equipment growth at Power and Electrification, along"
+     ]
+    },
+    {
+     "date": "2026-07-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm",
+     "snippets": [
+      "• Orders of $24.2 B, + 88% organically led by robust growth in Power and Electrification",
+      "• Backlog 1 growth of $ 13.0 B sequentially from equipment and services",
+      "• Revenue of $11.1 B, + 22% , + 12% organically* led by Power and Electrification",
+      "• Net income of $0.6 B; net income margin of 5.8%",
+      "• Adjusted EBITDA* of $1.2 B ; adjusted EBITDA margin* of 11.3% , up + 340 basis points organically*",
+      "• Cash from operating activities o f $5.5 B; free cash flow* of $ 5.1 B , more than all of 2025",
+      "• $13.1 B cash balance; $3.9B in capital returned to shareholders year-to-date",
+      "reaching over $5 billion year-to-date , more than double our 2025 total.",
+      "In the quarter, orders of $24.2 billion increased + 88% organically, with robust equipment growth in Power and Electrification, and",
+      "Revenue of $11.1 billion was up + 22% , + 12% organically*, led by equipment growth at"
+     ]
+    }
+   ],
    "next_earnings": "2027-01-27",
    "eps_surprises": [
     {
@@ -658,8 +1315,35 @@
     "rev_yoy_pct": 24.7,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.12,
-    "eps_yoy_pct": -26.1
+    "eps_yoy_pct": -26.1,
+    "eps_ttm": 19.16,
+    "price": 264.8,
+    "price_date": "2026-12-11",
+    "pe_ttm": 13.8,
+    "pe_ttm_1y_ago": 31.0,
+    "op_income_ttm": 156976000000,
+    "ebitda_ttm": 184971000000,
+    "debt_usd": 49085000000,
+    "cash_usd": 56334000000,
+    "net_debt_usd": -7249000000,
+    "net_debt_ebitda": -0.04,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "EPS г/г -26.1%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-07-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-02-02",
    "eps_surprises": [
     {
@@ -691,8 +1375,38 @@
     "rev_yoy_pct": 11.8,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.51,
-    "eps_yoy_pct": -16.4
+    "eps_yoy_pct": -16.4,
+    "eps_ttm": 2.17,
+    "price": 67.13,
+    "price_date": "2026-12-11",
+    "pe_ttm": 30.9,
+    "pe_ttm_1y_ago": 51.2,
+    "debt_usd": 2660000000,
+    "cash_usd": 5829000000,
+    "net_debt_usd": -3169000000,
+    "debt_tag": "parts"
    },
+   "flags": [
+    "EPS г/г -16.4%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm",
+     "snippets": [
+      "Our prior outlook for 2026 Adjusted Operating Expenses and SBC provided at Q2 2026 Earnings (July 29, 2026) was $2.675 to $2.775 billion.",
+      "As we look ahead to the rest of the year, we are lowering the top end of our prior outlook by $25 million to a range of $2.675 to $2.75 billion to reflect ongoing efficiency gains across our business."
+     ]
+    },
+    {
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/q32026robinhoodexhibit991.htm",
+     "snippets": [
+      "Our prior outlook for 2026 Adjusted Operating Expenses and SBC provided at Q2 2026 Earnings (July 29, 2026) was $2.675 to $2.775 billion.",
+      "As we look ahead to the rest of the year, we are lowering the top end of our prior outlook by $25 million to a range of $2.675 to $2.75 billion to reflect ongoing efficiency gains across our business."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-08",
    "eps_surprises": [
     {
@@ -719,13 +1433,61 @@
   },
   "HPQ": {
    "edgar": {
-    "rev_q_end": "2026-07-31",
-    "rev_q_usd": 15677000000,
-    "rev_yoy_pct": 12.5,
-    "eps_q_end": "2026-07-31",
-    "eps_gaap_diluted": 0.71,
-    "eps_yoy_pct": -11.3
+    "rev_q_end": "2026-10-31",
+    "rev_q_usd": 16004000000,
+    "rev_yoy_pct": 9.3,
+    "rev_q_derived": true,
+    "eps_q_end": "2026-10-31",
+    "eps_gaap_diluted": 0.83,
+    "eps_yoy_pct": 0.0,
+    "eps_q_derived": true,
+    "eps_ttm": 2.61,
+    "price": 28.39,
+    "price_date": "2026-12-11",
+    "pe_ttm": 10.9,
+    "pe_ttm_1y_ago": 9.6,
+    "op_income_ttm": 3107000000,
+    "ebitda_ttm": 4051000000,
+    "debt_usd": 9318000000,
+    "cash_usd": 4392000000,
+    "net_debt_usd": 4926000000,
+    "net_debt_ebitda": 1.22,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+     "snippets": [
+      "For the fiscal 2027 first quarter, HP estimates non-GAAP diluted net EPS to be in the range of $0.66 to $0.76.",
+      "Fiscal 2027 first quarter non-GAAP diluted net EPS estimates excludes $0.24 primarily related to restructuring and other charges, amortization of intangible assets, stock-based compensation expense and corresponding tax impacts.",
+      "For fiscal 2027, HP estimates non-GAAP diluted net EPS to be in the range of $3.15 to $3.45.",
+      "Fiscal 2027 non-GAAP diluted net EPS estimates excludes $0.75 primarily related to restructuring and other charges, amortization of intangible assets, stock-based compensation expense and corresponding tax impacts.",
+      "For fiscal 2027, HP estimates free cash flow to be in the range of $2.9 to $3.1 billion.",
+      "• Fiscal 2026 GAAP diluted net earnings per share (\"EPS\") of $2.62, inclusive of tariff refunds, and down 1.1% from the prior year period",
+      "• Fiscal 2026 non-GAAP diluted net EPS of $3.33, inclusive of tariff refunds, and up 6.7% from the prior year period",
+      "• Fiscal 2026 net revenue of $60.5 billion, up 9.5% from the prior year period",
+      "• Fiscal 2026 net cash provided by operating activities of $4.0 billion, free cash flow of $3.3 billion",
+      "• Fiscal 2026 returned $2.3 billion to shareholders in the form of share repurchases and dividends"
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000048/hp73126exhibit991q326.htm",
+     "snippets": [
+      "• Third quarter GAAP diluted net EPS of $0.71, inclusive of an $0.11 favorable impact from tariff refunds, and down 11.3% year over year due in part to one-time tax and litigation benefits in the prior year period",
+      "• Third quarter non-GAAP diluted net EPS of $0.83, inclusive of an $0.11 favorable impact from tariff refunds, and up 10.7% from the prior year period",
+      "• Third quarter net revenue of $15.7 billion, up 12.5% from the prior year period",
+      "• Third quarter net cash provided by operating activities of $1.7 billion, free cash flow of $1.6 billion",
+      "• Third quarter returned $0.6 billion to shareholders in the form of share repurchases and dividends",
+      "GAAP net revenue ($B) $ 15.7 $ 13.9 12.5 %",
+      "GAAP operating margin 5.7 % 5.1 % 0.6 pts",
+      "GAAP net earnings ($B) $ 0.66 $ 0.76 (13 %)",
+      "GAAP diluted net EPS $ 0.71 $ 0.80 (11 %)",
+      "Non-GAAP operating margin 6.5 % 7.1 % (0.6) pts"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-22",
    "eps_surprises": [
     {
@@ -757,8 +1519,34 @@
     "rev_yoy_pct": 17.1,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.67,
-    "eps_yoy_pct": 438.7
+    "eps_yoy_pct": 438.7,
+    "eps_ttm": 4.17,
+    "price": 167.28,
+    "price_date": "2026-12-11",
+    "pe_ttm": 40.1,
+    "op_income_ttm": 191396000,
+    "ebitda_ttm": 360778000,
+    "cash_usd": 1121342000
    },
+   "guidance": [
+    {
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526447249/hubs-ex99_1.htm",
+     "snippets": [
+      "• Total revenue is expected to be in the range of $945.0 million to $947.0 million, up 12% year over year on an as-reported basis and in constant currency.",
+      "• Non-GAAP operating income is expected to be in the range of $216.0 million to $217.0 million, representing a 23% operating income margin.",
+      "• Non-GAAP net income per common share is expected to be in the range of $3.85 to $3.87.",
+      "• Total revenue is expected to be in the range of $3.685 billion to $3.687 billion, up 18% year over year on an as-reported basis and 16% in constant currency.",
+      "• Non-GAAP operating income is expected to be in the range of $772.0 million to $773.0 million, representing a 21% operating income margin.",
+      "• Non-GAAP net income per common share is expected to be in the range of $13.59 to $13.61."
+     ]
+    },
+    {
+     "date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526414965/d183135dex991.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-02-09",
    "eps_surprises": [
     {
@@ -796,8 +1584,58 @@
     "rev_yoy_pct": 20.9,
     "eps_q_end": "2026-09-26",
     "eps_gaap_diluted": 0.6,
-    "eps_yoy_pct": -33.3
+    "eps_yoy_pct": -33.3,
+    "eps_ttm": -2.42,
+    "price": 54.65,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "pe_ttm_1y_ago": 1317.0,
+    "op_income_ttm": 1762000000,
+    "ebitda_ttm": 13481000000,
+    "debt_usd": 46585000000,
+    "cash_usd": 21846000000,
+    "net_debt_usd": 24739000000,
+    "net_debt_ebitda": 1.84,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EPS г/г -33.3%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+     "snippets": [
+      "Revenue ($B) $15.0 - $16.0",
+      "Gross margin 37.1% 38.0%",
+      "Tax Rate 31% 11%",
+      "Earnings (Loss) Per Share Attributable to Intel—Diluted $0.10 $0.25",
+      "Acquisition-related adjustments 0.2 %",
+      "Share-based compensation 0.7 %",
+      "GAAP tax rate 31 %",
+      "Non-GAAP tax rate 11 %",
+      "GAAP earnings (loss) per share attributable to Intel—diluted $ 0.10",
+      "Acquisition-related adjustments 0.01"
+     ]
+    },
+    {
+     "date": "2026-07-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm",
+     "snippets": [
+      "Revenue $15.8-16.8 billion",
+      "Gross margin 41.0% 42.0%",
+      "Tax Rate 1% 11%",
+      "Earnings (Loss) Per Share Attributable to Intel—Diluted $0.31 $0.38",
+      "Acquisition-related adjustments 0.3 %",
+      "Share-based compensation 0.7 %",
+      "GAAP tax rate 1 %",
+      "Income tax effects 10 %",
+      "Non-GAAP tax rate 11 %",
+      "GAAP earnings (loss) per share attributable to Intel—diluted $ 0.31"
+     ]
+    }
+   ],
    "next_earnings": "2027-01-20",
    "eps_surprises": [
     {
@@ -829,8 +1667,51 @@
     "rev_yoy_pct": 336.0,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.35,
-    "eps_yoy_pct": -137.7
+    "eps_yoy_pct": 137.7,
+    "eps_ttm": 1.41,
+    "price": 29.0,
+    "price_date": "2026-12-11",
+    "pe_ttm": 20.6,
+    "op_income_ttm": -1270456000,
+    "ebitda_ttm": -1012953000,
+    "debt_usd": 65610000,
+    "cash_usd": 209454000,
+    "net_debt_usd": -143844000,
+    "net_debt_ebitda": "EBITDA ≤ 0",
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "EBITDA ≤ 0"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-ex99_1.htm",
+     "snippets": [
+      "Singh continued, “IonQ’s strong balance sheet, including $3.7 billion in cash and equivalents pro forma with our recent equity offering, gives us incredible financial firepower to continue investing in our technology, manufacturing infrastructure, and commercial capabilities as we scale the business and capitalize on the growing demand for quantum solutions.”",
+      "● Recognized revenue of $173.8 million for the third quarter, which represents 336% year-on-year growth",
+      "● Cash, cash equivalents, and investments were $1.7 billion as of September 30, 2026 and $3.7 billion pro-forma for the $2.0 billion equity offering that closed on October 16, 2026",
+      "● Net income attributable to IonQ was $564.0 million and GAAP EPS was $1.42 for the third quarter, reflecting the non-cash mark-to-market impact of warrants",
+      "● Adjusted EBITDA loss was ($133.6) million and Adjusted EPS was ($0.29) for the third quarter *",
+      "● For the full year 2026, IonQ is raising its revenue guidance to between $505 million and $515 million.",
+      "For the full year, IonQ expects strong growth of 110% year-on-year in its quantum computing revenue",
+      "IonQ Announces Record 3Q26 Revenues and Raises FY2026 Guidance to $505 - $515 Million as Backlog Grows to $1.2 Billion",
+      "● Raises Full Year Revenue Guidance to $505 to $515 Million and Expects 110% Year-Over-Year Growth in Quantum Computing"
+     ]
+    },
+    {
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526335040/ionq-ex99_1.htm",
+     "snippets": [
+      "● For the full year 2026, IonQ is raising its revenue expectations to between $280 million and $290 million.",
+      "For the full year, IonQ continues to expect strong organic growth of 100% year-on-year",
+      "● Generated Strong Organic Revenue Growth Driven by Record Quantum Computer Deployments, Reinforcing Confidence in Achieving 100% Organic Growth for Full Year 2026",
+      "● Raises Full Year Guidance to between $280 and $290 Million as Remaining Performance Obligations Grow 297% Year-on-Year",
+      "“Second quarter revenue of $80.1 million again exceeded our guidance, reflecting continued customer demand across our expanding quantum platform.”",
+      "We are pleased to raise our revenue guidance to a new record level of $290 million at the high end and continue to be confident in delivering organic growth of 100% year-on-year for the full year 2026.”"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-23",
    "eps_surprises": [
     {
@@ -862,8 +1743,41 @@
     "rev_yoy_pct": 21.7,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.49,
-    "eps_yoy_pct": -23.6
+    "eps_yoy_pct": -23.6,
+    "eps_ttm": 8.26,
+    "price": 402.67,
+    "price_date": "2026-12-11",
+    "pe_ttm": 48.7,
+    "pe_ttm_1y_ago": 72.3,
+    "op_income_ttm": 3284100000,
+    "ebitda_ttm": 3564100000,
+    "cash_usd": 2978100000
    },
+   "flags": [
+    "EPS г/г -23.6%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+     "snippets": [
+      "• Worldwide da Vinci procedure growth of approximately 14% to 15% in 2026.",
+      "• Non-GAAP* gross profit margin to be within a range of 68.7% to 69.3% of revenue in 2026.",
+      "This range includes an estimated impact from tariffs of 0.9% of revenue (excluding recognized tariff refunds).",
+      "• Non-GAAP* operating expense growth of 11% to 13% in 2026."
+     ]
+    },
+    {
+     "date": "2026-07-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000047/q226ex-991earningsrelease.htm",
+     "snippets": [
+      "• Worldwide da Vinci procedure growth of approximately 13.5% to 15.5% in 2026.",
+      "• Non-GAAP* gross profit margin to be within a range of 68.0% to 69.0% of revenue in 2026.",
+      "This range includes an estimated impact from tariffs of 1.0% of revenue.",
+      "• Non-GAAP* operating expense growth of 11% to 13% in 2026."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-20",
    "eps_surprises": [
     {
@@ -898,8 +1812,40 @@
     "rev_yoy_pct": 5.9,
     "eps_q_end": "2026-09-27",
     "eps_gaap_diluted": 0.09,
-    "eps_yoy_pct": -95.8
+    "eps_yoy_pct": -95.8,
+    "eps_ttm": 6.59,
+    "price": 258.48,
+    "price_date": "2026-12-11",
+    "pe_ttm": 39.2,
+    "pe_ttm_1y_ago": 20.3,
+    "op_income_ttm": 21767000000,
+    "ebitda_ttm": 29858000000,
+    "debt_usd": 49933000000,
+    "cash_usd": 16910000000,
+    "net_debt_usd": 33023000000,
+    "net_debt_ebitda": 1.11,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "P/E вырос 20.3 → 39.2 — цена обогнала прибыль",
+    "EPS г/г -95.8%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm",
+     "snippets": [
+      "The program is expected to be substantially completed by the end of fiscal year 2029 with estimated costs between $650 - $750 million, and include site and supplier exit costs, decommissioning and asset impairment costs."
+     ]
+    },
+    {
+     "date": "2026-07-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000146/a2026q2exhibit992.htm",
+     "snippets": [
+      "The program is expected to be substantially completed by the end of fiscal year 2029 with estimated costs between $650 - $750 million, and include site and supplier exit costs, decommissioning and asset impairment costs."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-26",
    "eps_surprises": [
     {
@@ -931,8 +1877,43 @@
     "rev_yoy_pct": -8.7,
     "eps_q_end": "2026-08-31",
     "eps_gaap_diluted": 1.19,
-    "eps_yoy_pct": -48.0
+    "eps_yoy_pct": -48.0,
+    "debt_usd": 5874995000,
+    "cash_usd": 1498890000,
+    "net_debt_usd": 4376105000,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "выручка г/г -8.7%",
+    "EPS г/г -48.0%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026062287/ex991-2026831x8kq3.htm",
+     "snippets": [
+      "Average Sales Price $370,000 - $380,000",
+      "Gross Margin % on Home Sales 15.5% - 16.0%",
+      "SG&A as a % of Home Sales 8.7% - 9.0%",
+      "Financial Services Operating Earnings $90 million - $95 million",
+      "We delivered 20,840 homes, within our guidance of 20,500 to 21,500, generated 20,879 new orders and produced total revenues of $8.0 billion.",
+      "We expect our average sales price to be in the range of approximately $370,000 to $380,000 and our SG&A to improve toward 8.7% to 9.0%."
+     ]
+    },
+    {
+     "date": "2026-06-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026042551/ex991-2026531x8kq1.htm",
+     "snippets": [
+      "Average Sales Price $375,000 - $380,000",
+      "Gross Margin % on Home Sales Approximately 16%",
+      "SG&A as a % of Home Sales 8.8% - 9.0%",
+      "Financial Services Operating Earnings $95 million - $100 million",
+      "Stuart Miller, Executive Chairman, Chief Executive Officer and President of Lennar, said, \"Our second quarter of fiscal year 2026 was defined by the same stubborn headwinds that have challenged the housing market for the past several years – persistently elevated mortgage rates, constrained affordability, and cautious consumer sentiment, exacerbated by geopolitical uncertainty creating a resurgent inflation reading of 4.2% driven by higher energy prices.",
+      "\"We delivered 20,519 homes, within our guidance of 20,000 to 21,000, generated 21,749 new orders and produced earnings per share of $1.31 excluding mark-to-market losses.",
+      "We expect our average sales price to be in the range of approximately $375,000 to $380,000 and our SG&A to improve toward 8.8% to 9.0%."
+     ]
+    }
+   ],
    "next_earnings": "2026-12-16",
    "eps_surprises": [
     {
@@ -964,8 +1945,55 @@
     "rev_yoy_pct": 9.3,
     "eps_q_end": "2026-10-30",
     "eps_gaap_diluted": 2.98,
-    "eps_yoy_pct": 3.5
+    "eps_yoy_pct": 3.5,
+    "eps_ttm": 11.93,
+    "price": 228.63,
+    "price_date": "2026-12-11",
+    "pe_ttm": 19.2,
+    "pe_ttm_1y_ago": 20.5,
+    "op_income_ttm": 10386000000,
+    "ebitda_ttm": 12985000000,
+    "debt_usd": 39819000000,
+    "cash_usd": 3428000000,
+    "net_debt_usd": 36391000000,
+    "net_debt_ebitda": 2.8,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit991-10302026.htm",
+     "snippets": [
+      "(NYSE: LOW) today reported net earnings of $1.7 billion and diluted earnings per share (EPS) of $2.98 for the quarter ended October 30, 2026, compared to diluted EPS of $2.88 in the third quarter of 2025.",
+      "During the third quarter ended October 30, 2026, the company recognized $96 million in pre-tax expenses associated with acquisition-related intangible asset amortization for Foundation Building Materials (FBM) and Artisan Design Group (ADG).",
+      "The company also recognized a positive pre-tax impact of approximately $250 million associated with IEEPA tariff refunds.",
+      "Both diluted EPS and adjusted diluted EPS 1 include a $0.34 positive impact from IEEPA tariff refunds.",
+      "Total sales for the quarter were $22.8 billion, compared to $20.8 billion in the prior-year quarter.",
+      "Comparable sales for the quarter increased 1.8%, driven by a 17.4% increase in online sales as well as solid performance in Pro and home services sales.",
+      "• Total sales of approximately $92.5 billion (previously $92.0 billion)",
+      "• Comparable sales expected to be up approximately +0.5% compared to prior year (previously flat)",
+      "• Operating income as a percentage of sales (operating margin) of approximately 11.1% (previously 11.2%)",
+      "• Adjusted 1 operating income as a percentage of sales (adjusted operating margin) of approximately 11.5%"
+     ]
+    },
+    {
+     "date": "2026-08-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000113/exhibit991-07312026.htm",
+     "snippets": [
+      "(NYSE: LOW) today reporte d net earnings of $2.4 billion and diluted earnings per share (EPS) of $4.27 for the quarter ended July 31, 2026, compared to diluted EPS of $4.27 in the second quarter of 2025.",
+      "During the second quarter ended July 31, 2026, the company recognized $96 million in pre-tax expenses associated with the acquisitions of Foundation Building Materials (FBM) and Artisan Design Group (ADG).",
+      "Both diluted EPS and adjusted diluted EPS 1 include an $0.11 benefit from IEEPA tariff refunds.",
+      "Total sales for the quarter were $26.0 billion, compared to $24.0 billion in the prior-year quarter.",
+      "Comparable sales for the quarter increased 0.2%, driven by strong performance in Pro and home services sales, as well as a 15.7% increase in online sales, partially offset by persistent DIY macro pressures.",
+      "During the quarter, the company paid $673 million in dividends.",
+      "• Total sales of $92.0 billion (previously $92.0 to 94.0 billion)",
+      "• Comparable sales expected to be flat as compared to prior year (previously flat to up 2%)",
+      "• Operating income as a percentage of sales (operating margin) of 11.2% (previously 11.2% to 11.4%)",
+      "• Adjusted 1 operating income as a percentage of sales (adjusted operating margin) of 11.6%"
+     ]
+    }
+   ],
+   "next_earnings": "2027-05-18",
    "eps_surprises": [
     {
      "period": "2026-12-31",
@@ -996,8 +2024,40 @@
     "rev_yoy_pct": 78.4,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 4.98,
-    "eps_yoy_pct": 283.1
+    "eps_yoy_pct": 283.1,
+    "eps_ttm": 11.23,
+    "price": 48.0,
+    "price_date": "2026-12-11",
+    "pe_ttm": 4.3,
+    "pe_ttm_1y_ago": 10.9,
+    "op_income_ttm": 493359747,
+    "ebitda_ttm": 562267627,
+    "debt_usd": 477345870,
+    "cash_usd": 578774436,
+    "net_debt_usd": -101428566,
+    "net_debt_ebitda": -0.18,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000055/lpg-ex99d1.htm",
+     "snippets": [
+      "In the U.S., strong export demand was offset by robust NGL production and elevated inventories, keeping propane below 40% of WTI."
+     ]
+    },
+    {
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596993/000159699326000038/lpg-20260805xex99d1.htm",
+     "snippets": [
+      "This caused significant volatility in crude and refined products, with average monthly Brent prices rising to $133 per barrel in April from $68 per barrel at the start of the year.",
+      "Despite higher crude prices, average LPG prices declined over the quarter, especially in the Far East, where monthly propane prices fell from $909 per metric ton in March to $657 per metric ton by quarter-end.",
+      "Relative to crude, Far East propane weakened from 66% of Brent in the first calendar quarter of 2026 (“Q1 2026”) to 59% in Q2 2026.",
+      "Propane averaged 34% of WTI during Q2 2026, compared with 39% in Q1 2026 and 51% in Q2 2025.",
+      "Butane also weakened from 51% of WTI in Q1 2026 to 47% in Q2 2026, but held up better due to demand for more evenly split cargoes, particularly from India after the loss of Middle Eastern supply."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-03",
    "eps_surprises": [
     {
@@ -1029,8 +2089,48 @@
     "rev_yoy_pct": 26.1,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 3.83,
-    "eps_yoy_pct": 264.8
+    "eps_yoy_pct": 264.8,
+    "eps_ttm": 29.32,
+    "price": 687.34,
+    "price_date": "2026-12-11",
+    "pe_ttm": 23.4,
+    "pe_ttm_1y_ago": 28.9,
+    "op_income_ttm": 79380000000,
+    "ebitda_ttm": 104300000000,
+    "debt_usd": 83664000000,
+    "cash_usd": 11222000000,
+    "net_debt_usd": 72442000000,
+    "net_debt_ebitda": 0.69,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+     "snippets": [
+      "We expect fourth quarter 2026 total revenue to be in the range of $73-76 billion.",
+      "Our guidance assumes foreign currency is an approximately 1% headwind to year-over-year total revenue growth, based on current exchange rates.",
+      "We are raising our expense outlook to incorporate the $9.9 billion charge related to legal proceedings recognized in the third quarter.",
+      "We now expect full year 2026 total expenses to be in the range of $175-179 billion.",
+      "At a segment level, we now expect Reality Labs losses to decline compared to 2025 to a range of $18-19 billion.",
+      "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $135-145 billion, narrowed from our prior outlook of $130-145 billion.",
+      "Absent any changes to our tax landscape, we expect our fourth quarter 2026 tax rate to be between 15-17%.",
+      "Separately, we remain focused on improving Reality Labs profitability and expect losses to narrow next year to around $15 billion as we reallocate investment toward other priority areas, primarily AI."
+     ]
+    },
+    {
+     "date": "2026-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/meta-06302026xexhibit991.htm",
+     "snippets": [
+      "We expect third quarter 2026 total revenue to be in the range of $61-64 billion.",
+      "Our guidance assumes foreign currency is an approximately 1% headwind to year-over-year total revenue growth, based on current exchange rates.",
+      "We are raising the lower-end of our expense outlook to incorporate the $2.4 billion charges related to legal proceedings recognized in the second quarter.",
+      "We now expect full year 2026 total expenses to be in the range of $165-169 billion.",
+      "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $130-145 billion, narrowed from our prior outlook of $125-145 billion.",
+      "Absent any changes to our tax landscape, we expect our tax rate for the remaining quarters of 2026 to be between 15-17%, an increase from our prior outlook of 13-16%."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-26",
    "eps_surprises": [
     {
@@ -1062,8 +2162,46 @@
     "rev_yoy_pct": 61.0,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 26.59,
-    "eps_yoy_pct": 489.6
+    "eps_yoy_pct": 489.6,
+    "eps_ttm": 51.12,
+    "price": 347.71,
+    "price_date": "2026-12-11",
+    "pe_ttm": 6.8,
+    "pe_ttm_1y_ago": 19.7,
+    "op_income_ttm": 21870000000,
+    "ebitda_ttm": 25181000000,
+    "debt_usd": 3311000000,
+    "cash_usd": 12805000000,
+    "net_debt_usd": -9494000000,
+    "net_debt_ebitda": -0.38,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+     "snippets": [
+      "Distribution costs (in millions) $ 1,725",
+      "Refining planned turnaround costs (in millions) $ 230",
+      "Depreciation and amortization (in millions) $ 390",
+      "Corporate (includes $60 million of D&A) $ 300",
+      "MPLX will receive $750 million of the proceeds, representing a 9x multiple on forecast 2027 adjusted EBITDA of the associated logistics assets.",
+      "MPC’s 2026 capital spending outlook (excluding MPLX) is $1.5 billion."
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000060/mpcq22026earningsrelease.htm",
+     "snippets": [
+      "Distribution costs (in millions) $ 1,650",
+      "Refining planned turnaround costs (in millions) $ 290",
+      "Depreciation and amortization (in millions) $ 390",
+      "Corporate (includes $30 million of D&A) $ 260",
+      "MPC’s 2026 capital spending outlook (excluding MPLX) is $1.5 billion.",
+      "MPLX is increasing its 2026 growth capital spending outlook by $500 million, to $2.9 billion, primarily reflecting the accelerated execution of the Gulf Coast fractionation project to meet global demand for U.S."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-01",
    "eps_surprises": [
     {
@@ -1095,8 +2233,56 @@
     "rev_yoy_pct": 4.7,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.04,
-    "eps_yoy_pct": -12.1
+    "eps_yoy_pct": -12.1,
+    "eps_ttm": 0.98,
+    "price": 139.17,
+    "price_date": "2026-12-11",
+    "pe_ttm": 142.0,
+    "pe_ttm_1y_ago": 13.1,
+    "debt_usd": 53800000000,
+    "cash_usd": 9550000000,
+    "net_debt_usd": 44250000000,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "flags": [
+    "P/E 142.0 > 60",
+    "P/E вырос 13.1 → 142.0 — цена обогнала прибыль",
+    "EPS г/г -12.1%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+     "snippets": [
+      "Sales To Be Between $66.8 Billion and $67.3 Billion",
+      "- Narrows and Raises Expected Non-GAAP EPS Range To Be Between $2.77",
+      "and $2.82; Outlook Now Includes One-Time Charge of $0.12 per Share Related to the Global",
+      "$66.8 billion to $67.3 billion",
+      "$66.3 billion to $67.3 billion",
+      "Approximately 81%",
+      "Approximately 81%",
+      "$42.4 billion to $42.9 billion",
+      "$42.0 billion to $42.7 billion",
+      "***Includes one-time charges of $3.62 per share"
+     ]
+    },
+    {
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+     "snippets": [
+      "- Narrows and Raises Expected Worldwide Sales Range To Be Between $66.3 Billion and $67.3 Billion",
+      "- Now Expects Non-GAAP EPS To Be Between $2.66 and $2.76; Outlook Includes Charges of $2.43 per Share for the Acquisition of Terns,",
+      "Comprised of a One-Time Charge of $2.31 per Share as Well as Costs of Approximately $0.12 per Share To Finance the Acquisition and Advance",
+      "$66.3 billion to $67.3 billion",
+      "$65.8 billion to $67.0 billion",
+      "Approximately 81%",
+      "Approximately 82%",
+      "$42.0 billion to $42.7 billion",
+      "$36.0 billion to $36.8 billion",
+      "Approximately $1.4 billion expense"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-02",
    "eps_surprises": [
     {
@@ -1128,8 +2314,48 @@
     "rev_yoy_pct": 29.2,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.38,
-    "eps_yoy_pct": -174.5
+    "eps_yoy_pct": 174.5,
+    "eps_ttm": -7.1,
+    "price": 235.11,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -2930000000,
+    "ebitda_ttm": -2691000000,
+    "debt_usd": 591000000,
+    "cash_usd": 1195000000,
+    "net_debt_usd": -604000000,
+    "net_debt_ebitda": "EBITDA ≤ 0",
+    "debt_tag": "parts"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EBITDA ≤ 0"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm",
+     "snippets": [
+      "Intismeran autogene in combination with KEYTRUDA® (pembrolizumab) reduced the risk of recurrence or death by 42% (HR=0.58) and the risk of distant metastasis or death by 38% (HR=0.62), compared with KEYTRUDA alone, in the intention-to-treat population.",
+      "The benefit was greater after six months, following the intismeran immunization regimen, as intismeran plus KEYTRUDA reduced the risk of recurrence or death by 58% (piecewise HR=0.42 [95% CI, 0.30–0.58]) compared to KEYTRUDA alone in a pre-specified sensitivity analysis.",
+      "Improves 2026 GAAP operating expense outlook by approximately $0.2 billion from previous estimate",
+      "“Building on this momentum, we increased our full-year revenue growth outlook to 15%-25%, while continuing to reduce costs and strengthen our balance sheet.",
+      "Revenue: The Company now expects total revenue growth of 15% to 25% in 2026, exceeding its previous outlook of up to 10% growth.",
+      "Cash and Investments: The Company now expects year-end 2026 cash and investments of approximately $8.1 billion to $8.3 billion, increased from its previous outlook of $4.7 billion to $5.2 billion.",
+      "This outlook excludes additional drawdowns from the approximately $0.9 billion remaining available under the Company's credit facility."
+     ]
+    },
+    {
+     "date": "2026-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm",
+     "snippets": [
+      "The Company recently presented positive five-year Phase 2b adjuvant melanoma data at the 2026 American Society of Clinical Oncology (ASCO) Annual Meeting, which showed a sustained benefit with intismeran in combination with KEYTRUDA, reducing the risk of recurrence or death by 49% compared to KEYTRUDA alone.",
+      "Improves 2026 GAAP operating expense outlook by approximately $0.2 billion from previous estimate and improves expected 2026 year-end cash balance to $4.7 - 5.2 billion",
+      "Revenue: The Company is targeting up to 10% growth from 2025 revenue and expects 2026 revenue split to be approximately 50% U.S.",
+      "Moderna expects approximately 55% of its second half 2026 revenue to be recognized in the third quarter."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-11",
    "eps_surprises": [
     {
@@ -1156,13 +2382,59 @@
   },
   "MU": {
    "edgar": {
-    "rev_q_end": "2026-05-28",
-    "rev_q_usd": 41456000000,
-    "rev_yoy_pct": 345.7,
-    "eps_q_end": "2026-05-28",
-    "eps_gaap_diluted": 24.67,
-    "eps_yoy_pct": 1368.5
+    "rev_q_end": "2026-09-03",
+    "rev_q_usd": 54229000000,
+    "rev_yoy_pct": 379.3,
+    "rev_q_derived": true,
+    "eps_q_end": "2026-09-03",
+    "eps_gaap_diluted": 32.93,
+    "eps_yoy_pct": 1059.5,
+    "eps_q_derived": true,
+    "eps_ttm": 74.27,
+    "price": 756.75,
+    "price_date": "2026-12-11",
+    "pe_ttm": 10.2,
+    "pe_ttm_1y_ago": 34.0,
+    "op_income_ttm": 99340000000,
+    "ebitda_ttm": 108843000000,
+    "debt_usd": 2792000000,
+    "cash_usd": 38364000000,
+    "net_debt_usd": -35572000000,
+    "net_debt_ebitda": -0.33,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+     "snippets": [
+      "$61.5 billion ± $1.5 billion $61.5 billion ± $1.5 billion",
+      "Approximately 85.95% Approximately 86.25%",
+      "Approximately $2.31 billion Approximately $2.06 billion",
+      "$37.84 ± $1.00 $38.15 ± $1.00",
+      "$61.5 billion ± $1.5 billion — $61.5 billion ± $1.5 billion",
+      "Approximately 85.95% 0.30 % A Approximately 86.25%",
+      "Approximately $2.31 billion $253 million B Approximately $2.06 billion",
+      "$37.84 ± $1.00 $0.31 A, B, C $38.15 ± $1.00",
+      "Investments in capital expenditures, net (2) were $10.77 billion for the fourth quarter of 2026 and $27.37 billion for the full year of 2026.",
+      "Adjusted free cash flow (2) was $33.20 billion for the fourth quarter of 2026 and $62.31 billion for the full year of 2026."
+     ]
+    },
+    {
+     "date": "2026-06-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/a2026q3ex991-pressrelease.htm",
+     "snippets": [
+      "$50.0 billion ± $1.0 billion $50.0 billion ± $1.0 billion",
+      "Approximately 86% Approximately 86%",
+      "Approximately $1.86 billion Approximately $1.65 billion",
+      "$30.73 ± $1.00 $31.00 ± $1.00",
+      "$50.0 billion ± $1.0 billion — $50.0 billion ± $1.0 billion",
+      "Approximately 86% — % A Approximately 86%",
+      "Approximately $1.86 billion $205 million B Approximately $1.65 billion",
+      "$30.73 ± $1.00 $0.27 A, B, C $31.00 ± $1.00"
+     ]
+    }
+   ],
    "next_earnings": "2026-12-17",
    "eps_surprises": [
     {
@@ -1194,8 +2466,41 @@
     "rev_yoy_pct": -4.3,
     "eps_q_end": "2026-08-31",
     "eps_gaap_diluted": 0.48,
-    "eps_yoy_pct": -2.0
+    "eps_yoy_pct": -2.0,
+    "eps_ttm": 2.08,
+    "price": 34.16,
+    "price_date": "2026-12-11",
+    "pe_ttm": 16.4,
+    "pe_ttm_1y_ago": 34.7,
+    "debt_usd": 7942000000,
+    "cash_usd": 6903000000,
+    "net_debt_usd": 1039000000,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "выручка г/г -4.3%",
+    "EPS г/г -2.0%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+     "snippets": [
+      "• Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.",
+      "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026.",
+      "NIKE expects approximately $0.3 billion to be recognized in fiscal 2027."
+     ]
+    },
+    {
+     "date": "2026-06-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000076/q4fy26exhibit991er.htm",
+     "snippets": [
+      "• Full year revenues were $46.4 billion, flat on a reported basis and down 2 percent on a currency-neutral basis*",
+      "In fiscal 2026, the Company returned approximately $2.5 billion to shareholders, including:",
+      "3 Included in NIKE Brand revenues are sales of Jordan Brand products which were $7,034 million in fiscal 2026 compared to $7,270 million in fiscal 2025, down 3% on a reported basis and down 5% on a currency-neutral basis."
+     ]
+    }
+   ],
    "next_earnings": "2026-12-16",
    "eps_surprises": [
     {
@@ -1227,8 +2532,54 @@
     "rev_yoy_pct": 103.2,
     "eps_q_end": "2026-10-25",
     "eps_gaap_diluted": 2.7,
-    "eps_yoy_pct": 107.7
+    "eps_yoy_pct": 107.7,
+    "eps_ttm": 9.31,
+    "price": 127.53,
+    "price_date": "2026-12-11",
+    "pe_ttm": 13.7,
+    "pe_ttm_1y_ago": 44.8,
+    "op_income_ttm": 239089000000,
+    "ebitda_ttm": 243279000000,
+    "debt_usd": 32371000000,
+    "cash_usd": 29089000000,
+    "net_debt_usd": 3282000000,
+    "net_debt_ebitda": 0.01,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+     "snippets": [
+      "• Revenue is expected to be $130.0 billion, plus or minus 3%.",
+      "• GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.",
+      "• GAAP and non-GAAP operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively.",
+      "• For the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%, excluding any discrete items and material changes to NVIDIA’s tax environment.",
+      "• Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago.",
+      "GAAP gross margin 71.0% - 72.0%",
+      "Non-GAAP gross margin 71.0% - 72.0%",
+      "GAAP operating expenses $ 11.0",
+      "Non-GAAP operating expenses $ 10.7",
+      "During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends."
+     ]
+    },
+    {
+     "date": "2026-08-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm",
+     "snippets": [
+      "• Revenue is expected to be $108.0 billion, plus or minus 2%.",
+      "• GAAP and non-GAAP gross margins are expected to be 74.0%, plus or minus 50 basis points.",
+      "• GAAP and non-GAAP operating expenses are expected to be approximately $9.2 billion and $9.0 billion, respectively.",
+      "For the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%, excluding any discrete items and material changes to NVIDIA’s tax environment.",
+      "• Second-quarter revenue was $89.0 billion, up 18% from the previous quarter and up 117% from a year ago.",
+      "• Announced strategic partnerships to establish independent compute financing platforms with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to mobilize over $500 billion of third-party capital for the buildout of AI infrastructure over time, subject to definitive agreements.",
+      "GAAP gross margin 74.0 %",
+      "Non-GAAP gross margin 74.0 %",
+      "GAAP operating expenses $ 9.2",
+      "Non-GAAP operating expenses $ 9.0"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-23",
    "eps_surprises": [
     {
@@ -1286,8 +2637,39 @@
     "rev_yoy_pct": 50.1,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": -0.2,
-    "eps_yoy_pct": -45.9
+    "eps_yoy_pct": 45.9,
+    "eps_ttm": -0.65,
+    "price": 27.84,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -57613000,
+    "ebitda_ttm": -45845000,
+    "debt_usd": 40422000,
+    "cash_usd": 88899000,
+    "net_debt_usd": -48477000,
+    "net_debt_ebitda": "EBITDA ≤ 0",
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EBITDA ≤ 0"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm",
+     "snippets": [
+      "For the fourth quarter of 2026, Ouster expects to achieve $61 million to $64 million in total revenue."
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026054297/exhibit991-6302026.htm",
+     "snippets": [
+      "For the third quarter of 2026, Ouster expects to achieve $54.5 million to $57.5 million in total revenue."
+     ]
+    }
+   ],
    "next_earnings": "2027-03-01",
    "eps_surprises": [
     {
@@ -1319,8 +2701,58 @@
     "rev_yoy_pct": 39.2,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 0.57,
-    "eps_yoy_pct": 21.3
+    "eps_yoy_pct": 21.3,
+    "eps_ttm": 0.57,
+    "price": 439.82,
+    "price_date": "2026-12-11",
+    "pe_ttm": 771.6,
+    "pe_ttm_1y_ago": 120.5,
+    "op_income_ttm": 482000000,
+    "ebitda_ttm": 1595000000,
+    "debt_usd": 1991500000,
+    "cash_usd": 2594000000,
+    "net_debt_usd": -602500000,
+    "net_debt_ebitda": -0.38,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "P/E 771.6 > 60",
+    "P/E вырос 120.5 → 771.6 — цена обогнала прибыль"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+     "snippets": [
+      "• Total revenue for the fiscal first quarter 2027 grew 39% year over year to $3.44 billion.",
+      "• Next-Generation Security ARR for the fiscal first quarter 2027 grew 66% year over year to $9.73 billion.",
+      "• Remaining performance obligations grew 35% year over year to $21.0 billion.",
+      "• GAAP operating income for the fiscal first quarter 2027 was $96 million, compared with GAAP operating income of $309 million for the fiscal first quarter 2026.",
+      "Non-GAAP operating income for the fiscal first quarter 2027 was $1.1 billion, compared with non-GAAP operating income of $746 million for the fiscal first quarter 2026.",
+      "• GAAP net income for the fiscal first quarter 2027 was $482 million, or $0.57 per diluted share, compared with GAAP net income of $334 million, or $0.47 per diluted share, for the fiscal first quarter 2026.",
+      "Non-GAAP net income for the fiscal first quarter 2027 was $881 million, or $1.05 per diluted share, compared with non-GAAP net income of $662 million, or $0.93 per diluted share, for the fiscal first quarter 2026.",
+      "• Net cash provided by operating activities for the fiscal first quarter 2027 was $1.9 billion, compared with net cash provided by operating activities of $1.8 billion for the fiscal first quarter 2026.",
+      "Adjusted free cash flow for fiscal first quarter 2027 was $1.9 billion, compared with adjusted free cash flow of $1.7 billion for the fiscal first quarter 2026.",
+      "Fiscal first quarter 2027 adjusted free cash flow margin was 56.2%."
+     ]
+    },
+    {
+     "date": "2026-09-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000019/ex991q426earningsrelease.htm",
+     "snippets": [
+      "• Next-Generation Security ARR of $9.54 billion to $9.56 billion, representing year-over-year growth of 63%.",
+      "• Remaining performance obligations of $20.8 billion to $20.9 billion, representing year-over-year growth of 34% to 35%.",
+      "• Total revenue in the range of $3.300 billion to $3.310 billion, representing year-over-year growth of 33% to 34%.",
+      "• Diluted non-GAAP net income per share in the range of $0.96 to $0.98, using 837 million to 844 million shares outstanding.",
+      "• Next-Generation Security ARR of $11.075 billion to $11.175 billion, representing year-over-year growth of 22% to 23%.",
+      "• Remaining performance obligations of $25.2 billion to $25.4 billion, representing year-over-year growth of 19% to 20%.",
+      "• Total revenue in the range of $14.10 billion to $14.20 billion, representing year-over-year growth of 23% to 24%.",
+      "• Non-GAAP operating margin of 29.5%.",
+      "• Diluted non-GAAP net income per share in the range of $4.16 to $4.19, using 844 million to 847 million shares outstanding.",
+      "• Adjusted free cash flow margin to be 38.0%."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-15",
    "eps_surprises": [
     {
@@ -1352,8 +2784,53 @@
     "rev_yoy_pct": 95.9,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.44,
-    "eps_yoy_pct": 144.4
+    "eps_yoy_pct": 144.4,
+    "eps_ttm": 1.42,
+    "price": 179.83,
+    "price_date": "2026-12-11",
+    "pe_ttm": 126.6,
+    "pe_ttm_1y_ago": 446.5,
+    "op_income_ttm": 3326241000,
+    "ebitda_ttm": 3355290000,
+    "debt_usd": 0,
+    "cash_usd": 3619414000,
+    "net_debt_usd": -3619414000,
+    "net_debt_ebitda": -1.08,
+    "debt_tag": "parts"
    },
+   "flags": [
+    "P/E 126.6 > 60"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+     "snippets": [
+      "• Revenue of between $2.649 - $2.653 billion.",
+      "• Adjusted income from operations of between $1.640 - $1.644 billion.",
+      "• We are raising our revenue guidance to between $8.530 - $8.534 billion.",
+      "commercial revenue guidance to in excess of $3.559 billion, representing a growth rate of at least 143%.",
+      "• We are raising our adjusted income from operations guidance to between $5.245 - $5.249 billion.",
+      "• We are raising our adjusted free cash flow guidance to between $4.8 - $5.0 billion.",
+      "Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance to 91% Y/Y Growth and U.S.",
+      "Comm Revenue Guidance to 143% Y/Y, Crushing Consensus Expectations"
+     ]
+    },
+    {
+     "date": "2026-08-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/a2026q2ex991pressrelease.htm",
+     "snippets": [
+      "• Revenue of between $2.160 – $2.164 billion.",
+      "• Adjusted income from operations of between $1.292 – $1.296 billion.",
+      "• We are raising our revenue guidance to between $8.150 – $8.158 billion.",
+      "commercial revenue guidance to in excess of $3.424 billion, representing a growth rate of at least 134%.",
+      "• We are raising our adjusted income from operations guidance to between $4.889 – $4.897 billion.",
+      "• We are raising our adjusted free cash flow guidance to between $4.5 – $4.7 billion.",
+      "Comm Revenue Growth of 149% Y/Y and Revenue Growth of 93% Y/Y; Raises FY 2026 Revenue Guidance to 82% Y/Y Growth and U.S.",
+      "Comm Revenue Guidance to 134% Y/Y, Crushing Consensus Expectations"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-01",
    "eps_surprises": [
     {
@@ -1388,8 +2865,46 @@
     "rev_yoy_pct": 15.6,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": -0.32,
-    "eps_yoy_pct": -13.5
+    "eps_yoy_pct": 13.5,
+    "eps_ttm": -1.38,
+    "price": 71.58,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -1165342000,
+    "ebitda_ttm": -909522000,
+    "debt_usd": 1189370000,
+    "cash_usd": 1093000000,
+    "net_debt_usd": 96370000,
+    "net_debt_ebitda": "EBITDA ≤ 0",
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EBITDA ≤ 0"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm",
+     "snippets": [
+      "Revenue for the quarter was $1.6 billion, up 16%​ ​year-over-year, and bookings were $1.7 billion, surpassing the high end of our guidance range, and​ ​down 12% year-over-year​​.",
+      "In the U.S., O18 users monetize​ ​50%+​ ​above U18 users; as we grow our O18 audience, we expect overall monetization will​3 ​improve.​ ​Q3 2026​ ​Year-Over-Year Growth %​ ​Year-Over-Two-Year Growth %​ ​DAUs​ ​Hours​ ​DAUs​ ​Hours​ ​U.S.",
+      "​Guidance​ ​For Q4’26, we expect revenue growth to be in the range of 4% to 12% year-over-year, and​ ​bookings to decline 10% to 15% year-over-year​ ​.",
+      "​The following table presents a reconciliation of net cash and cash equivalents provided by​ ​operating activities, the most directly comparable financial measure calculated in accordance with​ ​GAAP, to free cash flow (in millions):​ ​Guidance​ ​Three Months Ended​ ​December 31, 2026​ ​Reconciliation of net cash and cash equivalents provided by operating​ ​activities to free cash flow:​ ​Low​ ​High​ ​Net cash and cash equivalents provided by operating activities​ ​$ 190​ ​$ 275​ ​Add (deduct):​ ​Acquisition of property and equipment​ ​(380)​ ​(380)​ ​Free cash flow​ ​$ (190)​ ​$ (105)​ ​25​"
+     ]
+    },
+    {
+     "date": "2026-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026051059/ex991-robloxq22026earnin.htm",
+     "snippets": [
+      "That said,​ ​year-over-year bookings growth of 8%, landed at the low end of our guidance range.​​1​ ​The bookings shortfall reflects a decline in per hour monetization most notably with younger​ ​cohorts in the U.S.",
+      "Meanwhile, our other operating costs, which include DevEx fees, personnel costs,​ ​and certain infrastructure and trust & safety expenses, are recognized during the period.​ ​Guidance​ ​Our conviction in the ability to deliver 20%+ compounded top line growth over the long term has​ ​not changed.",
+      "In light of these changes, we are accelerating our previously announced​ ​transition to quarterly-only guidance by one quarter, issuing guidance for Q3, but not the full year.​ ​Given our long-term focus we do not believe annual guidance is a helpful tool for investors.​ ​For Q3 2026, we expect revenue to increase by 4% to 10% year-over-year, and bookings to​ ​decline 14% to 18% year-over-year​​5​​.",
+      "Additionally, we​ ​anticipate incremental investments in infrastructure to support AI-related initiatives like Build,​ ​Roblox Reality, and Moments.​ ​In Q3 2026, we expect operating cash flow in the range of $110 million to $175 million and free​ ​cash flow in the range of $(60) million to $5 million, including previously disclosed back-half​ ​loaded capital expenditures.",
+      "​The following table presents a reconciliation of net cash and cash equivalents provided by​ ​operating activities, the most directly comparable financial measure calculated in accordance with​ ​GAAP, to free cash flow (in millions):​ ​Guidance​ ​Three Months Ended​ ​September 30, 2026​ ​Reconciliation of net cash and cash equivalents provided by operating​ ​activities to free cash flow:​ ​Low​ ​High​ ​Net cash and cash equivalents provided by operating activities​ ​$ 110​ ​$ 175​ ​Add (deduct):​ ​Acquisition of property and equipment​ ​(170)​ ​(170)​ ​Free cash flow​ ​$ (60)​ ​$ 5​ ​23​"
+     ]
+    }
+   ],
    "next_earnings": "2027-02-03",
    "eps_surprises": [
     {
@@ -1421,8 +2936,57 @@
     "rev_yoy_pct": 31.8,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": -0.23,
-    "eps_yoy_pct": -28.1
+    "eps_yoy_pct": 28.1,
+    "eps_ttm": -1.18,
+    "price": 104.25,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -265324000,
+    "ebitda_ttm": -216544000,
+    "debt_usd": 322821000,
+    "cash_usd": 434709000,
+    "net_debt_usd": -111888000,
+    "net_debt_ebitda": "EBITDA ≤ 0",
+    "debt_tag": "parts"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EBITDA ≤ 0"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+     "snippets": [
+      "• Operating cash flow margin of 24%; free cash flow margin of 21%",
+      "Commenting on the company’s financial results, Kiran Choudary, Rubrik’s Chief Financial Officer, added, “Growing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage.",
+      "Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 2027 1 .",
+      "• Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026.",
+      "Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026.",
+      "Revenue normalized for material rights increased 40% year-over-year in the third quarter of fiscal 2027.",
+      "Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026.",
+      "• Gross Margin : GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026.",
+      "Non-GAAP gross margin was 81.2%, compared to 82.8% in the third quarter of fiscal 2026.",
+      "• Subscription ARR Contribution Margin : Subscription ARR contribution margin was 16.4% compared to 10.3% in the third quarter of fiscal 2026, reflecting the strong net new subscription ARR in the quarter and an improvement in operating leverage in the business."
+     ]
+    },
+    {
+     "date": "2026-08-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000055/rubrikinc-991pressrelease7.htm",
+     "snippets": [
+      "• Operating cash flow margin of 18%; free cash flow margin of 15%",
+      "Commenting on the company’s financial results, Kiran Choudary, Rubrik’s Chief Financial Officer, added, “Subscription ARR growth of 33%, expanding Subscription ARR contribution margins, and a raised outlook are a testament to our confidence in our solid execution at scale.",
+      "Adjusted net new Cloud ARR grew 20% year-over-year in the second quarter of fiscal 2027 1 .",
+      "▪ Revenue of $429 million to $431 million.",
+      "▪ Non-GAAP subscription ARR contribution margin of approximately 14%.",
+      "▪ Non-GAAP net income per share of $0.07 to $0.09.",
+      "▪ Subscription ARR between $1,880 million and $1,885 million.",
+      "▪ Revenue of $1,685 million to $1,693 million.",
+      "▪ Non-GAAP subscription ARR contribution margin of approximately 15.5%.",
+      "▪ Non-GAAP net income per share of $0.47 to $0.53."
+     ]
+    }
+   ],
    "next_earnings": "2027-03-15",
    "eps_surprises": [
     {
@@ -1454,8 +3018,51 @@
     "rev_yoy_pct": 377.9,
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 52.6,
-    "eps_yoy_pct": 6913.3
+    "eps_yoy_pct": 6913.3,
+    "eps_ttm": 125.12,
+    "price": 85.59,
+    "price_date": "2026-12-11",
+    "pe_ttm": 0.7,
+    "op_income_ttm": 20993000000,
+    "ebitda_ttm": 21149000000,
+    "debt_usd": 0,
+    "cash_usd": 5136000000,
+    "net_debt_usd": -5136000000,
+    "net_debt_ebitda": -0.24,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm",
+     "snippets": [
+      "Revenue $12,200 - $12,600 $12,200 - $12,600",
+      "Gross Margin 84.4% - 85.4% 84.5% - 85.5%",
+      "Operating Expenses $677 - $745 $540 - $560",
+      "Diluted Net Income Per Share N/A $55.00 - $57.00",
+      "(1) Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $9 million to $12 million.",
+      "The Company’s Non-GAAP operating expenses guidance excludes stock-based compensation expense, totaling approximately $137 million to $185 million.",
+      "Non-GAAP diluted net income per share guidance excludes these items totaling $146 million to $197 million.",
+      "• Expect second quarter 2027 revenue to be in the range of $12.2 billion to $12.6 billion, with expected Non-GAAP diluted net income per share on a pre-split basis in the range of $55.00 to $57.00 1 ."
+     ]
+    },
+    {
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026053346/sndkq4-26ex991xpressrelease.htm",
+     "snippets": [
+      "Revenue $10,300 - $10,800 $10,300 - $10,800",
+      "Gross Margin 83.0% - 84.9% 83.0% - 85.0%",
+      "Operating Expenses $574 - $614 $520 - $540",
+      "Diluted Net Income Per Share N/A $44.00 - $46.00",
+      "(1) Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $5 million to $7 million.",
+      "The Company’s Non-GAAP operating expenses guidance excludes stock-based compensation expense, totaling approximately $54 million to $74 million.",
+      "Non-GAAP diluted net income per share guidance excludes these items totaling $59 million to $81 million.",
+      "• Fiscal year 2026 revenue was $20.25 billion, up 175% year-over-year, with GAAP net income reported at $11.43 billion ($73.76 diluted net income per share).",
+      "Fiscal year 2026 Non-GAAP diluted net income per share was $70.88.",
+      "• Expect first quarter 2027 revenue to be in the range of $10.30 billion to $10.80 billion, with expected Non-GAAP diluted net income per share to be in the range of $44.00 to $46.00."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-27",
    "eps_surprises": [
     {
@@ -1487,8 +3094,47 @@
     "rev_yoy_pct": 4.2,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.18,
-    "eps_yoy_pct": 63.6
+    "eps_yoy_pct": 63.6,
+    "eps_ttm": 0.56,
+    "price": 12.74,
+    "price_date": "2026-12-11",
+    "pe_ttm": 22.7,
+    "pe_ttm_1y_ago": 48.3,
+    "debt_usd": 3862925000,
+    "cash_usd": 2809582000,
+    "net_debt_usd": 1053343000,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "guidance": [
+    {
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm",
+     "snippets": [
+      "SoFi now expects $5.04 billion of adjusted net revenue which is a year-over-year increase of 40%, $1.66 billion of adjusted EBITDA, $840.0 million of net income and $0.61 of EPS.",
+      "The company also introduced 2027 guidance of approximately $6.4 billion adjusted net revenue, $2.24 billion of adjusted EBITDA, $1.28 billion of net income and $0.90 of EPS, all of which are",
+      "The 2027 outlook represents approximately 27% adjusted net revenue growth and a net income margin of approximately 20%.",
+      "SoFi also delivered its 12th consecutive profitable quarter with adjusted net income of $243.0 million, and a return on tangible common equity of approximately 10% .",
+      "Fee-based revenue reached approximately $570.6 million , representing 42% of total revenue.",
+      "SoFi grew members 35% year-over-year to 17.1 million, adding a record 1.2 million members during the quarter, while products increased 44% to 26.7 million, including a record 2.2 million products added.",
+      "Products per member increased to approximately 1.56 from 1.47 a year ago and 51% of new products were opened by existing members.",
+      "Management now expects to deliver adjusted net revenue of approximately $5.04 billion which implies approximately 40% annual adjusted net revenue growth year-over-year.",
+      "Management now expects adjusted EBITDA of approximately $1.66 billion, which equates to an annual adjusted EBITDA margin of approximately 33% .",
+      "Management also continues to expect adjusted net income of approximately $840 million , which equates to a margin of approximately 17% , and adjusted EPS of approximately 61 cents per share."
+     ]
+    },
+    {
+     "date": "2026-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1818874/000181887426000050/a2026q2earningsrelease.htm",
+     "snippets": [
+      "Management now expects to deliver adjusted net revenue of approximately $4.75 billion to $4.85 billion which implies approximately 32% to 35% annual adjusted net revenue growth year-over-year.",
+      "Management continues to expect adjusted EBITDA of approximately $1.6 billion, which equates to an annual adjusted EBITDA margin of approximately 33% to 34%.",
+      "Management also continues to expect adjusted net income of approximately $825 million, which equates to a margin of approximately 17%, and adjusted EPS of approximately 60 cents per share.",
+      "This assumes an effective tax rate of approximately 22% for the full year 2026.",
+      "For 2026, management continues to expect to increase total members by at least 30% year-over-year.",
+      "Increases 2026 Adjusted Net Revenue Guidance to $4.75 billion to $4.85 billion"
+     ]
+    }
+   ],
    "next_earnings": "2027-01-28",
    "eps_surprises": [
     {
@@ -1523,8 +3169,46 @@
     "rev_yoy_pct": 61.0,
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 7.59,
-    "eps_yoy_pct": 212.3
+    "eps_yoy_pct": 212.3,
+    "eps_ttm": 19.07,
+    "price": 509.54,
+    "price_date": "2026-12-11",
+    "pe_ttm": 26.7,
+    "pe_ttm_1y_ago": 39.5,
+    "op_income_ttm": 5464000000,
+    "ebitda_ttm": 5744000000,
+    "debt_usd": 2383000000,
+    "cash_usd": 1258000000,
+    "net_debt_usd": 1125000000,
+    "net_debt_ebitda": 0.2,
+    "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "guidance": [
+    {
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+     "snippets": [
+      "• Revenue of $4.8 billion, plus or minus $100 million",
+      "• Non-GAAP diluted EPS of $9.20, plus or minus $0.20",
+      "Guidance regarding non-GAAP diluted EPS excludes known pre-tax charges related to estimated share-based compensation expenses of $0.30 per share.",
+      "For fiscal year 2027, the Company uses a projected non-GAAP income tax rate of 15.5%."
+     ]
+    },
+    {
+     "date": "2026-07-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000153/stxq42026pressreleasefinan.htm",
+     "snippets": [
+      "• Revenue of $4.1 billion, plus or minus $100 million",
+      "• Non-GAAP diluted EPS of $7.30, plus or minus $0.20",
+      "Guidance regarding non-GAAP diluted EPS excludes known pre-tax charges related to estimated share-based compensation expenses of $0.26 per share.",
+      "“Seagate’s strong fourth quarter exceeded our expectations for revenue and non-GAAP EPS, capping a fiscal 2026 in which we grew annual revenue 34%, delivered record profitability, and generated a record $3.1 billion in free cash flow.",
+      "For fiscal year 2026, the Company generated $3.7 billion in cash flow from operations, $3.1 billion in free cash flow, and returned $810 million of capital to shareholders through dividends and share repurchases.",
+      "Additionally, the Company strengthened its balance sheet position, reducing its overall debt by $302 million during the fiscal fourth quarter and $1.4 billion during fiscal year 2026, exiting the fiscal year with total debt of $3.6 billion.",
+      "During fiscal year 2025, the Company recorded $38 million of restructuring charges, of which $13 million was recorded to Cost of revenue and $25 million was recorded to Restructuring and other, net, within Operating expenses.",
+      "For fiscal year 2026, the Company uses a projected non-GAAP income tax rate of 15.5%."
+     ]
+    }
+   ],
    "next_earnings": "2027-01-25",
    "eps_surprises": [
     {
@@ -1556,8 +3240,36 @@
     "rev_yoy_pct": 5.3,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.12,
-    "eps_yoy_pct": -90.7
+    "eps_yoy_pct": -90.7,
+    "eps_ttm": 1.85,
+    "price": 22.53,
+    "price_date": "2026-12-11",
+    "pe_ttm": 12.2,
+    "pe_ttm_1y_ago": 7.9,
+    "op_income_ttm": 23579000000,
+    "ebitda_ttm": 43617000000,
+    "debt_usd": 134718000000,
+    "cash_usd": 10767000000,
+    "net_debt_usd": 123951000000,
+    "net_debt_ebitda": 2.84,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "P/E вырос 7.9 → 12.2 — цена обогнала прибыль",
+    "EPS г/г -90.7%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit992.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-07-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000294/t-2q2026exhibit992.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-01-27",
    "eps_surprises": [
     {
@@ -1589,8 +3301,51 @@
     "rev_yoy_pct": 7.1,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 2.65,
-    "eps_yoy_pct": 75.5
+    "eps_yoy_pct": 75.5,
+    "eps_ttm": 10.76,
+    "price": 164.3,
+    "price_date": "2026-12-11",
+    "pe_ttm": 15.3,
+    "pe_ttm_1y_ago": 11.8,
+    "op_income_ttm": 6747000000,
+    "ebitda_ttm": 9955000000,
+    "debt_usd": 14398000000,
+    "cash_usd": 4464000000,
+    "net_debt_usd": 9934000000,
+    "net_debt_ebitda": 1.0,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000051/a2026q3ex-99.htm",
+     "snippets": [
+      "• An updated GAAP and Adjusted EPS guidance range of $10.65 to $11.40, which includes approximately $2.14 in tariff refund benefits recognized to date.",
+      "Additionally, building on the strong returns generated by capital investments in 2026, the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027.",
+      "Net Sales of $27.1 billion in the third quarter were 7.1 percent higher than last year, reflecting a 6.9 percent increase in merchandise sales and a 19.3 percent increase in non-merchandise sales.",
+      "Third quarter operating income, which included a $301 million benefit from tariff refunds, was $1.7 billion, compared with prior-year GAAP operating income of $0.9 billion and Adjusted operating income of $1.1 billion.",
+      "The Company’s third quarter 2026 net interest expense was $95 million, compared with $115 million last year, reflecting higher interest income in the current year.",
+      "$10.65 - $11.40",
+      "$10.65 - $11.40",
+      "Note: The guidance includes tariff refund benefits of approximately $2.14 for the nine months ended October 31, 2026, but excludes any potential future refunds."
+     ]
+    },
+    {
+     "date": "2026-08-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000034/a2026q2ex-99.htm",
+     "snippets": [
+      "• An updated GAAP and Adjusted EPS guidance range of $9.90 to $10.90, which includes second quarter tariff refund benefits of approximately $1.65.",
+      "Excluding tariff refunds, the midpoint of the guidance range reflects a $0.75 increase versus prior guidance of $7.50 to $8.50.",
+      "Net Sales of $26.5 billion in the second quarter were 5.3 percent higher than last year, reflecting a 5.0 percent increase in merchandise sales and a 20.1 percent increase in non-merchandise sales.",
+      "Second quarter operating income, which included a $994 million benefit from tariff refunds, was $2.6 billion, compared with prior-year operating income of $1.3 billion .",
+      "The Company’s second quarter 2026 net interest expense was $98 million, compared with $116 million last year, reflecting higher interest income in the current year.",
+      "Second quarter capital expenditures of $1.4 billion were 27 percent higher than last year, driven primarily by increased investments in store remodels and new stores.",
+      "$9.90 - $10.90",
+      "$9.90 - $10.90",
+      "Note: The guidance includes second quarter tariff refund benefits of approximately $1.65, but excludes any potential future refunds."
+     ]
+    }
+   ],
    "next_earnings": "2027-03-03",
    "eps_surprises": [
     {
@@ -1648,8 +3403,35 @@
     "rev_yoy_pct": 9.7,
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.45,
-    "eps_yoy_pct": -159.2
+    "eps_yoy_pct": 159.2,
+    "eps_ttm": -1.26,
+    "price": 91.71,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": 283000000,
+    "ebitda_ttm": 549000000,
+    "debt_usd": 2799000000,
+    "cash_usd": 1038000000,
+    "net_debt_usd": 1761000000,
+    "net_debt_ebitda": 3.21,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "чистый долг/EBITDA 3.21 > 3"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000195/a2026-11x04ex991.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000147/a2026-08x04ex991.htm",
+     "snippets": []
+    }
+   ],
    "next_earnings": "2027-02-17",
    "eps_surprises": [
     {
@@ -1681,8 +3463,50 @@
     "rev_yoy_pct": 55.5,
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 4.63,
-    "eps_yoy_pct": 50.8
+    "eps_yoy_pct": 50.8,
+    "eps_ttm": 25.79,
+    "price": 303.89,
+    "price_date": "2026-12-11",
+    "pe_ttm": 11.8,
+    "pe_ttm_1y_ago": 27.2,
+    "op_income_ttm": 5707000000,
+    "debt_usd": 1052000000,
+    "cash_usd": 1314000000,
+    "net_debt_usd": -262000000,
+    "debt_tag": "LongTermDebt"
    },
+   "guidance": [
+    {
+     "date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026066882/a4ex991-pressreleaseq127.htm",
+     "snippets": [
+      "“Looking ahead, for our fiscal second quarter of 2027, at the midpoint of the ranges, we expect revenue of $5.1 billion, non-GAAP gross margin of 60.5%, and non-GAAP EPS of $5.80.”",
+      "Revenue $5.1B +/- $100M",
+      "Gross margin 60% - 61%",
+      "$400M - $410M",
+      "$5.80 +/- $0.20",
+      "• Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $15 million.",
+      "• Non-GAAP operating expenses guidance excludes stock-based compensation and other expenses, totaling approximately $80 million.",
+      "• Non-GAAP diluted net income per common share guidance excludes the items described above, totaling approximately $95 million.",
+      "408.717.9765 408.801.0021"
+     ]
+    },
+    {
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026053305/a4ex991-pressreleaseq426.htm",
+     "snippets": [
+      "“For our fiscal first quarter of 2027, at the midpoint of the ranges provided in the table below, we expect revenue of $4.1 billion, non-GAAP gross margin of 55.5%, and non-GAAP EPS of $4.00.”",
+      "Revenue $4.1B +/- $100M",
+      "Gross margin 55% - 56%",
+      "$390M - $400M",
+      "$4.00 +/- $0.15",
+      "• Non-GAAP gross margin guidance excludes stock-based compensation expense, totaling approximately $10 million.",
+      "• Non-GAAP operating expenses guidance excludes stock-based compensation and other expenses, totaling approximately $60 million.",
+      "• Non-GAAP diluted net income per common share guidance excludes the items described above, totaling approximately $70 million.",
+      "408.717.9765 408.801.0021"
+     ]
+    }
+   ],
    "next_earnings": "2027-01-27",
    "eps_surprises": [
     {
@@ -1723,8 +3547,54 @@
     "rev_yoy_pct": 20.5,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": -0.17,
-    "eps_yoy_pct": 142.9
+    "eps_yoy_pct": -142.9,
+    "eps_ttm": -0.49,
+    "price": 257.98,
+    "price_date": "2026-12-11",
+    "pe_ttm": "убыток TTM",
+    "op_income_ttm": -130147000,
+    "ebitda_ttm": 24042000,
+    "debt_usd": 1148881000,
+    "cash_usd": 1195326000,
+    "net_debt_usd": -46445000,
+    "net_debt_ebitda": -1.93,
+    "debt_tag": "LongTermDebt"
    },
+   "flags": [
+    "убыток за 12 мес (P/E не считается)",
+    "EPS г/г -142.9%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm",
+     "snippets": [
+      "Net new ARR was $111 million and grew 22%, when adjusting for the $98 million net new ARR contribution from the acquisition of Red Canary in the first quarter of fiscal year 2026.",
+      "Non-GAAP Gross Margin was 80.8% compared to 79.9% in the first quarter of fiscal year 2026.",
+      "revenue, compared to $36.4 million, or 4.6% of revenue, in the first quarter of fiscal year 2026.",
+      "or 24.3% of revenue, compared to $171.9 million, or 21.8% of revenue, in the first quarter of fiscal year 2026.",
+      "Non-GAAP net income was $208.4 million, compared to $159.5 million in the first quarter of fiscal year 2026.",
+      "Non-GAAP net income per share was $1.23, compared to $0.96 in the first quarter of fiscal year 2026.",
+      "$448.3 million, or 57% of revenue, in the first quarter of fiscal year 2026."
+     ]
+    },
+    {
+     "date": "2026-09-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-07312026_991.htm",
+     "snippets": [
+      "• Revenue of $935 million to $939 million, approximately 19% year-over-year growth.",
+      "• Non-GAAP gross margin of approximately 80%",
+      "• Non-GAAP income from operations of $215 million to $217 million, approximately 25% to 26% year-over-year growth, representing a 23% operating margin.",
+      "• Non-GAAP net income per share of approximat ely $1.15 to $1.16, assuming approximately 170 million fully diluted shares outstanding and a non-GAAP tax rate of 21%.",
+      "• ARR of $4.396 billion to $4.426 billion, growth of approximately 16.6% to 17.4%.",
+      "• Revenue of approximately $3.908 billion to $3.938 billion, growth of 16.6% to 17.5%.",
+      "• Non-GAAP gross margin of approximately 80%",
+      "• Non-GAAP income from operations of $924 million to $932 million, growth of approximately 21%.",
+      "• Non-GAAP net income per share of $4.86 to $4.90, assuming approximately 173 million fully diluted shares outstanding and a non-GAAP tax rate of 21%.",
+      "• Free cash flow margin of approximately 23.0 to 23.5%."
+     ]
+    }
+   ],
    "next_earnings": "2027-02-24",
    "eps_surprises": [
     {
