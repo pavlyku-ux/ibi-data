@@ -7,6 +7,10 @@ ibi_fetch_mac.py — запасной канал данных IBI (запуск 
 + data/ТИКЕР_1h.csv (1h, 2000 баров) -> data/_status.txt -> git commit + push.
 Файлы перезаписываются целиком (как на малине: полная перезапись, сплиты самоисцеляются).
 
+v1.1 (17.12): HTTP 429 (настоящий, не JSON) теперь распознаётся как лимит —
+пауза 61 с и повтор, а не «network» со sleep 10 (так 17.12 отвалились ACLS/CLX);
+ретраев на лимит — до 4.
+
 УСТАНОВКА (один раз):
   1. git clone https://github.com/pavlyku-ux/ibi-data.git ~/ibi-data   (если клона ещё нет)
   2. Положи ключ Twelve Data в переменную окружения:
@@ -35,6 +39,7 @@ import os
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime
@@ -65,8 +70,8 @@ class Throttle:
         self.stamps.append(time.time())
 
 
-def td_request(params, throttle, retries=2):
-    """Один запрос к Twelve Data с ретраем на 429/сетевые ошибки."""
+def td_request(params, throttle, retries=4):
+    """Один запрос к Twelve Data с ретраем на 429 (HTTP и JSON) и сетевые ошибки."""
     url = API_URL + "?" + urllib.parse.urlencode(params)
     last_err = None
     for attempt in range(retries + 1):
@@ -74,6 +79,15 @@ def td_request(params, throttle, retries=2):
         try:
             with urllib.request.urlopen(url, timeout=60) as resp:
                 payload = json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # лимит плана, прилетевший настоящим HTTP 429
+                last_err = "429 rate limit (http)"
+                log(f"    429 (HTTP) — жду 61 с, попытка {attempt + 1}/{retries + 1}")
+                time.sleep(61)
+                continue
+            last_err = f"network: {e}"
+            time.sleep(10)
+            continue
         except Exception as e:  # сеть, таймаут, кривой JSON
             last_err = f"network: {e}"
             time.sleep(10)
@@ -83,6 +97,7 @@ def td_request(params, throttle, retries=2):
             msg = payload.get("message", "")
             if code == 429:  # упёрлись в лимит плана — подождать минуту
                 last_err = "429 rate limit"
+                log(f"    429 (JSON) — жду 61 с, попытка {attempt + 1}/{retries + 1}")
                 time.sleep(61)
                 continue
             return None, f"api {code}: {msg[:120]}"
