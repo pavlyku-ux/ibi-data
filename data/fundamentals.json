@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T19:49:18",
+ "run": "2026-12-20T09:07:01",
  "version": "3.3.2",
  "note": "EDGAR: GAAP-факты из 10-Q/10-K (Q4 выводится из 10-K: год минус 9 мес); P/E = цена из репо / GAAP EPS за 12 мес; EBITDA = опер. прибыль + амортизация; чистый долг без аренды. guidance — фразы из последних двух пресс-релизов (8-K 2.02), классификацию делает разбор. Finnhub: ближайший отчёт и EPS-сюрпризы (non-GAAP). Иностранные эмитенты (20-F/6-K) — без квартальных данных и релизов.",
  "tickers": {
@@ -14,10 +14,10 @@
     "eps_yoy_pct": 14.1,
     "eps_q_derived": true,
     "eps_ttm": 8.97,
-    "price": 338.65,
-    "price_date": "2026-12-11",
-    "pe_ttm": 37.8,
-    "pe_ttm_1y_ago": 37.3,
+    "price": 337.76,
+    "price_date": "2026-12-18",
+    "pe_ttm": 37.7,
+    "pe_ttm_1y_ago": 36.5,
     "op_income_ttm": 158063000000,
     "ebitda_ttm": 171486000000,
     "debt_usd": 80111000000,
@@ -73,10 +73,10 @@
     "eps_gaap_diluted": 2.37,
     "eps_yoy_pct": 2270.0,
     "eps_ttm": 5.81,
-    "price": 290.78,
-    "price_date": "2026-12-11",
-    "pe_ttm": 50.0,
-    "pe_ttm_1y_ago": 169.7,
+    "price": 285.17,
+    "price_date": "2026-12-18",
+    "pe_ttm": 49.1,
+    "pe_ttm_1y_ago": 168.8,
     "op_income_ttm": 21233000000,
     "ebitda_ttm": 22010000000,
     "debt_usd": 67002000000,
@@ -138,10 +138,10 @@
     "eps_gaap_diluted": 1.21,
     "eps_yoy_pct": 45.8,
     "eps_ttm": 3.36,
-    "price": 100.38,
-    "price_date": "2026-12-11",
-    "pe_ttm": 29.9,
-    "pe_ttm_1y_ago": 21.1,
+    "price": 106.0,
+    "price_date": "2026-12-18",
+    "pe_ttm": 31.5,
+    "pe_ttm_1y_ago": 19.2,
     "op_income_ttm": 91746000,
     "ebitda_ttm": 109543000,
     "debt_usd": 14530000,
@@ -150,6 +150,9 @@
     "net_debt_ebitda": -1.61,
     "debt_tag": "parts"
    },
+   "flags": [
+    "P/E вырос 19.2 → 31.5 — цена обогнала прибыль"
+   ],
    "guidance": [
     {
      "date": "2026-11-05",
@@ -194,26 +197,42 @@
   },
   "ACN": {
    "edgar": {
-    "rev_q_end": "2026-08-31",
-    "rev_q_usd": 18679110000,
-    "rev_yoy_pct": 6.2,
-    "eps_q_end": "2026-08-31",
-    "eps_gaap_diluted": 3.29,
-    "eps_yoy_pct": 46.2,
-    "eps_ttm": 13.56,
-    "price": 238.93,
-    "price_date": "2026-12-11",
-    "pe_ttm": 17.6,
+    "rev_q_end": "2026-11-30",
+    "rev_q_usd": 19436395000,
+    "rev_yoy_pct": 3.7,
+    "eps_q_end": "2026-11-30",
+    "eps_gaap_diluted": 4.06,
+    "eps_yoy_pct": 14.7,
+    "eps_ttm": 14.08,
+    "price": 222.15,
+    "price_date": "2026-12-18",
+    "pe_ttm": 15.8,
     "pe_ttm_1y_ago": 22.3,
-    "op_income_ttm": 11405960000,
-    "ebitda_ttm": 11986489000,
+    "op_income_ttm": 11869810000,
+    "ebitda_ttm": 12454298000,
     "debt_usd": 1956364000,
-    "cash_usd": 12831471000,
-    "net_debt_usd": -10875107000,
-    "net_debt_ebitda": -0.91,
+    "cash_usd": 7388785000,
+    "net_debt_usd": -5432421000,
+    "net_debt_ebitda": -0.44,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
    "guidance": [
+    {
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+     "snippets": [
+      "• Company continues to expect full-year revenue growth to be 3% to 6% in local currency",
+      "• Diluted EPS guidance is now $14.11 to $14.53.",
+      "Excluding the approximately negative 2% foreign exchange impact, EPS outlook is unchanged at $14.39 to $14.81",
+      "• Continues to expect free cash flow to be in the range of $11.0 billion to $11.8 billion",
+      "New bookings for the first quarter of fiscal 2027 were $21.45 billion, an increase of 2% in U.S.",
+      "dollars and 4% in local currency compared to the first quarter of fiscal 2026, with a book-to-bill of 1.1.",
+      "• Consulting new bookings were $10.79 billion, with a book-to-bill of 1.1.",
+      "• Managed Services new bookings were $10.66 billion, with a book-to-bill of 1.1.",
+      "Revenues for the first quarter of fiscal 2027 were $19.44 billion, an increase of 4% in U.S.",
+      "dollars and 5% in local currency."
+     ]
+    },
     {
      "date": "2026-10-01",
      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000037/q4fy26earnings8-kexhibit.htm",
@@ -229,26 +248,15 @@
       "dollars and 7% in local currency, and were above the company’s guided range of $17.75 billion to $18.40 billion, or 1% to 5% growth in local currency.",
       "Revenues reflect a foreign-exchange impact of approximately negative 0.8%, compared to the approximately negative 0.5% assumption provided in the company’s third-quarter earnings release."
      ]
-    },
-    {
-     "date": "2026-06-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000031/q3fy26earnings8-kexhibit.htm",
-     "snippets": [
-      "• Company now expects full-year revenue growth to be 3% to 4% in local currency.",
-      "Excluding an estimated 1% impact from its U.S.",
-      "federal business, company now expects revenue growth to be 4% to 5% in local currency",
-      "• Now expects full-year GAAP diluted earnings per share to be in the range of $13.38 to $13.50, a 10% to 11% increase; now expects full-year adjusted 1 earnings per share to be in the range of $13.78 to $13.90, a 7% to 8% increase",
-      "• Continues to expect free cash flow to be in the range of $10.8 billion to $11.5 billion",
-      "New bookings for the third quarter of fiscal 2026 were $19.32 billion, a decrease of 2% in U.S.",
-      "dollars and 3% in local currency compared to the third quarter of fiscal 2025.",
-      "• Consulting new bookings were $10.26 billion.",
-      "• Managed Services new bookings were $9.06 billion.",
-      "Revenues for the third quarter of fiscal 2026 were $18.72 billion, an increase of 6% in U.S."
-     ]
     }
    ],
-   "next_earnings": "2026-12-17",
+   "next_earnings": "2027-03-17",
    "eps_surprises": [
+    {
+     "period": "2026-12-31",
+     "actual": 4.06,
+     "estimate": 3.9838
+    },
     {
      "period": "2026-09-30",
      "actual": 3.29,
@@ -263,11 +271,6 @@
      "period": "2026-03-31",
      "actual": 2.93,
      "estimate": 2.869
-    },
-    {
-     "period": "2025-12-31",
-     "actual": 3.94,
-     "estimate": 3.7767
     }
    ]
   },
@@ -280,10 +283,10 @@
     "eps_gaap_diluted": 4.62,
     "eps_yoy_pct": 10.5,
     "eps_ttm": 17.91,
-    "price": 207.89,
-    "price_date": "2026-12-11",
-    "pe_ttm": 11.6,
-    "pe_ttm_1y_ago": 21.8,
+    "price": 205.09,
+    "price_date": "2026-12-18",
+    "pe_ttm": 11.5,
+    "pe_ttm_1y_ago": 22.2,
     "op_income_ttm": 9271000000,
     "ebitda_ttm": 10037000000,
     "debt_usd": 4766000000,
@@ -339,10 +342,10 @@
     "eps_gaap_diluted": 1.46,
     "eps_yoy_pct": 94.7,
     "eps_ttm": 4.6,
-    "price": 420.28,
-    "price_date": "2026-12-11",
-    "pe_ttm": 91.4,
-    "pe_ttm_1y_ago": 109.6,
+    "price": 512.84,
+    "price_date": "2026-12-18",
+    "pe_ttm": 111.5,
+    "pe_ttm_1y_ago": 99.5,
     "op_income_ttm": 8050000000,
     "ebitda_ttm": 8314000000,
     "debt_usd": 7079000000,
@@ -352,7 +355,7 @@
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
    "flags": [
-    "P/E 91.4 > 60"
+    "P/E 111.5 > 60"
    ],
    "guidance": [
     {
@@ -403,10 +406,10 @@
     "eps_gaap_diluted": 7.08,
     "eps_yoy_pct": 19.4,
     "eps_ttm": 17.25,
-    "price": 472.32,
-    "price_date": "2026-12-11",
-    "pe_ttm": 27.4,
-    "pe_ttm_1y_ago": 24.5,
+    "price": 475.54,
+    "price_date": "2026-12-18",
+    "pe_ttm": 27.6,
+    "pe_ttm_1y_ago": 25.1,
     "op_income_ttm": 12610000000,
     "ebitda_ttm": 17092000000,
     "debt_usd": 54007000000,
@@ -482,10 +485,10 @@
     "eps_gaap_diluted": 1.89,
     "eps_yoy_pct": -3.1,
     "eps_ttm": 12.37,
-    "price": 252.39,
-    "price_date": "2026-12-11",
-    "pe_ttm": 20.4,
-    "pe_ttm_1y_ago": 32.5,
+    "price": 264.38,
+    "price_date": "2026-12-18",
+    "pe_ttm": 21.4,
+    "pe_ttm_1y_ago": 32.0,
     "op_income_ttm": 104366000000,
     "ebitda_ttm": 183719000000,
     "debt_usd": 181267000000,
@@ -571,23 +574,25 @@
   },
   "AVGO": {
    "edgar": {
-    "rev_q_end": "2026-08-02",
-    "rev_q_usd": 29591000000,
-    "rev_yoy_pct": 85.5,
-    "eps_q_end": "2026-08-02",
-    "eps_gaap_diluted": 2.68,
-    "eps_yoy_pct": 215.3,
-    "eps_ttm": 7.84,
-    "price": 350.8,
-    "price_date": "2026-12-11",
-    "pe_ttm": 44.7,
-    "pe_ttm_1y_ago": 103.7,
-    "op_income_ttm": 42814000000,
-    "ebitda_ttm": 43446000000,
-    "debt_usd": 59419000000,
-    "cash_usd": 23975000000,
-    "net_debt_usd": 35444000000,
-    "net_debt_ebitda": 0.82,
+    "rev_q_end": "2026-11-01",
+    "rev_q_usd": 35442000000,
+    "rev_yoy_pct": 96.7,
+    "rev_q_derived": true,
+    "eps_q_end": "2026-11-01",
+    "eps_gaap_diluted": 3.22,
+    "eps_yoy_pct": 84.0,
+    "eps_q_derived": true,
+    "eps_ttm": 9.31,
+    "price": 391.05,
+    "price_date": "2026-12-18",
+    "pe_ttm": 42.0,
+    "pe_ttm_1y_ago": 69.2,
+    "op_income_ttm": 54742000000,
+    "ebitda_ttm": 55411000000,
+    "debt_usd": 57223000000,
+    "cash_usd": 28624000000,
+    "net_debt_usd": 28599000000,
+    "net_debt_ebitda": 0.52,
     "debt_tag": "LongTermDebt"
    },
    "guidance": [
@@ -646,10 +651,10 @@
     "eps_gaap_diluted": 1.42,
     "eps_yoy_pct": -46.8,
     "eps_ttm": 10.26,
-    "price": 225.93,
-    "price_date": "2026-12-11",
-    "pe_ttm": 22.0,
-    "pe_ttm_1y_ago": 39.5,
+    "price": 273.67,
+    "price_date": "2026-12-18",
+    "pe_ttm": 26.7,
+    "pe_ttm_1y_ago": 37.6,
     "op_income_ttm": 4596000000,
     "ebitda_ttm": 8265000000,
     "debt_usd": 9053000000,
@@ -746,9 +751,9 @@
     "eps_gaap_diluted": 0.11,
     "eps_yoy_pct": 173.3,
     "eps_ttm": 1.14,
-    "price": 33.84,
-    "price_date": "2026-12-11",
-    "pe_ttm": 29.7,
+    "price": 33.98,
+    "price_date": "2026-12-18",
+    "pe_ttm": 29.8,
     "op_income_ttm": 48040000,
     "ebitda_ttm": 79017000,
     "cash_usd": 636656000
@@ -891,10 +896,10 @@
     "eps_gaap_diluted": 2.51,
     "eps_yoy_pct": 67.3,
     "eps_ttm": -2.74,
-    "price": 97.53,
-    "price_date": "2026-12-11",
+    "price": 93.67,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
-    "pe_ttm_1y_ago": 23.2,
+    "pe_ttm_1y_ago": 20.6,
     "op_income_ttm": 200513000,
     "ebitda_ttm": 465252000,
     "debt_usd": 6648778000,
@@ -957,25 +962,23 @@
   },
   "COST": {
    "edgar": {
-    "rev_q_end": "2026-08-30",
-    "rev_q_usd": 95723000000,
-    "rev_yoy_pct": 11.1,
-    "rev_q_derived": true,
-    "eps_q_end": "2026-08-30",
-    "eps_gaap_diluted": 6.75,
-    "eps_yoy_pct": 15.0,
-    "eps_q_derived": true,
-    "eps_ttm": 20.76,
-    "price": 1048.88,
-    "price_date": "2026-12-11",
-    "pe_ttm": 50.5,
-    "pe_ttm_1y_ago": 48.6,
-    "op_income_ttm": 11685000000,
-    "ebitda_ttm": 14359000000,
+    "rev_q_end": "2026-11-22",
+    "rev_q_usd": 75767000000,
+    "rev_yoy_pct": 12.6,
+    "eps_q_end": "2026-11-22",
+    "eps_gaap_diluted": 5.66,
+    "eps_yoy_pct": 25.8,
+    "eps_ttm": 21.92,
+    "price": 1041.02,
+    "price_date": "2026-12-18",
+    "pe_ttm": 47.5,
+    "pe_ttm_1y_ago": 45.9,
+    "op_income_ttm": 12142000000,
+    "ebitda_ttm": 14880000000,
     "debt_usd": 6618000000,
-    "cash_usd": 20207000000,
-    "net_debt_usd": -13589000000,
-    "net_debt_ebitda": -0.95,
+    "cash_usd": 22333000000,
+    "net_debt_usd": -15715000000,
+    "net_debt_ebitda": -1.06,
     "debt_tag": "LongTermDebt"
    },
    "guidance": [
@@ -1023,8 +1026,8 @@
     "eps_gaap_diluted": 0.02,
     "eps_yoy_pct": 166.7,
     "eps_ttm": -0.31,
-    "price": 231.4,
-    "price_date": "2026-12-11",
+    "price": 255.14,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -71488000,
     "debt_usd": 746588000,
@@ -1102,10 +1105,10 @@
     "eps_gaap_diluted": 11.38,
     "eps_yoy_pct": 429.3,
     "eps_ttm": 19.74,
-    "price": 82.0,
-    "price_date": "2026-12-11",
-    "pe_ttm": 4.2,
-    "pe_ttm_1y_ago": 23.2,
+    "price": 86.88,
+    "price_date": "2026-12-18",
+    "pe_ttm": 4.4,
+    "pe_ttm_1y_ago": 22.0,
     "op_income_ttm": 4694000000,
     "ebitda_ttm": 5657000000,
     "debt_usd": 2774000000,
@@ -1159,10 +1162,10 @@
     "eps_gaap_diluted": 2.2,
     "eps_yoy_pct": 8.9,
     "eps_ttm": 8.66,
-    "price": 346.19,
-    "price_date": "2026-12-11",
-    "pe_ttm": 40.0,
-    "pe_ttm_1y_ago": 38.5,
+    "price": 339.44,
+    "price_date": "2026-12-18",
+    "pe_ttm": 39.2,
+    "pe_ttm_1y_ago": 40.3,
     "debt_usd": 19806000000,
     "cash_usd": 8764000000,
     "net_debt_usd": 11042000000,
@@ -1235,10 +1238,10 @@
     "eps_gaap_diluted": 4.81,
     "eps_yoy_pct": 193.3,
     "eps_ttm": 38.0,
-    "price": 684.93,
-    "price_date": "2026-12-11",
-    "pe_ttm": 18.0,
-    "pe_ttm_1y_ago": 114.7,
+    "price": 817.66,
+    "price_date": "2026-12-18",
+    "pe_ttm": 21.5,
+    "pe_ttm_1y_ago": 104.1,
     "op_income_ttm": 2827000000,
     "ebitda_ttm": 3544000000,
     "debt_usd": 63000000,
@@ -1317,10 +1320,10 @@
     "eps_gaap_diluted": 2.12,
     "eps_yoy_pct": -26.1,
     "eps_ttm": 19.16,
-    "price": 264.8,
-    "price_date": "2026-12-11",
-    "pe_ttm": 13.8,
-    "pe_ttm_1y_ago": 31.0,
+    "price": 278.61,
+    "price_date": "2026-12-18",
+    "pe_ttm": 14.5,
+    "pe_ttm_1y_ago": 30.0,
     "op_income_ttm": 156976000000,
     "ebitda_ttm": 184971000000,
     "debt_usd": 49085000000,
@@ -1377,10 +1380,10 @@
     "eps_gaap_diluted": 0.51,
     "eps_yoy_pct": -16.4,
     "eps_ttm": 2.17,
-    "price": 67.13,
-    "price_date": "2026-12-11",
-    "pe_ttm": 30.9,
-    "pe_ttm_1y_ago": 51.2,
+    "price": 73.14,
+    "price_date": "2026-12-18",
+    "pe_ttm": 33.7,
+    "pe_ttm_1y_ago": 48.6,
     "debt_usd": 2660000000,
     "cash_usd": 5829000000,
     "net_debt_usd": -3169000000,
@@ -1442,10 +1445,10 @@
     "eps_yoy_pct": 0.0,
     "eps_q_derived": true,
     "eps_ttm": 2.61,
-    "price": 28.39,
-    "price_date": "2026-12-11",
-    "pe_ttm": 10.9,
-    "pe_ttm_1y_ago": 9.6,
+    "price": 29.85,
+    "price_date": "2026-12-18",
+    "pe_ttm": 11.4,
+    "pe_ttm_1y_ago": 8.9,
     "op_income_ttm": 3107000000,
     "ebitda_ttm": 4051000000,
     "debt_usd": 9318000000,
@@ -1521,9 +1524,9 @@
     "eps_gaap_diluted": 1.67,
     "eps_yoy_pct": 438.7,
     "eps_ttm": 4.17,
-    "price": 167.28,
-    "price_date": "2026-12-11",
-    "pe_ttm": 40.1,
+    "price": 160.56,
+    "price_date": "2026-12-18",
+    "pe_ttm": 38.5,
     "op_income_ttm": 191396000,
     "ebitda_ttm": 360778000,
     "cash_usd": 1121342000
@@ -1586,10 +1589,10 @@
     "eps_gaap_diluted": 0.6,
     "eps_yoy_pct": -33.3,
     "eps_ttm": -2.42,
-    "price": 54.65,
-    "price_date": "2026-12-11",
+    "price": 58.8,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
-    "pe_ttm_1y_ago": 1317.0,
+    "pe_ttm_1y_ago": 1209.3,
     "op_income_ttm": 1762000000,
     "ebitda_ttm": 13481000000,
     "debt_usd": 46585000000,
@@ -1660,6 +1663,85 @@
     }
    ]
   },
+  "INTU": {
+   "edgar": {
+    "rev_q_end": "2026-10-31",
+    "rev_q_usd": 4354000000,
+    "rev_yoy_pct": 12.1,
+    "eps_q_end": "2026-10-31",
+    "eps_gaap_diluted": 2.59,
+    "eps_yoy_pct": 62.9,
+    "eps_ttm": 17.57,
+    "price": 277.76,
+    "price_date": "2026-12-18",
+    "pe_ttm": 15.8,
+    "pe_ttm_1y_ago": 45.8,
+    "op_income_ttm": 6218000000,
+    "ebitda_ttm": 6408000000,
+    "debt_usd": 6922000000,
+    "cash_usd": 4042000000,
+    "net_debt_usd": 2880000000,
+    "net_debt_ebitda": 0.45,
+    "debt_tag": "LongTermDebt"
+   },
+   "guidance": [
+    {
+     "date": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm",
+     "snippets": [
+      "Total Revenue $23,081 to $23,365 8% to 9%",
+      "Global Business Solutions $13,068 to $13,158 13% to 14%",
+      "TurboTax $5,377 to $5,453 2% to 3%",
+      "Credit Karma $2,721 to $2,826 3% to 7%",
+      "ProTax $659 to $662 2%",
+      "Consumer $8,757 to $8,941 2% to 4%",
+      "Mailchimp $1,256 to $1,266 (1)% to 0%",
+      "Operating Income $7,408 to $7,490 26% to 27% $8,063 to $8,145 17% to 18%",
+      "Diluted Earnings Per Share $20.12 to $20.36 22% to 24% $22.88 to $23.12 23% to 24%",
+      "Total Revenue $4,931 to $4,954 6% to 7%"
+     ]
+    },
+    {
+     "date": "2026-08-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000029/fy26q4earningspressrelease.htm",
+     "snippets": [
+      "“We surpassed $20 billion in revenue for the full year with growth fueled by our Big Bets which collectively grew 34 percent and represented 30 percent of full-year revenue,” said Sasan Goodarzi, Intuit’s chairman and chief executive officer.",
+      "• Total revenue increased 14 percent to $21.4 billion.",
+      "• Global Business Solutions revenue increased 16 percent to $12.9 billion, and Online Ecosystem revenue increased 19 percent to $9.9 billion.",
+      "• Consumer revenue increased 11 percent to $8.6 billion.",
+      "• GAAP operating income increased 20 percent to $5.9 billion, and non-GAAP operating income increased 18 percent to $8.9 billion.",
+      "Total Revenue $23,279 to $23,512 9% to 10%",
+      "Global Business Solutions $13,068 to $13,158 13% to 14%",
+      "TurboTax $5,377 to $5,453 2% to 3%",
+      "Credit Karma $2,919 to $2,973 11% to 13%",
+      "ProTax $659 to $662 2%"
+     ]
+    }
+   ],
+   "next_earnings": "2027-02-24",
+   "eps_surprises": [
+    {
+     "period": "2026-12-31",
+     "actual": 2.91,
+     "estimate": 2.7418
+    },
+    {
+     "period": "2026-09-30",
+     "actual": 4.03,
+     "estimate": 3.6532
+    },
+    {
+     "period": "2026-06-30",
+     "actual": 12.8,
+     "estimate": 12.8224
+    },
+    {
+     "period": "2026-03-31",
+     "actual": 4.15,
+     "estimate": 3.7385
+    }
+   ]
+  },
   "IONQ": {
    "edgar": {
     "rev_q_end": "2026-09-30",
@@ -1669,9 +1751,9 @@
     "eps_gaap_diluted": 1.35,
     "eps_yoy_pct": 137.7,
     "eps_ttm": 1.41,
-    "price": 29.0,
-    "price_date": "2026-12-11",
-    "pe_ttm": 20.6,
+    "price": 36.72,
+    "price_date": "2026-12-18",
+    "pe_ttm": 26.0,
     "op_income_ttm": -1270456000,
     "ebitda_ttm": -1012953000,
     "debt_usd": 65610000,
@@ -1745,10 +1827,10 @@
     "eps_gaap_diluted": 1.49,
     "eps_yoy_pct": -23.6,
     "eps_ttm": 8.26,
-    "price": 402.67,
-    "price_date": "2026-12-11",
-    "pe_ttm": 48.7,
-    "pe_ttm_1y_ago": 72.3,
+    "price": 417.49,
+    "price_date": "2026-12-18",
+    "pe_ttm": 50.5,
+    "pe_ttm_1y_ago": 74.2,
     "op_income_ttm": 3284100000,
     "ebitda_ttm": 3564100000,
     "cash_usd": 2978100000
@@ -1814,10 +1896,10 @@
     "eps_gaap_diluted": 0.09,
     "eps_yoy_pct": -95.8,
     "eps_ttm": 6.59,
-    "price": 258.48,
-    "price_date": "2026-12-11",
-    "pe_ttm": 39.2,
-    "pe_ttm_1y_ago": 20.3,
+    "price": 254.11,
+    "price_date": "2026-12-18",
+    "pe_ttm": 38.6,
+    "pe_ttm_1y_ago": 20.1,
     "op_income_ttm": 21767000000,
     "ebitda_ttm": 29858000000,
     "debt_usd": 49933000000,
@@ -1827,7 +1909,7 @@
     "debt_tag": "LongTermDebt"
    },
    "flags": [
-    "P/E вырос 20.3 → 39.2 — цена обогнала прибыль",
+    "P/E вырос 20.1 → 38.6 — цена обогнала прибыль",
     "EPS г/г -95.8%"
    ],
    "guidance": [
@@ -1870,74 +1952,6 @@
     }
    ]
   },
-  "LEN": {
-   "edgar": {
-    "rev_q_end": "2026-08-31",
-    "rev_q_usd": 8046119000,
-    "rev_yoy_pct": -8.7,
-    "eps_q_end": "2026-08-31",
-    "eps_gaap_diluted": 1.19,
-    "eps_yoy_pct": -48.0,
-    "debt_usd": 5874995000,
-    "cash_usd": 1498890000,
-    "net_debt_usd": 4376105000,
-    "debt_tag": "LongTermDebt"
-   },
-   "flags": [
-    "выручка г/г -8.7%",
-    "EPS г/г -48.0%"
-   ],
-   "guidance": [
-    {
-     "date": "2026-09-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026062287/ex991-2026831x8kq3.htm",
-     "snippets": [
-      "Average Sales Price $370,000 - $380,000",
-      "Gross Margin % on Home Sales 15.5% - 16.0%",
-      "SG&A as a % of Home Sales 8.7% - 9.0%",
-      "Financial Services Operating Earnings $90 million - $95 million",
-      "We delivered 20,840 homes, within our guidance of 20,500 to 21,500, generated 20,879 new orders and produced total revenues of $8.0 billion.",
-      "We expect our average sales price to be in the range of approximately $370,000 to $380,000 and our SG&A to improve toward 8.7% to 9.0%."
-     ]
-    },
-    {
-     "date": "2026-06-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026042551/ex991-2026531x8kq1.htm",
-     "snippets": [
-      "Average Sales Price $375,000 - $380,000",
-      "Gross Margin % on Home Sales Approximately 16%",
-      "SG&A as a % of Home Sales 8.8% - 9.0%",
-      "Financial Services Operating Earnings $95 million - $100 million",
-      "Stuart Miller, Executive Chairman, Chief Executive Officer and President of Lennar, said, \"Our second quarter of fiscal year 2026 was defined by the same stubborn headwinds that have challenged the housing market for the past several years – persistently elevated mortgage rates, constrained affordability, and cautious consumer sentiment, exacerbated by geopolitical uncertainty creating a resurgent inflation reading of 4.2% driven by higher energy prices.",
-      "\"We delivered 20,519 homes, within our guidance of 20,000 to 21,000, generated 21,749 new orders and produced earnings per share of $1.31 excluding mark-to-market losses.",
-      "We expect our average sales price to be in the range of approximately $375,000 to $380,000 and our SG&A to improve toward 8.8% to 9.0%."
-     ]
-    }
-   ],
-   "next_earnings": "2026-12-16",
-   "eps_surprises": [
-    {
-     "period": "2026-09-30",
-     "actual": 1.19,
-     "estimate": 1.3108
-    },
-    {
-     "period": "2026-06-30",
-     "actual": 1.24,
-     "estimate": 1.254
-    },
-    {
-     "period": "2026-03-31",
-     "actual": 0.93,
-     "estimate": 0.9682
-    },
-    {
-     "period": "2025-12-31",
-     "actual": 1.93,
-     "estimate": 2.2371
-    }
-   ]
-  },
   "LOW": {
    "edgar": {
     "rev_q_end": "2026-10-30",
@@ -1947,9 +1961,9 @@
     "eps_gaap_diluted": 2.98,
     "eps_yoy_pct": 3.5,
     "eps_ttm": 11.93,
-    "price": 228.63,
-    "price_date": "2026-12-11",
-    "pe_ttm": 19.2,
+    "price": 218.2,
+    "price_date": "2026-12-18",
+    "pe_ttm": 18.3,
     "pe_ttm_1y_ago": 20.5,
     "op_income_ttm": 10386000000,
     "ebitda_ttm": 12985000000,
@@ -2026,10 +2040,10 @@
     "eps_gaap_diluted": 4.98,
     "eps_yoy_pct": 283.1,
     "eps_ttm": 11.23,
-    "price": 48.0,
-    "price_date": "2026-12-11",
-    "pe_ttm": 4.3,
-    "pe_ttm_1y_ago": 10.9,
+    "price": 49.02,
+    "price_date": "2026-12-18",
+    "pe_ttm": 4.4,
+    "pe_ttm_1y_ago": 11.2,
     "op_income_ttm": 493359747,
     "ebitda_ttm": 562267627,
     "debt_usd": 477345870,
@@ -2091,10 +2105,10 @@
     "eps_gaap_diluted": 3.83,
     "eps_yoy_pct": 264.8,
     "eps_ttm": 29.32,
-    "price": 687.34,
-    "price_date": "2026-12-11",
-    "pe_ttm": 23.4,
-    "pe_ttm_1y_ago": 28.9,
+    "price": 712.46,
+    "price_date": "2026-12-18",
+    "pe_ttm": 24.3,
+    "pe_ttm_1y_ago": 29.4,
     "op_income_ttm": 79380000000,
     "ebitda_ttm": 104300000000,
     "debt_usd": 83664000000,
@@ -2164,10 +2178,10 @@
     "eps_gaap_diluted": 26.59,
     "eps_yoy_pct": 489.6,
     "eps_ttm": 51.12,
-    "price": 347.71,
-    "price_date": "2026-12-11",
-    "pe_ttm": 6.8,
-    "pe_ttm_1y_ago": 19.7,
+    "price": 359.81,
+    "price_date": "2026-12-18",
+    "pe_ttm": 7.0,
+    "pe_ttm_1y_ago": 17.7,
     "op_income_ttm": 21870000000,
     "ebitda_ttm": 25181000000,
     "debt_usd": 3311000000,
@@ -2235,18 +2249,18 @@
     "eps_gaap_diluted": 2.04,
     "eps_yoy_pct": -12.1,
     "eps_ttm": 0.98,
-    "price": 139.17,
-    "price_date": "2026-12-11",
-    "pe_ttm": 142.0,
-    "pe_ttm_1y_ago": 13.1,
+    "price": 136.02,
+    "price_date": "2026-12-18",
+    "pe_ttm": 138.8,
+    "pe_ttm_1y_ago": 13.3,
     "debt_usd": 53800000000,
     "cash_usd": 9550000000,
     "net_debt_usd": 44250000000,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
    "flags": [
-    "P/E 142.0 > 60",
-    "P/E вырос 13.1 → 142.0 — цена обогнала прибыль",
+    "P/E 138.8 > 60",
+    "P/E вырос 13.3 → 138.8 — цена обогнала прибыль",
     "EPS г/г -12.1%"
    ],
    "guidance": [
@@ -2316,8 +2330,8 @@
     "eps_gaap_diluted": 0.38,
     "eps_yoy_pct": 174.5,
     "eps_ttm": -7.1,
-    "price": 235.11,
-    "price_date": "2026-12-11",
+    "price": 240.76,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -2930000000,
     "ebitda_ttm": -2691000000,
@@ -2382,28 +2396,42 @@
   },
   "MU": {
    "edgar": {
-    "rev_q_end": "2026-09-03",
-    "rev_q_usd": 54229000000,
-    "rev_yoy_pct": 379.3,
-    "rev_q_derived": true,
-    "eps_q_end": "2026-09-03",
-    "eps_gaap_diluted": 32.93,
-    "eps_yoy_pct": 1059.5,
-    "eps_q_derived": true,
-    "eps_ttm": 74.27,
-    "price": 756.75,
-    "price_date": "2026-12-11",
-    "pe_ttm": 10.2,
-    "pe_ttm_1y_ago": 34.0,
-    "op_income_ttm": 99340000000,
-    "ebitda_ttm": 108843000000,
+    "rev_q_end": "2026-12-03",
+    "rev_q_usd": 63613000000,
+    "rev_yoy_pct": 366.3,
+    "eps_q_end": "2026-12-03",
+    "eps_gaap_diluted": 41.19,
+    "eps_yoy_pct": 795.4,
+    "eps_ttm": 110.86,
+    "price": 806.37,
+    "price_date": "2026-12-18",
+    "pe_ttm": 7.3,
+    "pe_ttm_1y_ago": 23.6,
+    "op_income_ttm": 145967000000,
+    "ebitda_ttm": 155853000000,
     "debt_usd": 2792000000,
-    "cash_usd": 38364000000,
-    "net_debt_usd": -35572000000,
-    "net_debt_ebitda": -0.33,
+    "cash_usd": 62493000000,
+    "net_debt_usd": -59701000000,
+    "net_debt_ebitda": -0.38,
     "debt_tag": "LongTermDebt"
    },
    "guidance": [
+    {
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+     "snippets": [
+      "• Revenue of $63.61 billion versus $54.23 billion for the prior quarter and $13.64 billion for the same period last year",
+      "• GAAP net income of $47.21 billion, or $41.19 per diluted share",
+      "• Non-GAAP net income of $45.90 billion, or $39.93 per diluted share",
+      "• Operating cash flow of $48.25 billion versus $43.97 billion for the prior quarter and $8.41 billion for the same period last year",
+      "Additionally, we are investing approximately $700 million into nearby communities for workforce development, childcare, children’s investment accounts, STEM education, housing and transportation.”",
+      "Revenue $ 63,613 $ 54,229 $ 13,643 $ 63,613 $ 54,229 $ 13,643",
+      "$68.0 billion ± $1.5 billion $68.0 billion ± $1.5 billion",
+      "Approximately 87% Approximately 87%",
+      "Approximately $2.64 billion Approximately $2.39 billion",
+      "$43.15 ± $1.00 $43.50 ± $1.00"
+     ]
+    },
     {
      "date": "2026-09-30",
      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
@@ -2419,24 +2447,15 @@
       "Investments in capital expenditures, net (2) were $10.77 billion for the fourth quarter of 2026 and $27.37 billion for the full year of 2026.",
       "Adjusted free cash flow (2) was $33.20 billion for the fourth quarter of 2026 and $62.31 billion for the full year of 2026."
      ]
-    },
-    {
-     "date": "2026-06-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/a2026q3ex991-pressrelease.htm",
-     "snippets": [
-      "$50.0 billion ± $1.0 billion $50.0 billion ± $1.0 billion",
-      "Approximately 86% Approximately 86%",
-      "Approximately $1.86 billion Approximately $1.65 billion",
-      "$30.73 ± $1.00 $31.00 ± $1.00",
-      "$50.0 billion ± $1.0 billion — $50.0 billion ± $1.0 billion",
-      "Approximately 86% — % A Approximately 86%",
-      "Approximately $1.86 billion $205 million B Approximately $1.65 billion",
-      "$30.73 ± $1.00 $0.27 A, B, C $31.00 ± $1.00"
-     ]
     }
    ],
-   "next_earnings": "2026-12-17",
+   "next_earnings": "2027-03-16",
    "eps_surprises": [
+    {
+     "period": "2026-12-31",
+     "actual": 39.93,
+     "estimate": 39.3884
+    },
     {
      "period": "2026-09-30",
      "actual": 33.42,
@@ -2451,11 +2470,6 @@
      "period": "2026-03-31",
      "actual": 12.2,
      "estimate": 9.5849
-    },
-    {
-     "period": "2025-12-31",
-     "actual": 4.78,
-     "estimate": 4.072
     }
    ]
   },
@@ -2468,10 +2482,10 @@
     "eps_gaap_diluted": 0.48,
     "eps_yoy_pct": -2.0,
     "eps_ttm": 2.08,
-    "price": 34.16,
-    "price_date": "2026-12-11",
-    "pe_ttm": 16.4,
-    "pe_ttm_1y_ago": 34.7,
+    "price": 31.75,
+    "price_date": "2026-12-18",
+    "pe_ttm": 15.3,
+    "pe_ttm_1y_ago": 33.7,
     "debt_usd": 7942000000,
     "cash_usd": 6903000000,
     "net_debt_usd": 1039000000,
@@ -2483,6 +2497,16 @@
    ],
    "guidance": [
     {
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+     "snippets": [
+      "• Adjusted diluted earnings per share* to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.",
+      "• Shareholder returns of approximately $2.4 billion through dividends.",
+      "In October 2026, NIKE announced Pace, which is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
+      "NIKE expects to incur approximately $1.3 billion in pre-tax charges associated with implementing Pace, which includes $0.3 billion recognized in fiscal 2026 and $0.3 billion expected in fiscal 2027 for severance-related costs."
+     ]
+    },
+    {
      "date": "2026-10-01",
      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
      "snippets": [
@@ -2490,18 +2514,9 @@
       "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026.",
       "NIKE expects approximately $0.3 billion to be recognized in fiscal 2027."
      ]
-    },
-    {
-     "date": "2026-06-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000076/q4fy26exhibit991er.htm",
-     "snippets": [
-      "• Full year revenues were $46.4 billion, flat on a reported basis and down 2 percent on a currency-neutral basis*",
-      "In fiscal 2026, the Company returned approximately $2.5 billion to shareholders, including:",
-      "3 Included in NIKE Brand revenues are sales of Jordan Brand products which were $7,034 million in fiscal 2026 compared to $7,270 million in fiscal 2025, down 3% on a reported basis and down 5% on a currency-neutral basis."
-     ]
     }
    ],
-   "next_earnings": "2026-12-16",
+   "next_earnings": "2027-03-29",
    "eps_surprises": [
     {
      "period": "2026-09-30",
@@ -2534,10 +2549,10 @@
     "eps_gaap_diluted": 2.7,
     "eps_yoy_pct": 107.7,
     "eps_ttm": 9.31,
-    "price": 127.53,
-    "price_date": "2026-12-11",
-    "pe_ttm": 13.7,
-    "pe_ttm_1y_ago": 44.8,
+    "price": 141.22,
+    "price_date": "2026-12-18",
+    "pe_ttm": 15.2,
+    "pe_ttm_1y_ago": 43.1,
     "op_income_ttm": 239089000000,
     "ebitda_ttm": 243279000000,
     "debt_usd": 32371000000,
@@ -2639,8 +2654,8 @@
     "eps_gaap_diluted": -0.2,
     "eps_yoy_pct": 45.9,
     "eps_ttm": -0.65,
-    "price": 27.84,
-    "price_date": "2026-12-11",
+    "price": 30.15,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -57613000,
     "ebitda_ttm": -45845000,
@@ -2703,10 +2718,10 @@
     "eps_gaap_diluted": 0.57,
     "eps_yoy_pct": 21.3,
     "eps_ttm": 0.57,
-    "price": 439.82,
-    "price_date": "2026-12-11",
-    "pe_ttm": 771.6,
-    "pe_ttm_1y_ago": 120.5,
+    "price": 487.45,
+    "price_date": "2026-12-18",
+    "pe_ttm": 855.2,
+    "pe_ttm_1y_ago": 117.6,
     "op_income_ttm": 482000000,
     "ebitda_ttm": 1595000000,
     "debt_usd": 1991500000,
@@ -2716,8 +2731,8 @@
     "debt_tag": "LongTermDebt"
    },
    "flags": [
-    "P/E 771.6 > 60",
-    "P/E вырос 120.5 → 771.6 — цена обогнала прибыль"
+    "P/E 855.2 > 60",
+    "P/E вырос 117.6 → 855.2 — цена обогнала прибыль"
    ],
    "guidance": [
     {
@@ -2786,10 +2801,10 @@
     "eps_gaap_diluted": 0.44,
     "eps_yoy_pct": 144.4,
     "eps_ttm": 1.42,
-    "price": 179.83,
-    "price_date": "2026-12-11",
-    "pe_ttm": 126.6,
-    "pe_ttm_1y_ago": 446.5,
+    "price": 204.26,
+    "price_date": "2026-12-18",
+    "pe_ttm": 143.8,
+    "pe_ttm_1y_ago": 442.1,
     "op_income_ttm": 3326241000,
     "ebitda_ttm": 3355290000,
     "debt_usd": 0,
@@ -2799,7 +2814,7 @@
     "debt_tag": "parts"
    },
    "flags": [
-    "P/E 126.6 > 60"
+    "P/E 143.8 > 60"
    ],
    "guidance": [
     {
@@ -2867,8 +2882,8 @@
     "eps_gaap_diluted": -0.32,
     "eps_yoy_pct": 13.5,
     "eps_ttm": -1.38,
-    "price": 71.58,
-    "price_date": "2026-12-11",
+    "price": 71.85,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -1165342000,
     "ebitda_ttm": -909522000,
@@ -2938,8 +2953,8 @@
     "eps_gaap_diluted": -0.23,
     "eps_yoy_pct": 28.1,
     "eps_ttm": -1.18,
-    "price": 104.25,
-    "price_date": "2026-12-11",
+    "price": 131.25,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -265324000,
     "ebitda_ttm": -216544000,
@@ -3020,8 +3035,8 @@
     "eps_gaap_diluted": 52.6,
     "eps_yoy_pct": 6913.3,
     "eps_ttm": 125.12,
-    "price": 85.59,
-    "price_date": "2026-12-11",
+    "price": 92.32,
+    "price_date": "2026-12-18",
     "pe_ttm": 0.7,
     "op_income_ttm": 20993000000,
     "ebitda_ttm": 21149000000,
@@ -3096,10 +3111,10 @@
     "eps_gaap_diluted": 0.18,
     "eps_yoy_pct": 63.6,
     "eps_ttm": 0.56,
-    "price": 12.74,
-    "price_date": "2026-12-11",
-    "pe_ttm": 22.7,
-    "pe_ttm_1y_ago": 48.3,
+    "price": 13.13,
+    "price_date": "2026-12-18",
+    "pe_ttm": 23.4,
+    "pe_ttm_1y_ago": 46.9,
     "debt_usd": 3862925000,
     "cash_usd": 2809582000,
     "net_debt_usd": 1053343000,
@@ -3171,10 +3186,10 @@
     "eps_gaap_diluted": 7.59,
     "eps_yoy_pct": 212.3,
     "eps_ttm": 19.07,
-    "price": 509.54,
-    "price_date": "2026-12-11",
-    "pe_ttm": 26.7,
-    "pe_ttm_1y_ago": 39.5,
+    "price": 613.57,
+    "price_date": "2026-12-18",
+    "pe_ttm": 32.2,
+    "pe_ttm_1y_ago": 37.4,
     "op_income_ttm": 5464000000,
     "ebitda_ttm": 5744000000,
     "debt_usd": 2383000000,
@@ -3242,9 +3257,9 @@
     "eps_gaap_diluted": 0.12,
     "eps_yoy_pct": -90.7,
     "eps_ttm": 1.85,
-    "price": 22.53,
-    "price_date": "2026-12-11",
-    "pe_ttm": 12.2,
+    "price": 23.62,
+    "price_date": "2026-12-18",
+    "pe_ttm": 12.8,
     "pe_ttm_1y_ago": 7.9,
     "op_income_ttm": 23579000000,
     "ebitda_ttm": 43617000000,
@@ -3255,7 +3270,7 @@
     "debt_tag": "LongTermDebt"
    },
    "flags": [
-    "P/E вырос 7.9 → 12.2 — цена обогнала прибыль",
+    "P/E вырос 7.9 → 12.8 — цена обогнала прибыль",
     "EPS г/г -90.7%"
    ],
    "guidance": [
@@ -3303,10 +3318,10 @@
     "eps_gaap_diluted": 2.65,
     "eps_yoy_pct": 75.5,
     "eps_ttm": 10.76,
-    "price": 164.3,
-    "price_date": "2026-12-11",
-    "pe_ttm": 15.3,
-    "pe_ttm_1y_ago": 11.8,
+    "price": 166.83,
+    "price_date": "2026-12-18",
+    "pe_ttm": 15.5,
+    "pe_ttm_1y_ago": 12.0,
     "op_income_ttm": 6747000000,
     "ebitda_ttm": 9955000000,
     "debt_usd": 14398000000,
@@ -3405,8 +3420,8 @@
     "eps_gaap_diluted": 0.45,
     "eps_yoy_pct": 159.2,
     "eps_ttm": -1.26,
-    "price": 91.71,
-    "price_date": "2026-12-11",
+    "price": 97.35,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": 283000000,
     "ebitda_ttm": 549000000,
@@ -3465,10 +3480,10 @@
     "eps_gaap_diluted": 4.63,
     "eps_yoy_pct": 50.8,
     "eps_ttm": 25.79,
-    "price": 303.89,
-    "price_date": "2026-12-11",
-    "pe_ttm": 11.8,
-    "pe_ttm_1y_ago": 27.2,
+    "price": 365.1,
+    "price_date": "2026-12-18",
+    "pe_ttm": 14.2,
+    "pe_ttm_1y_ago": 25.5,
     "op_income_ttm": 5707000000,
     "debt_usd": 1052000000,
     "cash_usd": 1314000000,
@@ -3549,8 +3564,8 @@
     "eps_gaap_diluted": -0.17,
     "eps_yoy_pct": -142.9,
     "eps_ttm": -0.49,
-    "price": 257.98,
-    "price_date": "2026-12-11",
+    "price": 284.45,
+    "price_date": "2026-12-18",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -130147000,
     "ebitda_ttm": 24042000,
