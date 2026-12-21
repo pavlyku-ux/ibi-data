@@ -1,4 +1,4 @@
-# Вотчлист IBI — синхронизирован с журналом (обновлено 20.12)
+# Вотчлист IBI — синхронизирован с журналом (обновлено 21.12)
 # Статусы и условия — только в журнале; этот файл лишь говорит малине, что качать
 AAPL
 ABBV
@@ -10,11 +10,13 @@ AMGN
 AMZN
 ASML
 AVGO
+BIIB
 CEG
 CHKP
 CHYM
 CLX
 COIN
+COR
 COST
 CRWD
 DINO
@@ -41,8 +43,10 @@ MRK
 MRNA
 MU
 NKE
+NUE
 NVDA
 NVO
+OMC
 OUST
 PANW
 PLTR
