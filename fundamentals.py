@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-fundamentals.py v3.3.2 — weekly fundamentals for the IBI watchlist.
+fundamentals.py v3.4.1 — weekly fundamentals for the IBI watchlist.
 
 What it does
   1. Reads tickers from raw GitHub (tickers.txt); local tickers.txt is a fallback
@@ -13,6 +13,9 @@ What it does
        - balance sheet: debt, cash, net debt
        - P/E TTM (price from the repo CSV), P/E one year ago, net debt / EBITDA
        - yellow flags (information only, never a filter)
+       - trend (v3.4, information only, never a filter): y/y growth of revenue and
+         net income over the last 8 quarters, operating margin and free cash flow
+         on a trailing-12-month basis versus a year ago
   3. SEC EDGAR (submissions): the two latest 8-K earnings releases (Item 2.02),
      exhibit 99.1 -> sentences about guidance/outlook, so a review can say
      raised / maintained / lowered.
@@ -41,7 +44,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "3.3.2"
+VERSION = "3.4.1"
 OWNER, REPO, BRANCH = "pavlyku-ux", "ibi-data", "main"
 OUT_PATH = "data/fundamentals.json"
 RAW = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}"
@@ -60,6 +63,17 @@ EPS_TAGS = ["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted"]
 OPINC_TAGS = ["OperatingIncomeLoss"]
 DA_TAGS = ["DepreciationDepletionAndAmortization", "DepreciationAmortizationAndAccretionNet",
            "DepreciationAndAmortization", "Depreciation"]
+NI_TAGS = ["NetIncomeLoss", "ProfitLoss"]
+CFO_TAGS = ["NetCashProvidedByUsedInOperatingActivities",
+            "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+CAPEX_TAGS = ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets",
+              "PaymentsToAcquireOtherPropertyPlantAndEquipment"]
+# Lenders and brokers: loans and client balances run through operating cash flow,
+# so free cash flow and operating margin say nothing about the business
+FINANCIALS = {"SOFI", "HOOD", "COIN", "CHYM"}
+TREND_N = 8          # quarters shown
+ACCEL_PP = 3.0       # growth change, percentage points, to call it a trend
+MARGIN_PP = 1.0      # margin change, percentage points
 CASH_TAGS = ["CashAndCashEquivalentsAtCarryingValue",
              "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
 DEBT_TOTAL_TAGS = ["LongTermDebt", "DebtLongtermAndShorttermCombinedAmount"]
@@ -251,6 +265,22 @@ def pick_series(cf, tags, unit_pred):
     return best_tag, best_q
 
 
+def pick_revenue(cf, unit_pred):
+    """
+    Total revenue. Lenders (SOFI) tag fee revenue as "contract" revenue next to a
+    larger total, so among equally fresh tags a clearly larger one wins.
+    """
+    best_tag, best_q = pick_series(cf, REV_TAGS, unit_pred)
+    if not best_q:
+        return best_tag, best_q
+    end = max(best_q)
+    for tag in REV_TAGS:
+        q = discrete_quarters(duration_facts(facts_for(cf, tag, unit_pred)))
+        if end in q and max(q) == end and q[end][2] > best_q[end][2] * 1.05:
+            best_tag, best_q = tag, q
+    return best_tag, best_q
+
+
 def yoy(q, end):
     """Value of the quarter ending ~1 year before `end` (+-20 days)."""
     target = end - dt.timedelta(days=364)
@@ -310,7 +340,7 @@ def edgar_block(cf, closes):
     usd = lambda u: u == "USD"
     eps_unit = lambda u: u.startswith("USD/") or u == "USD-per-shares"
 
-    rev_tag, rev = pick_series(cf, REV_TAGS, usd)
+    rev_tag, rev = pick_revenue(cf, usd)
     eps_tag, eps = pick_series(cf, EPS_TAGS, eps_unit)
     if not rev and not eps:
         return "нет квартальных XBRL (вероятно, иностранный эмитент 20-F)"
@@ -320,6 +350,7 @@ def edgar_block(cf, closes):
         e = max(rev)
         out.update(rev_q_end=e.isoformat(), rev_q_usd=int(rev[e][2]),
                    rev_yoy_pct=pct(rev[e][2], yoy(rev, e)))
+        out["rev_tag"] = rev_tag
         if rev[e][3]:
             out["rev_q_derived"] = True  # Q4 from 10-K
     if eps:
@@ -384,6 +415,139 @@ def edgar_block(cf, closes):
             out["net_debt_ebitda"] = round(out["net_debt_usd"] / eb, 2) if eb > 0 else "EBITDA ≤ 0"
     if debt_note:
         out["debt_tag"] = debt_note
+    return out
+
+
+def growth_series(q, n=TREND_N):
+    """[(quarter_end, y/y %)] oldest -> newest; only contiguous quarters, None if the base is <= 0."""
+    if not q:
+        return []
+    out, cur = [], max(q)
+    while len(out) < n:
+        base = yoy(q, cur)
+        out.append((cur, pct(q[cur][2], base) if base is not None and base > 0 else None))
+        prev_end = q[cur][0] - dt.timedelta(days=1)
+        cands = [k for k in q if abs((k - prev_end).days) <= 7]
+        if not cands:
+            break
+        cur = min(cands, key=lambda k: abs((k - prev_end).days))
+    out.reverse()
+    while out and out[0][1] is None:
+        out.pop(0)
+    return out
+
+
+def direction(series):
+    """Mean of the last two growth rates vs the two before them, plus the last-quarter jump."""
+    v = [x for _, x in series][-4:]
+    if len(v) < 4 or any(x is None for x in v):
+        return None
+    d = (v[2] + v[3]) / 2 - (v[0] + v[1]) / 2
+    word = "ускоряется" if d >= ACCEL_PP else "замедляется" if d <= -ACCEL_PP else "ровно"
+    last = v[3] - v[2]
+    if last <= -ACCEL_PP and word != "замедляется":
+        word += ", но последний квартал слабее"
+    elif last >= ACCEL_PP and word != "ускоряется":
+        word += ", но последний квартал сильнее"
+    return word
+
+
+def year_ago_end(q, end):
+    target = end - dt.timedelta(days=364)
+    cands = [k for k in q if abs((k - target).days) <= 20]
+    return min(cands, key=lambda k: abs((k - target).days)) if cands else None
+
+
+def money(v):
+    a = abs(v)
+    txt = f"{a / 1e9:.1f}B" if a >= 1e9 else f"{a / 1e6:.0f}M"
+    return ("-$" if v < 0 else "$") + txt
+
+
+def fcf_missing(cf, cfo, cpx, end):
+    """Why FCF is absent: series found and recent "Payments..." tags (to extend CAPEX_TAGS)."""
+    tags = []
+    for tag in cf.get("facts", {}).get("us-gaap", {}):
+        if tag.startswith("Payments"):
+            ends = [e for _, e, _ in duration_facts(facts_for(cf, tag, lambda u: u == "USD"))]
+            if ends and (end - max(ends)).days <= 200:
+                tags.append(tag)
+    return {"cfo_last": max(cfo).isoformat() if cfo else None,
+            "capex_last": max(cpx).isoformat() if cpx else None, "payments_tags": sorted(tags)}
+
+
+def trend_block(cf, ticker):
+    usd = lambda u: u == "USD"
+    _, rev = pick_revenue(cf, usd)
+    if not rev:
+        return None
+    end = max(rev)
+    out, parts = {}, []
+
+    g = growth_series(rev)
+    if g:
+        out["rev_yoy_pct"] = [x for _, x in g]
+        out["quarters"] = [k.isoformat() for k, _ in g]
+        d = direction(g)
+        if d:
+            out["rev_direction"] = d
+        shown = " → ".join("н/д" if x is None else f"{x:.0f}%" for _, x in g[-4:])
+        parts.append(f"выручка г/г {shown}" + (f" ({d})" if d else ""))
+
+    _, ni = pick_series(cf, NI_TAGS, usd)
+    if ni and max(ni) == end:
+        gn = growth_series(ni)
+        if gn:
+            by_end = dict(gn)  # same order and length as "quarters"
+            out["net_income_yoy_pct"] = [by_end.get(k) for k, _ in g]
+
+    if ticker in FINANCIALS:
+        out["financial"] = True
+        parts.append("маржа и FCF не применяются (финансы)")
+        out["line"] = " · ".join(parts)
+        return out
+
+    prev = year_ago_end(rev, end)
+    rev_t, rev_p = ttm(rev, end), ttm(rev, prev) if prev else None
+
+    _, opi = pick_series(cf, OPINC_TAGS, usd)
+    a = ttm(opi, end) if opi else None
+    b = ttm(opi, prev) if opi and prev else None
+    if a is not None and rev_t:
+        m = round(a / rev_t * 100, 1)
+        out["op_margin_ttm_pct"] = m
+        txt = f"опер. маржа {m}%"
+        if b is not None and rev_p:
+            m1 = round(b / rev_p * 100, 1)
+            out["op_margin_ttm_1y_ago_pct"] = m1
+            word = "растёт" if m - m1 >= MARGIN_PP else "падает" if m - m1 <= -MARGIN_PP else "ровно"
+            txt += f" против {m1}% год назад ({word})"
+        parts.append(txt)
+
+    # Free cash flow = operating cash flow - capex; both must cover the same quarter
+    _, cfo = pick_series(cf, CFO_TAGS, usd)
+    _, cpx = pick_series(cf, CAPEX_TAGS, usd)
+
+    def fcf(e):
+        if not (cfo and cpx and e):
+            return None
+        x, y = ttm(cfo, e), ttm(cpx, e)
+        return None if x is None or y is None else x - y
+
+    f0, f1 = fcf(end), fcf(prev)
+    if f0 is not None:
+        out["fcf_ttm_usd"] = int(f0)
+        txt = f"FCF {money(f0)}"
+        if rev_t:
+            out["fcf_margin_ttm_pct"] = round(f0 / rev_t * 100, 1)
+        if f1 is not None:
+            out["fcf_ttm_1y_ago_usd"] = int(f1)
+            txt += f" против {money(f1)} год назад"
+        parts.append(txt)
+    else:
+        parts.append("FCF н/д")
+        out["fcf_missing"] = fcf_missing(cf, cfo, cpx, end)
+    out["line"] = " · ".join(parts)
     return out
 
 
@@ -575,7 +739,8 @@ def main():
     result = {"run": dt.datetime.now().isoformat(timespec="seconds"), "version": VERSION,
               "note": ("EDGAR: GAAP-факты из 10-Q/10-K (Q4 выводится из 10-K: год минус 9 мес); "
                        "P/E = цена из репо / GAAP EPS за 12 мес; EBITDA = опер. прибыль + амортизация; "
-                       "чистый долг без аренды. guidance — фразы из последних двух пресс-релизов (8-K 2.02), "
+                       "чистый долг без аренды. trend — справка, не фильтр: рост г/г по кварталам (старые → новые), "
+                       "маржа и FCF за 12 мес против года назад. guidance — фразы из последних двух пресс-релизов (8-K 2.02), "
                        "классификацию делает разбор. Finnhub: ближайший отчёт и EPS-сюрпризы (non-GAAP). "
                        "Иностранные эмитенты (20-F/6-K) — без квартальных данных и релизов."),
               "tickers": {}}
@@ -593,6 +758,13 @@ def main():
             cf = json.loads(sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"))
             ed = edgar_block(cf, read_closes(t))
             entry["edgar"] = ed
+            if isinstance(ed, dict):
+                try:
+                    tr = trend_block(cf, t)
+                    if tr:
+                        entry["trend"] = tr
+                except Exception as e:  # trend is optional, never lose the main block
+                    entry["trend_error"] = str(e)[:120]
             fl = flags_for(ed)
             if fl:
                 entry["flags"] = fl
