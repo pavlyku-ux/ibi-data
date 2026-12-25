@@ -1,149 +1,149 @@
-run: 2026-12-24T06:00:01
-AAPL: OK [twelvedata], 500 bars, last 2026-12-23
+run: 2026-12-25T06:00:01
+AAPL: OK [twelvedata], 500 bars, last 2026-12-24
 AAPL_1h: OK, 2000 bars
-ABBV: OK [twelvedata], 500 bars, last 2026-12-23
+ABBV: OK [twelvedata], 500 bars, last 2026-12-24
 ABBV_1h: OK, 2000 bars
-ACLS: OK [twelvedata], 500 bars, last 2026-12-23
+ACLS: OK [twelvedata], 500 bars, last 2026-12-24
 ACLS_1h: OK, 2000 bars
-ACN: OK [twelvedata], 500 bars, last 2026-12-23
+ACN: OK [twelvedata], 500 bars, last 2026-12-24
 ACN_1h: OK, 2000 bars
-ADBE: OK [twelvedata], 500 bars, last 2026-12-23
+ADBE: OK [twelvedata], 500 bars, last 2026-12-24
 ADBE_1h: OK, 2000 bars
-AMD: OK [twelvedata], 500 bars, last 2026-12-23
+AMD: OK [twelvedata], 500 bars, last 2026-12-24
 AMD_1h: OK, 2000 bars
-AMGN: OK [twelvedata], 500 bars, last 2026-12-23
+AMGN: OK [twelvedata], 500 bars, last 2026-12-24
 AMGN_1h: OK, 2000 bars
-AMZN: OK [twelvedata], 500 bars, last 2026-12-23
+AMZN: OK [twelvedata], 500 bars, last 2026-12-24
 AMZN_1h: OK, 2000 bars
-ASML: OK [twelvedata], 500 bars, last 2026-12-23
+ASML: OK [twelvedata], 500 bars, last 2026-12-24
 ASML_1h: OK, 2000 bars
-AVGO: OK [twelvedata], 500 bars, last 2026-12-23
+AVGO: OK [twelvedata], 500 bars, last 2026-12-24
 AVGO_1h: OK, 2000 bars
-BIIB: OK [twelvedata], 500 bars, last 2026-12-23
+BIIB: OK [twelvedata], 500 bars, last 2026-12-24
 BIIB_1h: OK, 2000 bars
-CEG: OK [twelvedata], 500 bars, last 2026-12-23
+CEG: OK [twelvedata], 500 bars, last 2026-12-24
 CEG_1h: OK, 2000 bars
-CHKP: OK [twelvedata], 500 bars, last 2026-12-23
+CHKP: OK [twelvedata], 500 bars, last 2026-12-24
 CHKP_1h: OK, 2000 bars
-CHYM: OK [twelvedata], 386 bars, last 2026-12-23
+CHYM: OK [twelvedata], 387 bars, last 2026-12-24
 CHYM_1h: OK, 2000 bars
-CLX: OK [twelvedata], 500 bars, last 2026-12-23
+CLX: OK [twelvedata], 500 bars, last 2026-12-24
 CLX_1h: OK, 2000 bars
-COIN: OK [twelvedata], 500 bars, last 2026-12-23
+COIN: OK [twelvedata], 500 bars, last 2026-12-24
 COIN_1h: OK, 2000 bars
-COR: OK [twelvedata], 500 bars, last 2026-12-23
+COR: OK [twelvedata], 500 bars, last 2026-12-24
 COR_1h: OK, 2000 bars
-COST: OK [twelvedata], 500 bars, last 2026-12-23
+COST: OK [twelvedata], 500 bars, last 2026-12-24
 COST_1h: OK, 2000 bars
-CRWD: OK [twelvedata], 500 bars, last 2026-12-23
+CRWD: OK [twelvedata], 500 bars, last 2026-12-24
 CRWD_1h: OK, 2000 bars
-DINO: OK [twelvedata], 500 bars, last 2026-12-23
+DINO: OK [twelvedata], 500 bars, last 2026-12-24
 DINO_1h: OK, 2000 bars
-GE: OK [twelvedata], 500 bars, last 2026-12-23
+GE: OK [twelvedata], 500 bars, last 2026-12-24
 GE_1h: OK, 2000 bars
-GEV: OK [twelvedata], 500 bars, last 2026-12-23
+GEV: OK [twelvedata], 500 bars, last 2026-12-24
 GEV_1h: OK, 2000 bars
-GLD: OK [twelvedata], 500 bars, last 2026-12-23
+GLD: OK [twelvedata], 500 bars, last 2026-12-24
 GLD_1h: OK, 2000 bars
-GOOG: OK [twelvedata], 500 bars, last 2026-12-23
+GOOG: OK [twelvedata], 500 bars, last 2026-12-24
 GOOG_1h: OK, 2000 bars
-HOOD: OK [twelvedata], 500 bars, last 2026-12-23
+HOOD: OK [twelvedata], 500 bars, last 2026-12-24
 HOOD_1h: OK, 2000 bars
-HPQ: OK [twelvedata], 500 bars, last 2026-12-23
+HPQ: OK [twelvedata], 500 bars, last 2026-12-24
 HPQ_1h: OK, 2000 bars
-HUBS: OK [twelvedata], 500 bars, last 2026-12-23
+HUBS: OK [twelvedata], 500 bars, last 2026-12-24
 HUBS_1h: OK, 2000 bars
-IBB: OK [twelvedata], 500 bars, last 2026-12-23
+IBB: OK [twelvedata], 500 bars, last 2026-12-24
 IBB_1h: OK, 2000 bars
-IGV: OK [twelvedata], 500 bars, last 2026-12-23
+IGV: OK [twelvedata], 500 bars, last 2026-12-24
 IGV_1h: OK, 2000 bars
-INTC: OK [twelvedata], 500 bars, last 2026-12-23
+INTC: OK [twelvedata], 500 bars, last 2026-12-24
 INTC_1h: OK, 2000 bars
-INTU: OK [twelvedata], 500 bars, last 2026-12-23
+INTU: OK [twelvedata], 500 bars, last 2026-12-24
 INTU_1h: OK, 2000 bars
-IONQ: OK [twelvedata], 500 bars, last 2026-12-23
+IONQ: OK [twelvedata], 500 bars, last 2026-12-24
 IONQ_1h: OK, 2000 bars
-ISRG: OK [twelvedata], 500 bars, last 2026-12-23
+ISRG: OK [twelvedata], 500 bars, last 2026-12-24
 ISRG_1h: OK, 2000 bars
-IWM: OK [twelvedata], 500 bars, last 2026-12-23
+IWM: OK [twelvedata], 500 bars, last 2026-12-24
 IWM_1h: OK, 2000 bars
-JNJ: OK [twelvedata], 500 bars, last 2026-12-23
+JNJ: OK [twelvedata], 500 bars, last 2026-12-24
 JNJ_1h: OK, 2000 bars
-LOW: OK [twelvedata], 500 bars, last 2026-12-23
+LOW: OK [twelvedata], 500 bars, last 2026-12-24
 LOW_1h: OK, 2000 bars
-LPG: OK [twelvedata], 500 bars, last 2026-12-23
+LPG: OK [twelvedata], 500 bars, last 2026-12-24
 LPG_1h: OK, 2000 bars
-META: OK [twelvedata], 500 bars, last 2026-12-23
+META: OK [twelvedata], 500 bars, last 2026-12-24
 META_1h: OK, 2000 bars
-MPC: OK [twelvedata], 500 bars, last 2026-12-23
+MPC: OK [twelvedata], 500 bars, last 2026-12-24
 MPC_1h: OK, 2000 bars
-MRK: OK [twelvedata], 500 bars, last 2026-12-23
+MRK: OK [twelvedata], 500 bars, last 2026-12-24
 MRK_1h: OK, 2000 bars
-MRNA: OK [twelvedata], 500 bars, last 2026-12-23
+MRNA: OK [twelvedata], 500 bars, last 2026-12-24
 MRNA_1h: OK, 2000 bars
-MU: OK [twelvedata], 500 bars, last 2026-12-23
+MU: OK [twelvedata], 500 bars, last 2026-12-24
 MU_1h: OK, 2000 bars
-NKE: OK [twelvedata], 500 bars, last 2026-12-23
+NKE: OK [twelvedata], 500 bars, last 2026-12-24
 NKE_1h: OK, 2000 bars
-NUE: OK [twelvedata], 500 bars, last 2026-12-23
+NUE: OK [twelvedata], 500 bars, last 2026-12-24
 NUE_1h: OK, 2000 bars
-NVDA: OK [twelvedata], 500 bars, last 2026-12-23
+NVDA: OK [twelvedata], 500 bars, last 2026-12-24
 NVDA_1h: OK, 2000 bars
-NVO: OK [twelvedata], 500 bars, last 2026-12-23
+NVO: OK [twelvedata], 500 bars, last 2026-12-24
 NVO_1h: OK, 2000 bars
-OMC: OK [twelvedata], 500 bars, last 2026-12-23
+OMC: OK [twelvedata], 500 bars, last 2026-12-24
 OMC_1h: OK, 2000 bars
-OUST: OK [twelvedata], 500 bars, last 2026-12-23
+OUST: OK [twelvedata], 500 bars, last 2026-12-24
 OUST_1h: OK, 2000 bars
-PANW: OK [twelvedata], 500 bars, last 2026-12-23
+PANW: OK [twelvedata], 500 bars, last 2026-12-24
 PANW_1h: OK, 2000 bars
-PLTR: OK [twelvedata], 500 bars, last 2026-12-23
+PLTR: OK [twelvedata], 500 bars, last 2026-12-24
 PLTR_1h: OK, 2000 bars
-QQQ: OK [twelvedata], 500 bars, last 2026-12-23
+QQQ: OK [twelvedata], 500 bars, last 2026-12-24
 QQQ_1h: OK, 2000 bars
-RBLX: OK [twelvedata], 500 bars, last 2026-12-23
+RBLX: OK [twelvedata], 500 bars, last 2026-12-24
 RBLX_1h: OK, 2000 bars
-RBRK: OK [twelvedata], 500 bars, last 2026-12-23
+RBRK: OK [twelvedata], 500 bars, last 2026-12-24
 RBRK_1h: OK, 2000 bars
-SNDK: OK [twelvedata], 467 bars, last 2026-12-23
+SNDK: OK [twelvedata], 468 bars, last 2026-12-24
 SNDK_1h: OK, 2000 bars
-SOFI: OK [twelvedata], 500 bars, last 2026-12-23
+SOFI: OK [twelvedata], 500 bars, last 2026-12-24
 SOFI_1h: OK, 2000 bars
-SPY: OK [twelvedata], 500 bars, last 2026-12-23
+SPY: OK [twelvedata], 500 bars, last 2026-12-24
 SPY_1h: OK, 2000 bars
-STX: OK [twelvedata], 500 bars, last 2026-12-23
+STX: OK [twelvedata], 500 bars, last 2026-12-24
 STX_1h: OK, 2000 bars
-T: OK [twelvedata], 500 bars, last 2026-12-23
+T: OK [twelvedata], 500 bars, last 2026-12-24
 T_1h: OK, 2000 bars
-TGT: OK [twelvedata], 500 bars, last 2026-12-23
+TGT: OK [twelvedata], 500 bars, last 2026-12-24
 TGT_1h: OK, 2000 bars
-TSM: OK [twelvedata], 500 bars, last 2026-12-23
+TSM: OK [twelvedata], 500 bars, last 2026-12-24
 TSM_1h: OK, 2000 bars
-W: OK [twelvedata], 500 bars, last 2026-12-23
+W: OK [twelvedata], 500 bars, last 2026-12-24
 W_1h: OK, 2000 bars
-WDC: OK [twelvedata], 500 bars, last 2026-12-23
+WDC: OK [twelvedata], 500 bars, last 2026-12-24
 WDC_1h: OK, 2000 bars
-XLF: OK [twelvedata], 500 bars, last 2026-12-23
+XLF: OK [twelvedata], 500 bars, last 2026-12-24
 XLF_1h: OK, 2000 bars
-XLP: OK [twelvedata], 500 bars, last 2026-12-23
+XLP: OK [twelvedata], 500 bars, last 2026-12-24
 XLP_1h: OK, 2000 bars
-XLU: OK [twelvedata], 500 bars, last 2026-12-23
+XLU: OK [twelvedata], 500 bars, last 2026-12-24
 XLU_1h: OK, 2000 bars
-ZS: OK [twelvedata], 500 bars, last 2026-12-23
+ZS: OK [twelvedata], 500 bars, last 2026-12-24
 ZS_1h: OK, 2000 bars
-XLV: OK [twelvedata], 500 bars, last 2026-12-23
+XLV: OK [twelvedata], 500 bars, last 2026-12-24
 XLV_1h: OK, 2000 bars
-XLI: OK [twelvedata], 500 bars, last 2026-12-23
+XLI: OK [twelvedata], 500 bars, last 2026-12-24
 XLI_1h: OK, 2000 bars
-XLE: OK [twelvedata], 500 bars, last 2026-12-23
+XLE: OK [twelvedata], 500 bars, last 2026-12-24
 XLE_1h: OK, 2000 bars
-XLB: OK [twelvedata], 500 bars, last 2026-12-23
+XLB: OK [twelvedata], 500 bars, last 2026-12-24
 XLB_1h: OK, 2000 bars
-XLY: OK [twelvedata], 500 bars, last 2026-12-23
+XLY: OK [twelvedata], 500 bars, last 2026-12-24
 XLY_1h: OK, 2000 bars
-XLC: OK [twelvedata], 500 bars, last 2026-12-23
+XLC: OK [twelvedata], 500 bars, last 2026-12-24
 XLC_1h: OK, 2000 bars
-XLK: OK [twelvedata], 500 bars, last 2026-12-23
+XLK: OK [twelvedata], 500 bars, last 2026-12-24
 XLK_1h: OK, 2000 bars
-XLRE: OK [twelvedata], 500 bars, last 2026-12-23
+XLRE: OK [twelvedata], 500 bars, last 2026-12-24
 XLRE_1h: OK, 2000 bars
