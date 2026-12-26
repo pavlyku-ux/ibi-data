@@ -1,4 +1,4 @@
-run: 2026-12-25T06:00:01
+run: 2026-12-26T06:00:01
 AAPL: OK [twelvedata], 500 bars, last 2026-12-24
 AAPL_1h: OK, 2000 bars
 ABBV: OK [twelvedata], 500 bars, last 2026-12-24
