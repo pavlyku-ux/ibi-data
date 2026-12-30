@@ -1,23 +1,24 @@
 {
- "run": "2026-12-20T09:07:01",
- "version": "3.3.2",
- "note": "EDGAR: GAAP-факты из 10-Q/10-K (Q4 выводится из 10-K: год минус 9 мес); P/E = цена из репо / GAAP EPS за 12 мес; EBITDA = опер. прибыль + амортизация; чистый долг без аренды. guidance — фразы из последних двух пресс-релизов (8-K 2.02), классификацию делает разбор. Finnhub: ближайший отчёт и EPS-сюрпризы (non-GAAP). Иностранные эмитенты (20-F/6-K) — без квартальных данных и релизов.",
+ "run": "2026-12-27T09:07:01",
+ "version": "3.4.1",
+ "note": "EDGAR: GAAP-факты из 10-Q/10-K (Q4 выводится из 10-K: год минус 9 мес); P/E = цена из репо / GAAP EPS за 12 мес; EBITDA = опер. прибыль + амортизация; чистый долг без аренды. trend — справка, не фильтр: рост г/г по кварталам (старые → новые), маржа и FCF за 12 мес против года назад. guidance — фразы из последних двух пресс-релизов (8-K 2.02), классификацию делает разбор. Finnhub: ближайший отчёт и EPS-сюрпризы (non-GAAP). Иностранные эмитенты (20-F/6-K) — без квартальных данных и релизов.",
  "tickers": {
   "AAPL": {
    "edgar": {
     "rev_q_end": "2026-09-26",
     "rev_q_usd": 114477000000,
     "rev_yoy_pct": 11.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "rev_q_derived": true,
     "eps_q_end": "2026-09-26",
     "eps_gaap_diluted": 2.1,
     "eps_yoy_pct": 14.1,
     "eps_q_derived": true,
     "eps_ttm": 8.97,
-    "price": 337.76,
-    "price_date": "2026-12-18",
-    "pe_ttm": 37.7,
-    "pe_ttm_1y_ago": 36.5,
+    "price": 345.67,
+    "price_date": "2026-12-24",
+    "pe_ttm": 38.5,
+    "pe_ttm_1y_ago": 36.7,
     "op_income_ttm": 158063000000,
     "ebitda_ttm": 171486000000,
     "debt_usd": 80111000000,
@@ -25,6 +26,45 @@
     "net_debt_usd": 43806000000,
     "net_debt_ebitda": 0.26,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     4.0,
+     5.1,
+     9.6,
+     7.9,
+     15.7,
+     16.6,
+     16.4,
+     11.7
+    ],
+    "quarters": [
+     "2024-12-28",
+     "2025-03-29",
+     "2025-06-28",
+     "2025-09-27",
+     "2025-12-27",
+     "2026-03-28",
+     "2026-06-27",
+     "2026-09-26"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     7.1,
+     4.8,
+     9.3,
+     86.4,
+     15.9,
+     19.4,
+     27.1,
+     11.8
+    ],
+    "op_margin_ttm_pct": 33.0,
+    "op_margin_ttm_1y_ago_pct": 32.0,
+    "fcf_ttm_usd": 136056000000,
+    "fcf_margin_ttm_pct": 28.4,
+    "fcf_ttm_1y_ago_usd": 98767000000,
+    "line": "выручка г/г 16% → 17% → 16% → 12% (ровно, но последний квартал слабее) · опер. маржа 33.0% против 32.0% год назад (растёт) · FCF $136.1B против $98.8B год назад"
    },
    "guidance": [
     {
@@ -69,14 +109,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 17404000000,
     "rev_yoy_pct": 10.3,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.37,
     "eps_yoy_pct": 2270.0,
     "eps_ttm": 5.81,
-    "price": 285.17,
-    "price_date": "2026-12-18",
-    "pe_ttm": 49.1,
-    "pe_ttm_1y_ago": 168.8,
+    "price": 292.62,
+    "price_date": "2026-12-24",
+    "pe_ttm": 50.4,
+    "pe_ttm_1y_ago": 174.2,
     "op_income_ttm": 21233000000,
     "ebitda_ttm": 22010000000,
     "debt_usd": 67002000000,
@@ -84,6 +125,45 @@
     "net_debt_usd": 56228000000,
     "net_debt_ebitda": 2.55,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     5.6,
+     8.4,
+     6.6,
+     9.1,
+     10.0,
+     12.4,
+     10.2,
+     10.3
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     -102.7,
+     -6.1,
+     -31.5,
+     -88.1,
+     null,
+     -46.0,
+     285.2,
+     2167.7
+    ],
+    "op_margin_ttm_pct": 32.2,
+    "op_margin_ttm_1y_ago_pct": 15.2,
+    "fcf_ttm_usd": 18872000000,
+    "fcf_margin_ttm_pct": 28.6,
+    "fcf_ttm_1y_ago_usd": 19684000000,
+    "line": "выручка г/г 10% → 12% → 10% → 10% (ровно) · опер. маржа 32.2% против 15.2% год назад (растёт) · FCF $18.9B против $19.7B год назад"
    },
    "guidance": [
     {
@@ -134,14 +214,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 237781000,
     "rev_yoy_pct": 11.3,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.21,
     "eps_yoy_pct": 45.8,
     "eps_ttm": 3.36,
-    "price": 106.0,
-    "price_date": "2026-12-18",
-    "pe_ttm": 31.5,
-    "pe_ttm_1y_ago": 19.2,
+    "price": 96.24,
+    "price_date": "2026-12-24",
+    "pe_ttm": 28.6,
+    "pe_ttm_1y_ago": 19.6,
     "op_income_ttm": 91746000,
     "ebitda_ttm": 109543000,
     "debt_usd": 14530000,
@@ -150,9 +231,45 @@
     "net_debt_ebitda": -1.61,
     "debt_tag": "parts"
    },
-   "flags": [
-    "P/E вырос 19.2 → 31.5 — цена обогнала прибыль"
-   ],
+   "trend": {
+    "rev_yoy_pct": [
+     -18.7,
+     -23.7,
+     -24.2,
+     -16.7,
+     -5.6,
+     3.3,
+     10.6,
+     11.3
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     null,
+     -44.6,
+     -38.3,
+     -46.5,
+     -31.3,
+     -67.8,
+     -25.8,
+     45.3
+    ],
+    "op_margin_ttm_pct": 10.3,
+    "op_margin_ttm_1y_ago_pct": 16.1,
+    "fcf_ttm_usd": 59934000,
+    "fcf_margin_ttm_pct": 6.7,
+    "fcf_ttm_1y_ago_usd": 124034000,
+    "line": "выручка г/г -6% → 3% → 11% → 11% (ускоряется) · опер. маржа 10.3% против 16.1% год назад (падает) · FCF $60M против $124M год назад"
+   },
    "guidance": [
     {
      "date": "2026-11-05",
@@ -200,13 +317,14 @@
     "rev_q_end": "2026-11-30",
     "rev_q_usd": 19436395000,
     "rev_yoy_pct": 3.7,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-11-30",
     "eps_gaap_diluted": 4.06,
     "eps_yoy_pct": 14.7,
     "eps_ttm": 14.08,
-    "price": 222.15,
-    "price_date": "2026-12-18",
-    "pe_ttm": 15.8,
+    "price": 225.76,
+    "price_date": "2026-12-24",
+    "pe_ttm": 16.0,
     "pe_ttm_1y_ago": 22.3,
     "op_income_ttm": 11869810000,
     "ebitda_ttm": 12454298000,
@@ -215,6 +333,45 @@
     "net_debt_usd": -5432421000,
     "net_debt_ebitda": -0.44,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     5.4,
+     7.7,
+     7.3,
+     6.0,
+     8.3,
+     5.6,
+     6.2,
+     3.7
+    ],
+    "quarters": [
+     "2025-02-28",
+     "2025-05-31",
+     "2025-08-31",
+     "2025-11-30",
+     "2026-02-28",
+     "2026-05-31",
+     "2026-08-31",
+     "2026-11-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     6.8,
+     13.7,
+     -16.1,
+     -3.0,
+     2.1,
+     6.4,
+     40.8,
+     10.3
+    ],
+    "op_margin_ttm_pct": 15.9,
+    "op_margin_ttm_1y_ago_pct": 14.4,
+    "fcf_ttm_usd": 10895910000,
+    "fcf_margin_ttm_pct": 14.6,
+    "fcf_ttm_1y_ago_usd": 11511594000,
+    "line": "выручка г/г 8% → 6% → 6% → 4% (ровно) · опер. маржа 15.9% против 14.4% год назад (растёт) · FCF $10.9B против $11.5B год назад"
    },
    "guidance": [
     {
@@ -250,12 +407,12 @@
      ]
     }
    ],
-   "next_earnings": "2027-03-17",
+   "next_earnings": "2027-03-18",
    "eps_surprises": [
     {
      "period": "2026-12-31",
      "actual": 4.06,
-     "estimate": 3.9838
+     "estimate": 3.9771
     },
     {
      "period": "2026-09-30",
@@ -279,14 +436,15 @@
     "rev_q_end": "2026-08-28",
     "rev_q_usd": 6760000000,
     "rev_yoy_pct": 12.9,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-08-28",
     "eps_gaap_diluted": 4.62,
     "eps_yoy_pct": 10.5,
     "eps_ttm": 17.91,
-    "price": 205.09,
-    "price_date": "2026-12-18",
-    "pe_ttm": 11.5,
-    "pe_ttm_1y_ago": 22.2,
+    "price": 209.3,
+    "price_date": "2026-12-24",
+    "pe_ttm": 11.7,
+    "pe_ttm_1y_ago": 22.0,
     "op_income_ttm": 9271000000,
     "ebitda_ttm": 10037000000,
     "debt_usd": 4766000000,
@@ -294,6 +452,45 @@
     "net_debt_usd": 407000000,
     "net_debt_ebitda": 0.04,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     11.1,
+     10.3,
+     10.6,
+     10.7,
+     10.5,
+     12.0,
+     12.7,
+     12.9
+    ],
+    "quarters": [
+     "2024-11-29",
+     "2025-02-28",
+     "2025-05-30",
+     "2025-08-29",
+     "2025-11-28",
+     "2026-02-27",
+     "2026-05-29",
+     "2026-08-28"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     13.5,
+     192.1,
+     7.5,
+     5.2,
+     10.3,
+     4.3,
+     1.2,
+     3.1
+    ],
+    "op_margin_ttm_pct": 35.7,
+    "op_margin_ttm_1y_ago_pct": 36.2,
+    "fcf_ttm_usd": 10592000000,
+    "fcf_margin_ttm_pct": 40.8,
+    "fcf_ttm_1y_ago_usd": 9599000000,
+    "line": "выручка г/г 10% → 12% → 13% → 13% (ровно) · опер. маржа 35.7% против 36.2% год назад (ровно) · FCF $10.6B против $9.6B год назад"
    },
    "guidance": [
     {
@@ -338,14 +535,15 @@
     "rev_q_end": "2026-09-26",
     "rev_q_usd": 13377000000,
     "rev_yoy_pct": 44.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-26",
     "eps_gaap_diluted": 1.46,
     "eps_yoy_pct": 94.7,
     "eps_ttm": 4.6,
-    "price": 512.84,
-    "price_date": "2026-12-18",
-    "pe_ttm": 111.5,
-    "pe_ttm_1y_ago": 99.5,
+    "price": 481.1,
+    "price_date": "2026-12-24",
+    "pe_ttm": 104.6,
+    "pe_ttm_1y_ago": 106.5,
     "op_income_ttm": 8050000000,
     "ebitda_ttm": 8314000000,
     "debt_usd": 7079000000,
@@ -354,8 +552,47 @@
     "net_debt_ebitda": -0.04,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     24.2,
+     35.9,
+     31.7,
+     35.6,
+     34.1,
+     37.8,
+     50.1,
+     44.7
+    ],
+    "quarters": [
+     "2024-12-28",
+     "2025-03-29",
+     "2025-06-28",
+     "2025-09-27",
+     "2025-12-27",
+     "2026-03-28",
+     "2026-06-27",
+     "2026-09-26"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     -27.7,
+     476.4,
+     229.1,
+     61.2,
+     213.5,
+     95.1,
+     163.4,
+     95.3
+    ],
+    "op_margin_ttm_pct": 17.7,
+    "op_margin_ttm_1y_ago_pct": 8.8,
+    "fcf_ttm_usd": 7056000000,
+    "fcf_margin_ttm_pct": 15.5,
+    "fcf_ttm_1y_ago_usd": 5448000000,
+    "line": "выручка г/г 34% → 38% → 50% → 45% (ускоряется, но последний квартал слабее) · опер. маржа 17.7% против 8.8% год назад (растёт) · FCF $7.1B против $5.4B год назад"
+   },
    "flags": [
-    "P/E 111.5 > 60"
+    "P/E 104.6 > 60"
    ],
    "guidance": [
     {
@@ -402,14 +639,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 10365000000,
     "rev_yoy_pct": 8.5,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 7.08,
     "eps_yoy_pct": 19.4,
     "eps_ttm": 17.25,
-    "price": 475.54,
-    "price_date": "2026-12-18",
+    "price": 476.44,
+    "price_date": "2026-12-24",
     "pe_ttm": 27.6,
-    "pe_ttm_1y_ago": 25.1,
+    "pe_ttm_1y_ago": 25.8,
     "op_income_ttm": 12610000000,
     "ebitda_ttm": 17092000000,
     "debt_usd": 54007000000,
@@ -417,6 +655,45 @@
     "net_debt_usd": 40817000000,
     "net_debt_ebitda": 2.39,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     10.9,
+     9.4,
+     9.4,
+     12.4,
+     8.6,
+     5.8,
+     9.5,
+     8.5
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     -18.3,
+     null,
+     92.0,
+     13.6,
+     112.6,
+     5.1,
+     65.9,
+     20.1
+    ],
+    "op_margin_ttm_pct": 32.4,
+    "op_margin_ttm_1y_ago_pct": 24.1,
+    "fcf_ttm_usd": 9581000000,
+    "fcf_margin_ttm_pct": 24.6,
+    "fcf_ttm_1y_ago_usd": 11539000000,
+    "line": "выручка г/г 9% → 6% → 10% → 8% (ровно) · опер. маржа 32.4% против 24.1% год назад (растёт) · FCF $9.6B против $11.5B год назад"
    },
    "guidance": [
     {
@@ -481,14 +758,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 201944000000,
     "rev_yoy_pct": 12.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.89,
     "eps_yoy_pct": -3.1,
     "eps_ttm": 12.37,
-    "price": 264.38,
-    "price_date": "2026-12-18",
-    "pe_ttm": 21.4,
-    "pe_ttm_1y_ago": 32.0,
+    "price": 274.21,
+    "price_date": "2026-12-24",
+    "pe_ttm": 22.2,
+    "pe_ttm_1y_ago": 32.8,
     "op_income_ttm": 104366000000,
     "ebitda_ttm": 183719000000,
     "debt_usd": 181267000000,
@@ -496,6 +774,45 @@
     "net_debt_usd": 125484000000,
     "net_debt_ebitda": 0.68,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     10.5,
+     8.6,
+     13.3,
+     13.4,
+     13.6,
+     16.6,
+     19.6,
+     12.1
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     88.3,
+     64.2,
+     34.7,
+     38.2,
+     5.9,
+     76.7,
+     244.9,
+     -2.4
+    ],
+    "op_margin_ttm_pct": 13.1,
+    "op_margin_ttm_1y_ago_pct": 11.0,
+    "fcf_ttm_usd": -46892000000,
+    "fcf_margin_ttm_pct": -5.9,
+    "fcf_ttm_1y_ago_usd": 10560000000,
+    "line": "выручка г/г 14% → 17% → 20% → 12% (ровно, но последний квартал слабее) · опер. маржа 13.1% против 11.0% год назад (растёт) · FCF -$46.9B против $10.6B год назад"
    },
    "flags": [
     "EPS г/г -3.1%"
@@ -577,16 +894,17 @@
     "rev_q_end": "2026-11-01",
     "rev_q_usd": 35442000000,
     "rev_yoy_pct": 96.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "rev_q_derived": true,
     "eps_q_end": "2026-11-01",
     "eps_gaap_diluted": 3.22,
     "eps_yoy_pct": 84.0,
     "eps_q_derived": true,
     "eps_ttm": 9.31,
-    "price": 391.05,
-    "price_date": "2026-12-18",
-    "pe_ttm": 42.0,
-    "pe_ttm_1y_ago": 69.2,
+    "price": 398.38,
+    "price_date": "2026-12-24",
+    "pe_ttm": 42.8,
+    "pe_ttm_1y_ago": 73.4,
     "op_income_ttm": 54742000000,
     "ebitda_ttm": 55411000000,
     "debt_usd": 57223000000,
@@ -594,6 +912,45 @@
     "net_debt_usd": 28599000000,
     "net_debt_ebitda": 0.52,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     24.7,
+     20.2,
+     22.0,
+     28.2,
+     29.5,
+     47.9,
+     85.5,
+     96.7
+    ],
+    "quarters": [
+     "2025-02-02",
+     "2025-05-04",
+     "2025-08-03",
+     "2025-11-02",
+     "2026-02-01",
+     "2026-05-03",
+     "2026-08-02",
+     "2026-11-01"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     315.3,
+     134.1,
+     null,
+     97.0,
+     33.5,
+     87.5,
+     216.1,
+     84.5
+    ],
+    "op_margin_ttm_pct": 51.4,
+    "op_margin_ttm_1y_ago_pct": 39.9,
+    "fcf_ttm_usd": 45281000000,
+    "fcf_margin_ttm_pct": 42.5,
+    "fcf_ttm_1y_ago_usd": 26914000000,
+    "line": "выручка г/г 30% → 48% → 86% → 97% (ускоряется) · опер. маржа 51.4% против 39.9% год назад (растёт) · FCF $45.3B против $26.9B год назад"
    },
    "guidance": [
     {
@@ -642,19 +999,135 @@
     }
    ]
   },
+  "BIIB": {
+   "edgar": {
+    "rev_q_end": "2026-09-30",
+    "rev_q_usd": 2804100000,
+    "rev_yoy_pct": 10.6,
+    "rev_tag": "Revenues",
+    "eps_q_end": "2026-09-30",
+    "eps_gaap_diluted": -0.14,
+    "eps_yoy_pct": -104.4,
+    "eps_ttm": 2.32,
+    "price": 304.43,
+    "price_date": "2026-12-24",
+    "pe_ttm": 131.2,
+    "pe_ttm_1y_ago": 16.1,
+    "op_income_ttm": 2477500000,
+    "ebitda_ttm": 3359300000,
+    "debt_usd": 7292000000,
+    "cash_usd": 1303900000,
+    "net_debt_usd": 5988100000,
+    "net_debt_ebitda": 1.78,
+    "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     2.9,
+     6.1,
+     7.3,
+     2.8,
+     -7.1,
+     1.9,
+     3.4,
+     10.6
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     6.8,
+     -38.9,
+     8.8,
+     20.1,
+     -118.3,
+     32.8,
+     -84.6,
+     -104.4
+    ],
+    "fcf_ttm_usd": 2070700000,
+    "fcf_margin_ttm_pct": 20.1,
+    "fcf_ttm_1y_ago_usd": 2304400000,
+    "line": "выручка г/г -7% → 2% → 3% → 11% (ускоряется) · FCF $2.1B против $2.3B год назад"
+   },
+   "flags": [
+    "P/E 131.2 > 60",
+    "P/E вырос 16.1 → 131.2 — цена обогнала прибыль",
+    "EPS г/г -104.4%"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm",
+     "snippets": [
+      "Underlying guidance $15.25 to $16.25 $15.85 to $16.85 $15.95 to $16.75",
+      "Expected approximate impact from acquired IPR&D, upfront and milestone charges -- ~($3.00) ~($3.20)",
+      "Expected dilution from the Apellis acquisition ~($0.85) ~($0.55)",
+      "Reported Guidance $15.25 to $16.25 $12.00 to $13.00 $12.20 to $13.00",
+      "Biogen expects combined Non-GAAP R&D expense and Non-GAAP SG&A expense to be approximately $4.95 billion for the full year 2026.",
+      "• Full year 2026 Non-GAAP diluted EPS guidance: Biogen raises the lower end of the reported range to $12.20 to $13.00 from $12.00 to $13.00 reflecting ongoing business strength and Apellis dilution favorability"
+     ]
+    },
+    {
+     "date": "2026-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000073/exhibit991-q22026pressrele.htm",
+     "snippets": [
+      "Underlying guidance $15.25 to $16.25 $15.25 to $16.25 $15.85 to $16.85 +$0.60",
+      "Approximate impact from acquired IPR&D and milestone charges -- ($1.00) ~($3.00) ~($2.00)",
+      "Expected dilution from the Apellis acquisition -- -- ~($0.85) ~($0.85)",
+      "Reported Guidance $15.25 to $16.25 $14.25 to $15.25 $12.00 to $13.00",
+      "Biogen expects combined Non-GAAP R&D expense and Non-GAAP SG&A expense to be between $2.65 billion and $2.70 billion for the second half of 2026.",
+      "As part of the option exercise, Biogen paid Ionis a $15 million one-time license fee recorded in acquired IPR&D upfront and milestone expense.",
+      "With the integration progressing well, Biogen expects approximately $0.85 dilution to Non-GAAP diluted EPS for full year 2026, driven largely by lower interest income and higher interest expense associated with the transaction financing, and remains on track for the transaction to be accretive to Non-GAAP diluted EPS in 2027."
+     ]
+    }
+   ],
+   "next_earnings": "2027-02-04",
+   "eps_surprises": [
+    {
+     "period": "2026-09-30",
+     "actual": 2.62,
+     "estimate": 2.0318
+    },
+    {
+     "period": "2026-06-30",
+     "actual": 3.6,
+     "estimate": 3.0062
+    },
+    {
+     "period": "2026-03-31",
+     "actual": 3.57,
+     "estimate": 2.8258
+    },
+    {
+     "period": "2025-12-31",
+     "actual": 1.99,
+     "estimate": 1.6464
+    }
+   ]
+  },
   "CEG": {
    "edgar": {
     "rev_q_end": "2026-06-30",
-    "rev_q_usd": 5843000000,
-    "rev_yoy_pct": 13.2,
+    "rev_q_usd": 7504000000,
+    "rev_yoy_pct": 23.0,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-06-30",
     "eps_gaap_diluted": 1.42,
     "eps_yoy_pct": -46.8,
     "eps_ttm": 10.26,
-    "price": 273.67,
-    "price_date": "2026-12-18",
-    "pe_ttm": 26.7,
-    "pe_ttm_1y_ago": 37.6,
+    "price": 280.65,
+    "price_date": "2026-12-24",
+    "pe_ttm": 27.4,
+    "pe_ttm_1y_ago": 38.0,
     "op_income_ttm": 4596000000,
     "ebitda_ttm": 8265000000,
     "debt_usd": 9053000000,
@@ -662,6 +1135,45 @@
     "net_debt_usd": 8356000000,
     "net_debt_ebitda": 1.01,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     7.2,
+     -7.1,
+     10.2,
+     11.4,
+     0.3,
+     12.9,
+     63.8,
+     23.0
+    ],
+    "quarters": [
+     "2024-09-30",
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     64.2,
+     null,
+     -86.6,
+     3.1,
+     -22.5,
+     -49.3,
+     1247.5,
+     -38.9
+    ],
+    "op_margin_ttm_pct": 14.7,
+    "op_margin_ttm_1y_ago_pct": 15.5,
+    "fcf_ttm_usd": 309000000,
+    "fcf_margin_ttm_pct": 1.0,
+    "fcf_ttm_1y_ago_usd": -2398000000,
+    "line": "выручка г/г 0% → 13% → 64% → 23% (ускоряется, но последний квартал слабее) · опер. маржа 14.7% против 15.5% год назад (ровно) · FCF $309M против -$2.4B год назад"
    },
    "flags": [
     "EPS г/г -46.8%"
@@ -711,12 +1223,37 @@
     "rev_q_end": "2025-12-31",
     "rev_q_usd": 744900000,
     "rev_yoy_pct": 5.9,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "rev_q_derived": true,
     "eps_q_end": "2025-12-31",
     "eps_gaap_diluted": 2.81,
     "eps_yoy_pct": 22.2,
     "eps_q_derived": true,
     "cash_usd": 1800000000
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     5.9
+    ],
+    "quarters": [
+     "2025-12-31"
+    ],
+    "net_income_yoy_pct": [
+     18.3
+    ],
+    "fcf_missing": {
+     "cfo_last": "2025-12-31",
+     "capex_last": "2025-12-31",
+     "payments_tags": [
+      "PaymentsForRepurchaseOfCommonStock",
+      "PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+      "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "PaymentsToAcquireMarketableSecurities",
+      "PaymentsToAcquirePropertyPlantAndEquipment",
+      "PaymentsToAcquireShortTermInvestments"
+     ]
+    },
+    "line": "выручка г/г 6% · FCF н/д"
    },
    "next_earnings": "2027-02-10",
    "eps_surprises": [
@@ -747,16 +1284,46 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 718001000,
     "rev_yoy_pct": 32.1,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.11,
     "eps_yoy_pct": 173.3,
     "eps_ttm": 1.14,
-    "price": 33.98,
-    "price_date": "2026-12-18",
+    "price": 34.01,
+    "price_date": "2026-12-24",
     "pe_ttm": 29.8,
     "op_income_ttm": 48040000,
     "ebitda_ttm": 79017000,
     "cash_usd": 636656000
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     37.5,
+     28.8,
+     25.5,
+     24.8,
+     26.8,
+     32.1
+    ],
+    "quarters": [
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -239937.9,
+     null,
+     null,
+     313.1,
+     null,
+     null
+    ],
+    "financial": true,
+    "line": "выручка г/г 26% → 25% → 27% → 32% (ускоряется) · маржа и FCF не применяются (финансы)"
    },
    "guidance": [
     {
@@ -821,6 +1388,7 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 1905000000,
     "rev_yoy_pct": 33.3,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.39,
     "eps_yoy_pct": 113.8,
@@ -828,6 +1396,29 @@
     "cash_usd": 184000000,
     "net_debt_usd": 2304000000,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     33.3
+    ],
+    "quarters": [
+     "2026-09-30"
+    ],
+    "net_income_yoy_pct": [
+     112.5
+    ],
+    "fcf_missing": {
+     "cfo_last": "2026-09-30",
+     "capex_last": "2026-09-30",
+     "payments_tags": [
+      "PaymentsForProceedsFromOtherInvestingActivities",
+      "PaymentsForRepurchaseOfCommonStock",
+      "PaymentsOfDividendsCommonStock",
+      "PaymentsOfDividendsMinorityInterest",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+     ]
+    },
+    "line": "выручка г/г 33% · FCF н/д"
    },
    "guidance": [
     {
@@ -892,14 +1483,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 1215582000,
     "rev_yoy_pct": -35.0,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.51,
     "eps_yoy_pct": 67.3,
     "eps_ttm": -2.74,
-    "price": 93.67,
-    "price_date": "2026-12-18",
+    "price": 101.72,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
-    "pe_ttm_1y_ago": 20.6,
+    "pe_ttm_1y_ago": 20.7,
     "op_income_ttm": 200513000,
     "ebitda_ttm": 465252000,
     "debt_usd": 6648778000,
@@ -907,6 +1499,41 @@
     "net_debt_usd": -1955013000,
     "net_debt_ebitda": -4.2,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     138.2,
+     24.2,
+     3.3,
+     55.1,
+     -21.6,
+     -30.5,
+     -18.5,
+     -35.0
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     371.0,
+     -94.4,
+     3852.7,
+     473.0,
+     -147.8,
+     -700.7,
+     -125.2,
+     66.2
+    ],
+    "financial": true,
+    "line": "выручка г/г -22% → -30% → -18% → -35% (ровно, но последний квартал слабее) · маржа и FCF не применяются (финансы)"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -936,7 +1563,7 @@
      ]
     }
    ],
-   "next_earnings": "2027-02-03",
+   "next_earnings": "2027-02-02",
    "eps_surprises": [
     {
      "period": "2026-09-30",
@@ -960,19 +1587,133 @@
     }
    ]
   },
+  "COR": {
+   "edgar": {
+    "rev_q_end": "2026-09-30",
+    "rev_q_usd": 88354530000,
+    "rev_yoy_pct": 5.5,
+    "rev_tag": "Revenues",
+    "rev_q_derived": true,
+    "eps_q_end": "2026-09-30",
+    "eps_gaap_diluted": 2.74,
+    "eps_yoy_pct": 257.5,
+    "eps_q_derived": true,
+    "eps_ttm": 17.95,
+    "price": 363.28,
+    "price_date": "2026-12-24",
+    "pe_ttm": 20.2,
+    "pe_ttm_1y_ago": 42.7,
+    "op_income_ttm": 3930065000,
+    "ebitda_ttm": 4975499000,
+    "debt_usd": 11266146000,
+    "cash_usd": 4880335000,
+    "net_debt_usd": 6385811000,
+    "net_debt_ebitda": 1.28,
+    "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     12.8,
+     10.3,
+     8.7,
+     5.9,
+     5.5,
+     3.8,
+     5.1,
+     5.5
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     -18.8,
+     70.6,
+     42.2,
+     -10144.5,
+     14.5,
+     128.6,
+     11.1,
+     null
+    ],
+    "op_margin_ttm_pct": 1.2,
+    "op_margin_ttm_1y_ago_pct": 0.8,
+    "fcf_ttm_usd": 3880666000,
+    "fcf_margin_ttm_pct": 1.2,
+    "fcf_ttm_1y_ago_usd": 3207139000,
+    "line": "выручка г/г 6% → 4% → 5% → 6% (ровно) · опер. маржа 1.2% против 0.8% год назад (ровно) · FCF $3.9B против $3.2B год назад"
+   },
+   "guidance": [
+    {
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000038/exhibit991-q42026.htm",
+     "snippets": [
+      "Fiscal Year 2026 Revenue of $337.4 Billion up 5.0 Percent.",
+      "Fiscal 2027 Adjusted Diluted EPS Expected to be in the Range of $19.40 to $19.75, reflecting growth of 8 percent to 10 percent",
+      "(NYSE: COR) today reported that in its fiscal year 2026 fourth quarter ended September 30, 2026, revenue increased 5.5 percent to $88.4 billion.",
+      "Revenue increased 5.0 percent to $337.4 billion for fiscal year 2026.",
+      "generally accepted accounting principles (GAAP), diluted earnings per share (EPS) was $2.71 for the fourth quarter of fiscal 2026, compared to $(1.75) in the prior year quarter.",
+      "For fiscal year 2026, diluted GAAP EPS increased 125.5 percent to $17.95 .",
+      "For fiscal year 2026, adjusted diluted EPS increased 12.3 percent to $17.97.",
+      "Operating income as a percentage of revenue was 1.03 percent in the fourth quarter of fiscal 2026 compared to 0.02 percent for the same period in the previous fiscal year.",
+      "• Interest Expense, Net: In the fourth quarter of fiscal 2026, net interest expense was $136.3 million, an increase of $58.5 million versus the prior year quarter primarily due to an increase in interest expense as a result of our issuance of senior notes and entering into variable-rate term loans to finance a portion of the February 2026 acquisition of OneOncology and a decrease in interest income.",
+      "• Income Tax Expense: Income tax expense was $258.1 million in the fourth quarter of fiscal 2026 compared to $146.0 million in the prior year quarter primarily due to discrete tax items, net expense in the current year quarter."
+     ]
+    },
+    {
+     "date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465926117576/tm2627778d1_ex99-1.htm",
+     "snippets": [
+      "diluted earnings per share (EPS) to be at least $17.90, which is at the high end of the previous range of $17.75 to $17.95.",
+      "Global Fortune 500 with more than $300 billion in annual revenue."
+     ]
+    }
+   ],
+   "next_earnings": "2027-02-02",
+   "eps_surprises": [
+    {
+     "period": "2026-09-30",
+     "actual": 4.66,
+     "estimate": 4.6255
+    },
+    {
+     "period": "2026-06-30",
+     "actual": 4.48,
+     "estimate": 4.3924
+    },
+    {
+     "period": "2026-03-31",
+     "actual": 4.75,
+     "estimate": 4.8599
+    },
+    {
+     "period": "2025-12-31",
+     "actual": 4.08,
+     "estimate": 4.0789
+    }
+   ]
+  },
   "COST": {
    "edgar": {
     "rev_q_end": "2026-11-22",
     "rev_q_usd": 75767000000,
     "rev_yoy_pct": 12.6,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-11-22",
     "eps_gaap_diluted": 5.66,
     "eps_yoy_pct": 25.8,
     "eps_ttm": 21.92,
-    "price": 1041.02,
-    "price_date": "2026-12-18",
-    "pe_ttm": 47.5,
-    "pe_ttm_1y_ago": 45.9,
+    "price": 1051.81,
+    "price_date": "2026-12-24",
+    "pe_ttm": 48.0,
+    "pe_ttm_1y_ago": 46.7,
     "op_income_ttm": 12142000000,
     "ebitda_ttm": 14880000000,
     "debt_usd": 6618000000,
@@ -980,6 +1721,45 @@
     "net_debt_usd": -15715000000,
     "net_debt_ebitda": -1.06,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     9.0,
+     8.0,
+     8.1,
+     8.3,
+     9.2,
+     11.6,
+     11.1,
+     12.6
+    ],
+    "quarters": [
+     "2025-02-16",
+     "2025-05-11",
+     "2025-08-31",
+     "2025-11-23",
+     "2026-02-15",
+     "2026-05-10",
+     "2026-08-30",
+     "2026-11-22"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     2.6,
+     13.2,
+     10.9,
+     11.3,
+     13.8,
+     15.2,
+     14.9,
+     25.6
+    ],
+    "op_margin_ttm_pct": 3.9,
+    "op_margin_ttm_1y_ago_pct": 3.8,
+    "fcf_ttm_usd": 9466000000,
+    "fcf_margin_ttm_pct": 3.0,
+    "fcf_ttm_1y_ago_usd": 9003000000,
+    "line": "выручка г/г 9% → 12% → 11% → 13% (ровно) · опер. маржа 3.9% против 3.8% год назад (ровно) · FCF $9.5B против $9.0B год назад"
    },
    "guidance": [
     {
@@ -993,7 +1773,7 @@
      "snippets": []
     }
    ],
-   "next_earnings": "2027-03-03",
+   "next_earnings": "2027-03-04",
    "eps_surprises": [
     {
      "period": "2026-12-31",
@@ -1022,18 +1802,58 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 1583419000,
     "rev_yoy_pct": 28.3,
+    "rev_tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 0.02,
     "eps_yoy_pct": 166.7,
     "eps_ttm": -0.31,
-    "price": 255.14,
-    "price_date": "2026-12-18",
+    "price": 259.64,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -71488000,
     "debt_usd": 746588000,
     "cash_usd": 5366651000,
     "net_debt_usd": -4620063000,
     "debt_tag": "parts"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     25.2,
+     19.8,
+     21.3,
+     22.2,
+     23.3,
+     25.6,
+     25.8,
+     28.3
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     -326.3,
+     -343.5,
+     -249.2,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "op_margin_ttm_pct": -1.2,
+    "op_margin_ttm_1y_ago_pct": -8.1,
+    "fcf_ttm_usd": 1796992000,
+    "fcf_margin_ttm_pct": 31.3,
+    "fcf_ttm_1y_ago_usd": 1173348000,
+    "line": "выручка г/г 23% → 26% → 26% → 28% (ровно) · опер. маржа -1.2% против -8.1% год назад (растёт) · FCF $1.8B против $1.2B год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)"
@@ -1101,14 +1921,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 10857000000,
     "rev_yoy_pct": 49.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 11.38,
     "eps_yoy_pct": 429.3,
     "eps_ttm": 19.74,
-    "price": 86.88,
-    "price_date": "2026-12-18",
-    "pe_ttm": 4.4,
-    "pe_ttm_1y_ago": 22.0,
+    "price": 88.26,
+    "price_date": "2026-12-24",
+    "pe_ttm": 4.5,
+    "pe_ttm_1y_ago": 21.8,
     "op_income_ttm": 4694000000,
     "ebitda_ttm": 5657000000,
     "debt_usd": 2774000000,
@@ -1116,6 +1937,45 @@
     "net_debt_usd": -559000000,
     "net_debt_ebitda": -0.1,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     273.1,
+     -9.3,
+     -13.5,
+     0.6,
+     -77.4,
+     11.8,
+     53.2,
+     49.7
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     null,
+     -101.3,
+     36.8,
+     null,
+     null,
+     null,
+     328.8,
+     400.0
+    ],
+    "op_margin_ttm_pct": 13.5,
+    "op_margin_ttm_1y_ago_pct": 1.4,
+    "fcf_ttm_usd": 3271000000,
+    "fcf_margin_ttm_pct": 9.4,
+    "fcf_ttm_1y_ago_usd": 676000000,
+    "line": "выручка г/г -77% → 12% → 53% → 50% (ускоряется, но последний квартал слабее) · опер. маржа 13.5% против 1.4% год назад (растёт) · FCF $3.3B против $676M год назад"
    },
    "guidance": [
     {
@@ -1158,18 +2018,56 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 14118000000,
     "rev_yoy_pct": 15.9,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.2,
     "eps_yoy_pct": 8.9,
     "eps_ttm": 8.66,
-    "price": 339.44,
-    "price_date": "2026-12-18",
-    "pe_ttm": 39.2,
-    "pe_ttm_1y_ago": 40.3,
+    "price": 360.12,
+    "price_date": "2026-12-24",
+    "pe_ttm": 41.6,
+    "pe_ttm_1y_ago": 42.3,
     "debt_usd": 19806000000,
     "cash_usd": 8764000000,
     "net_debt_usd": 11042000000,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     14.3,
+     10.9,
+     21.2,
+     23.8,
+     17.6,
+     24.7,
+     21.1,
+     15.9
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     19.5,
+     28.5,
+     60.2,
+     16.5,
+     33.8,
+     -3.7,
+     16.9,
+     6.1
+    ],
+    "fcf_ttm_usd": 8018000000,
+    "fcf_margin_ttm_pct": 15.3,
+    "fcf_ttm_1y_ago_usd": 6444000000,
+    "line": "выручка г/г 18% → 25% → 21% → 16% (ровно, но последний квартал слабее) · FCF $8.0B против $6.4B год назад"
    },
    "guidance": [
     {
@@ -1234,14 +2132,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 12642000000,
     "rev_yoy_pct": 26.8,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 4.81,
     "eps_yoy_pct": 193.3,
     "eps_ttm": 38.0,
-    "price": 817.66,
-    "price_date": "2026-12-18",
-    "pe_ttm": 21.5,
-    "pe_ttm_1y_ago": 104.1,
+    "price": 813.74,
+    "price_date": "2026-12-24",
+    "pe_ttm": 21.4,
+    "pe_ttm_1y_ago": 108.7,
     "op_income_ttm": 2827000000,
     "ebitda_ttm": 3544000000,
     "debt_usd": 63000000,
@@ -1249,6 +2148,45 @@
     "net_debt_usd": -16701000000,
     "net_debt_ebitda": -4.71,
     "debt_tag": "parts"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     5.1,
+     10.6,
+     11.1,
+     11.8,
+     3.8,
+     16.3,
+     21.9,
+     26.8
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     145.7,
+     null,
+     -60.3,
+     null,
+     657.0,
+     1768.1,
+     30.0,
+     185.6
+    ],
+    "op_margin_ttm_pct": 6.4,
+    "op_margin_ttm_1y_ago_pct": 3.7,
+    "fcf_ttm_usd": 17115000000,
+    "fcf_margin_ttm_pct": 38.9,
+    "fcf_ttm_1y_ago_usd": 2473000000,
+    "line": "выручка г/г 4% → 16% → 22% → 27% (ускоряется) · опер. маржа 6.4% против 3.7% год назад (растёт) · FCF $17.1B против $2.5B год назад"
    },
    "guidance": [
     {
@@ -1316,14 +2254,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 127577000000,
     "rev_yoy_pct": 24.7,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.12,
     "eps_yoy_pct": -26.1,
     "eps_ttm": 19.16,
-    "price": 278.61,
-    "price_date": "2026-12-18",
-    "pe_ttm": 14.5,
-    "pe_ttm_1y_ago": 30.0,
+    "price": 289.2,
+    "price_date": "2026-12-24",
+    "pe_ttm": 15.1,
+    "pe_ttm_1y_ago": 31.2,
     "op_income_ttm": 156976000000,
     "ebitda_ttm": 184971000000,
     "debt_usd": 49085000000,
@@ -1331,6 +2270,39 @@
     "net_debt_usd": -7249000000,
     "net_debt_ebitda": -0.04,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     13.8,
+     15.9,
+     18.0,
+     21.8,
+     24.2,
+     24.7
+    ],
+    "quarters": [
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     19.4,
+     33.0,
+     29.8,
+     81.2,
+     297.9,
+     -24.3
+    ],
+    "op_margin_ttm_pct": 33.3,
+    "op_margin_ttm_1y_ago_pct": 32.2,
+    "fcf_ttm_usd": 19747000000,
+    "fcf_margin_ttm_pct": 4.2,
+    "fcf_ttm_1y_ago_usd": 73552000000,
+    "line": "выручка г/г 18% → 22% → 24% → 25% (ускоряется) · опер. маржа 33.3% против 32.2% год назад (растёт) · FCF $19.7B против $73.6B год назад"
    },
    "flags": [
     "EPS г/г -26.1%"
@@ -1376,18 +2348,54 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 1424000000,
     "rev_yoy_pct": 11.8,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.51,
     "eps_yoy_pct": -16.4,
     "eps_ttm": 2.17,
-    "price": 73.14,
-    "price_date": "2026-12-18",
-    "pe_ttm": 33.7,
-    "pe_ttm_1y_ago": 48.6,
+    "price": 76.64,
+    "price_date": "2026-12-24",
+    "pe_ttm": 35.3,
+    "pe_ttm_1y_ago": 50.0,
     "debt_usd": 2660000000,
     "cash_usd": 5829000000,
     "net_debt_usd": -3169000000,
     "debt_tag": "parts"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     115.3,
+     50.0,
+     45.0,
+     100.0,
+     26.5,
+     15.1,
+     32.3,
+     11.8
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     2953.3,
+     114.0,
+     105.3,
+     270.7,
+     -34.0,
+     4.2,
+     45.3,
+     -15.8
+    ],
+    "financial": true,
+    "line": "выручка г/г 26% → 15% → 32% → 12% (ровно, но последний квартал слабее) · маржа и FCF не применяются (финансы)"
    },
    "flags": [
     "EPS г/г -16.4%"
@@ -1439,16 +2447,17 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 16004000000,
     "rev_yoy_pct": 9.3,
+    "rev_tag": "Revenues",
     "rev_q_derived": true,
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 0.83,
     "eps_yoy_pct": 0.0,
     "eps_q_derived": true,
     "eps_ttm": 2.61,
-    "price": 29.85,
-    "price_date": "2026-12-18",
-    "pe_ttm": 11.4,
-    "pe_ttm_1y_ago": 8.9,
+    "price": 32.94,
+    "price_date": "2026-12-24",
+    "pe_ttm": 12.6,
+    "pe_ttm_1y_ago": 8.8,
     "op_income_ttm": 3107000000,
     "ebitda_ttm": 4051000000,
     "debt_usd": 9318000000,
@@ -1456,6 +2465,45 @@
     "net_debt_usd": 4926000000,
     "net_debt_ebitda": 1.22,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     2.4,
+     3.3,
+     3.1,
+     4.2,
+     6.9,
+     9.0,
+     12.5,
+     9.3
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     -9.2,
+     -33.1,
+     19.2,
+     -12.3,
+     -3.5,
+     10.8,
+     -13.4,
+     -3.3
+    ],
+    "op_margin_ttm_pct": 5.1,
+    "op_margin_ttm_1y_ago_pct": 5.7,
+    "fcf_ttm_usd": 3185000000,
+    "fcf_margin_ttm_pct": 5.3,
+    "fcf_ttm_1y_ago_usd": 2800000000,
+    "line": "выручка г/г 7% → 9% → 12% → 9% (ровно, но последний квартал слабее) · опер. маржа 5.1% против 5.7% год назад (ровно) · FCF $3.2B против $2.8B год назад"
    },
    "guidance": [
     {
@@ -1520,16 +2568,56 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 947565000,
     "rev_yoy_pct": 17.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.67,
     "eps_yoy_pct": 438.7,
     "eps_ttm": 4.17,
-    "price": 160.56,
-    "price_date": "2026-12-18",
-    "pe_ttm": 38.5,
+    "price": 160.99,
+    "price_date": "2026-12-24",
+    "pe_ttm": 38.6,
     "op_income_ttm": 191396000,
     "ebitda_ttm": 360778000,
     "cash_usd": 1121342000
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     20.8,
+     15.7,
+     19.4,
+     20.9,
+     20.4,
+     23.4,
+     19.8,
+     17.1
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "замедляется",
+    "net_income_yoy_pct": [
+     null,
+     -467.3,
+     null,
+     103.0,
+     992.2,
+     null,
+     null,
+     401.8
+    ],
+    "op_margin_ttm_pct": 5.3,
+    "op_margin_ttm_1y_ago_pct": -1.7,
+    "fcf_ttm_usd": 842492000,
+    "fcf_margin_ttm_pct": 23.5,
+    "fcf_ttm_1y_ago_usd": 654987000,
+    "line": "выручка г/г 20% → 23% → 20% → 17% (замедляется) · опер. маржа 5.3% против -1.7% год назад (растёт) · FCF $842M против $655M год назад"
    },
    "guidance": [
     {
@@ -1585,14 +2673,15 @@
     "rev_q_end": "2026-09-26",
     "rev_q_usd": 16513000000,
     "rev_yoy_pct": 20.9,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-26",
     "eps_gaap_diluted": 0.6,
     "eps_yoy_pct": -33.3,
     "eps_ttm": -2.42,
-    "price": 58.8,
-    "price_date": "2026-12-18",
+    "price": 57.07,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
-    "pe_ttm_1y_ago": 1209.3,
+    "pe_ttm_1y_ago": 1205.3,
     "op_income_ttm": 1762000000,
     "ebitda_ttm": 13481000000,
     "debt_usd": 46585000000,
@@ -1600,6 +2689,45 @@
     "net_debt_usd": 24739000000,
     "net_debt_ebitda": 1.84,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -7.4,
+     -0.4,
+     0.2,
+     2.8,
+     -4.1,
+     7.2,
+     25.4,
+     20.9
+    ],
+    "quarters": [
+     "2024-12-28",
+     "2025-03-29",
+     "2025-06-28",
+     "2025-09-27",
+     "2025-12-27",
+     "2026-03-28",
+     "2026-06-27",
+     "2026-09-26"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     -104.7,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -18.3
+    ],
+    "op_margin_ttm_pct": 2.9,
+    "op_margin_ttm_1y_ago_pct": -4.5,
+    "fcf_ttm_usd": 3768000000,
+    "fcf_margin_ttm_pct": 6.3,
+    "fcf_ttm_1y_ago_usd": -8418000000,
+    "line": "выручка г/г -4% → 7% → 25% → 21% (ускоряется, но последний квартал слабее) · опер. маржа 2.9% против -4.5% год назад (растёт) · FCF $3.8B против -$8.4B год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -1668,14 +2796,15 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 4354000000,
     "rev_yoy_pct": 12.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 2.59,
     "eps_yoy_pct": 62.9,
     "eps_ttm": 17.57,
-    "price": 277.76,
-    "price_date": "2026-12-18",
-    "pe_ttm": 15.8,
-    "pe_ttm_1y_ago": 45.8,
+    "price": 284.41,
+    "price_date": "2026-12-24",
+    "pe_ttm": 16.2,
+    "pe_ttm_1y_ago": 46.2,
     "op_income_ttm": 6218000000,
     "ebitda_ttm": 6408000000,
     "debt_usd": 6922000000,
@@ -1683,6 +2812,45 @@
     "net_debt_usd": 2880000000,
     "net_debt_ebitda": 0.45,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     17.0,
+     15.1,
+     20.3,
+     18.3,
+     17.4,
+     10.4,
+     13.7,
+     12.1
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     33.4,
+     18.0,
+     null,
+     126.4,
+     47.1,
+     8.7,
+     -4.7,
+     55.8
+    ],
+    "op_margin_ttm_pct": 28.4,
+    "op_margin_ttm_1y_ago_pct": 26.7,
+    "fcf_ttm_usd": 9051000000,
+    "fcf_margin_ttm_pct": 41.3,
+    "fcf_ttm_1y_ago_usd": 6393000000,
+    "line": "выручка г/г 17% → 10% → 14% → 12% (ровно) · опер. маржа 28.4% против 26.7% год назад (растёт) · FCF $9.1B против $6.4B год назад"
    },
    "guidance": [
     {
@@ -1747,13 +2915,14 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 173831000,
     "rev_yoy_pct": 336.0,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.35,
     "eps_yoy_pct": 137.7,
     "eps_ttm": 1.41,
-    "price": 36.72,
-    "price_date": "2026-12-18",
-    "pe_ttm": 26.0,
+    "price": 31.02,
+    "price_date": "2026-12-24",
+    "pe_ttm": 22.0,
     "op_income_ttm": -1270456000,
     "ebitda_ttm": -1012953000,
     "debt_usd": 65610000,
@@ -1761,6 +2930,35 @@
     "net_debt_usd": -143844000,
     "net_debt_ebitda": "EBITDA ≤ 0",
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     91.8,
+     -0.2,
+     81.8,
+     221.5,
+     428.5,
+     754.7,
+     286.8,
+     336.0
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "замедляется, но последний квартал сильнее",
+    "op_margin_ttm_pct": -333.9,
+    "op_margin_ttm_1y_ago_pct": -604.5,
+    "fcf_ttm_usd": -688541000,
+    "fcf_margin_ttm_pct": -181.0,
+    "fcf_ttm_1y_ago_usd": -259326000,
+    "line": "выручка г/г 428% → 755% → 287% → 336% (замедляется, но последний квартал сильнее) · опер. маржа -333.9% против -604.5% год назад (растёт) · FCF -$689M против -$259M год назад"
    },
    "flags": [
     "EBITDA ≤ 0"
@@ -1823,17 +3021,57 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 3048700000,
     "rev_yoy_pct": 21.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 1.49,
     "eps_yoy_pct": -23.6,
     "eps_ttm": 8.26,
-    "price": 417.49,
-    "price_date": "2026-12-18",
-    "pe_ttm": 50.5,
-    "pe_ttm_1y_ago": 74.2,
+    "price": 438.28,
+    "price_date": "2026-12-24",
+    "pe_ttm": 53.1,
+    "pe_ttm_1y_ago": 76.2,
     "op_income_ttm": 3284100000,
     "ebitda_ttm": 3564100000,
     "cash_usd": 2978100000
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     25.2,
+     19.2,
+     21.4,
+     22.9,
+     18.8,
+     23.0,
+     18.5,
+     21.7
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал сильнее",
+    "net_income_yoy_pct": [
+     13.1,
+     28.2,
+     25.0,
+     24.7,
+     15.9,
+     17.6,
+     24.3,
+     -25.8
+    ],
+    "op_margin_ttm_pct": 28.4,
+    "op_margin_ttm_1y_ago_pct": 29.3,
+    "fcf_ttm_usd": 3598000000,
+    "fcf_margin_ttm_pct": 31.1,
+    "fcf_ttm_1y_ago_usd": 2271300000,
+    "line": "выручка г/г 19% → 23% → 18% → 22% (ровно, но последний квартал сильнее) · опер. маржа 28.4% против 29.3% год назад (ровно) · FCF $3.6B против $2.3B год назад"
    },
    "flags": [
     "EPS г/г -23.6%"
@@ -1892,13 +3130,14 @@
     "rev_q_end": "2026-09-27",
     "rev_q_usd": 25399000000,
     "rev_yoy_pct": 5.9,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-27",
     "eps_gaap_diluted": 0.09,
     "eps_yoy_pct": -95.8,
     "eps_ttm": 6.59,
-    "price": 254.11,
-    "price_date": "2026-12-18",
-    "pe_ttm": 38.6,
+    "price": 257.76,
+    "price_date": "2026-12-24",
+    "pe_ttm": 39.1,
     "pe_ttm_1y_ago": 20.1,
     "op_income_ttm": 21767000000,
     "ebitda_ttm": 29858000000,
@@ -1908,8 +3147,45 @@
     "net_debt_ebitda": 1.11,
     "debt_tag": "LongTermDebt"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     5.3,
+     2.4,
+     5.8,
+     6.8,
+     9.1,
+     9.9,
+     6.6,
+     5.9
+    ],
+    "quarters": [
+     "2024-12-29",
+     "2025-03-30",
+     "2025-06-29",
+     "2025-09-28",
+     "2025-12-28",
+     "2026-03-29",
+     "2026-06-28",
+     "2026-09-27"
+    ],
+    "rev_direction": "замедляется",
+    "net_income_yoy_pct": [
+     -15.3,
+     237.9,
+     18.2,
+     91.2,
+     49.1,
+     -52.4,
+     -0.1,
+     -95.9
+    ],
+    "fcf_ttm_usd": 20590000000,
+    "fcf_margin_ttm_pct": 20.7,
+    "fcf_ttm_1y_ago_usd": 19597000000,
+    "line": "выручка г/г 9% → 10% → 7% → 6% (замедляется) · FCF $20.6B против $19.6B год назад"
+   },
    "flags": [
-    "P/E вырос 20.1 → 38.6 — цена обогнала прибыль",
+    "P/E вырос 20.1 → 39.1 — цена обогнала прибыль",
     "EPS г/г -95.8%"
    ],
    "guidance": [
@@ -1957,14 +3233,15 @@
     "rev_q_end": "2026-10-30",
     "rev_q_usd": 22756000000,
     "rev_yoy_pct": 9.3,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-30",
     "eps_gaap_diluted": 2.98,
     "eps_yoy_pct": 3.5,
     "eps_ttm": 11.93,
-    "price": 218.2,
-    "price_date": "2026-12-18",
-    "pe_ttm": 18.3,
-    "pe_ttm_1y_ago": 20.5,
+    "price": 219.4,
+    "price_date": "2026-12-24",
+    "pe_ttm": 18.4,
+    "pe_ttm_1y_ago": 20.1,
     "op_income_ttm": 10386000000,
     "ebitda_ttm": 12985000000,
     "debt_usd": 39819000000,
@@ -1972,6 +3249,45 @@
     "net_debt_usd": 36391000000,
     "net_debt_ebitda": 2.8,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -0.3,
+     -2.0,
+     1.6,
+     3.2,
+     10.9,
+     10.3,
+     8.3,
+     9.3
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-05-02",
+     "2025-08-01",
+     "2025-10-31",
+     "2026-01-30",
+     "2026-05-01",
+     "2026-07-31",
+     "2026-10-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     10.2,
+     -6.5,
+     0.6,
+     -4.7,
+     -11.0,
+     -0.8,
+     0.0,
+     3.5
+    ],
+    "op_margin_ttm_pct": 11.2,
+    "op_margin_ttm_1y_ago_pct": 12.2,
+    "fcf_ttm_usd": 7990000000,
+    "fcf_margin_ttm_pct": 8.6,
+    "fcf_ttm_1y_ago_usd": 7050000000,
+    "line": "выручка г/г 11% → 10% → 8% → 9% (ровно) · опер. маржа 11.2% против 12.2% год назад (падает) · FCF $8.0B против $7.0B год назад"
    },
    "guidance": [
     {
@@ -2036,14 +3352,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 221347756,
     "rev_yoy_pct": 78.4,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 4.98,
     "eps_yoy_pct": 283.1,
     "eps_ttm": 11.23,
-    "price": 49.02,
-    "price_date": "2026-12-18",
-    "pe_ttm": 4.4,
-    "pe_ttm_1y_ago": 11.2,
+    "price": 50.09,
+    "price_date": "2026-12-24",
+    "pe_ttm": 4.5,
+    "pe_ttm_1y_ago": 10.8,
     "op_income_ttm": 493359747,
     "ebitda_ttm": 562267627,
     "debt_usd": 477345870,
@@ -2051,6 +3368,51 @@
     "net_debt_usd": -101428566,
     "net_debt_ebitda": -0.18,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -50.5,
+     -46.3,
+     -26.4,
+     50.5,
+     48.7,
+     102.0,
+     123.1,
+     78.4
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     -78.6,
+     -89.7,
+     -80.3,
+     487.4,
+     120.9,
+     897.9,
+     1271.6,
+     286.1
+    ],
+    "op_margin_ttm_pct": 72.3,
+    "op_margin_ttm_1y_ago_pct": 31.0,
+    "fcf_missing": {
+     "cfo_last": "2026-09-30",
+     "capex_last": "2023-06-30",
+     "payments_tags": [
+      "PaymentsForRepurchaseOfCommonStock",
+      "PaymentsOfDividends",
+      "PaymentsOfFinancingCosts"
+     ]
+    },
+    "line": "выручка г/г 49% → 102% → 123% → 78% (ускоряется, но последний квартал слабее) · опер. маржа 72.3% против 31.0% год назад (растёт) · FCF н/д"
    },
    "guidance": [
     {
@@ -2101,14 +3463,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 64601000000,
     "rev_yoy_pct": 26.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 3.83,
     "eps_yoy_pct": 264.8,
     "eps_ttm": 29.32,
-    "price": 712.46,
-    "price_date": "2026-12-18",
-    "pe_ttm": 24.3,
-    "pe_ttm_1y_ago": 29.4,
+    "price": 736.89,
+    "price_date": "2026-12-24",
+    "pe_ttm": 25.1,
+    "pe_ttm_1y_ago": 29.5,
     "op_income_ttm": 79380000000,
     "ebitda_ttm": 104300000000,
     "debt_usd": 83664000000,
@@ -2116,6 +3479,45 @@
     "net_debt_usd": 72442000000,
     "net_debt_ebitda": 0.69,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     20.6,
+     16.1,
+     21.6,
+     26.2,
+     23.8,
+     33.1,
+     28.0,
+     26.1
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     48.7,
+     34.6,
+     36.2,
+     -82.7,
+     9.3,
+     60.9,
+     -13.6,
+     264.0
+    ],
+    "op_margin_ttm_pct": 32.9,
+    "op_margin_ttm_1y_ago_pct": 43.2,
+    "fcf_ttm_usd": 28649000000,
+    "fcf_margin_ttm_pct": 11.9,
+    "fcf_ttm_1y_ago_usd": 44841000000,
+    "line": "выручка г/г 24% → 33% → 28% → 26% (ровно) · опер. маржа 32.9% против 43.2% год назад (падает) · FCF $28.6B против $44.8B год назад"
    },
    "guidance": [
     {
@@ -2174,14 +3576,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 56032000000,
     "rev_yoy_pct": 61.0,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 26.59,
     "eps_yoy_pct": 489.6,
     "eps_ttm": 51.12,
-    "price": 359.81,
-    "price_date": "2026-12-18",
-    "pe_ttm": 7.0,
-    "pe_ttm_1y_ago": 17.7,
+    "price": 366.14,
+    "price_date": "2026-12-24",
+    "pe_ttm": 7.2,
+    "pe_ttm_1y_ago": 17.5,
     "op_income_ttm": 21870000000,
     "ebitda_ttm": 25181000000,
     "debt_usd": 3311000000,
@@ -2189,6 +3592,45 @@
     "net_debt_usd": -9494000000,
     "net_debt_ebitda": -0.38,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -8.6,
+     -3.6,
+     -10.9,
+     -0.8,
+     -1.7,
+     8.5,
+     53.8,
+     61.0
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -74.4,
+     -107.9,
+     -19.7,
+     120.3,
+     313.7,
+     null,
+     322.5,
+     443.6
+    ],
+    "op_margin_ttm_pct": 12.5,
+    "op_margin_ttm_1y_ago_pct": 5.1,
+    "fcf_ttm_usd": 20842000000,
+    "fcf_margin_ttm_pct": 11.9,
+    "fcf_ttm_1y_ago_usd": 4276000000,
+    "line": "выручка г/г -2% → 8% → 54% → 61% (ускоряется) · опер. маржа 12.5% против 5.1% год назад (растёт) · FCF $20.8B против $4.3B год назад"
    },
    "guidance": [
     {
@@ -2216,7 +3658,7 @@
      ]
     }
    ],
-   "next_earnings": "2027-02-01",
+   "next_earnings": "2027-02-02",
    "eps_surprises": [
     {
      "period": "2026-09-30",
@@ -2245,22 +3687,60 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 18085000000,
     "rev_yoy_pct": 4.7,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 2.04,
     "eps_yoy_pct": -12.1,
     "eps_ttm": 0.98,
-    "price": 136.02,
-    "price_date": "2026-12-18",
-    "pe_ttm": 138.8,
-    "pe_ttm_1y_ago": 13.3,
+    "price": 138.86,
+    "price_date": "2026-12-24",
+    "pe_ttm": 141.7,
+    "pe_ttm_1y_ago": 14.1,
     "debt_usd": 53800000000,
     "cash_usd": 9550000000,
     "net_debt_usd": 44250000000,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     6.8,
+     -1.6,
+     -1.9,
+     3.7,
+     5.0,
+     4.9,
+     5.1,
+     4.7
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     null,
+     6.7,
+     -18.8,
+     83.2,
+     -20.8,
+     -183.5,
+     -130.2,
+     -12.4
+    ],
+    "fcf_ttm_usd": 14746000000,
+    "fcf_margin_ttm_pct": 21.9,
+    "fcf_ttm_1y_ago_usd": 13049000000,
+    "line": "выручка г/г 5% → 5% → 5% → 5% (ровно) · FCF $14.7B против $13.0B год назад"
+   },
    "flags": [
-    "P/E 138.8 > 60",
-    "P/E вырос 13.3 → 138.8 — цена обогнала прибыль",
+    "P/E 141.7 > 60",
+    "P/E вырос 14.1 → 141.7 — цена обогнала прибыль",
     "EPS г/г -12.1%"
    ],
    "guidance": [
@@ -2326,12 +3806,13 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 1313000000,
     "rev_yoy_pct": 29.2,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.38,
     "eps_yoy_pct": 174.5,
     "eps_ttm": -7.1,
-    "price": 240.76,
-    "price_date": "2026-12-18",
+    "price": 250.86,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -2930000000,
     "ebitda_ttm": -2691000000,
@@ -2340,6 +3821,45 @@
     "net_debt_usd": -604000000,
     "net_debt_ebitda": "EBITDA ≤ 0",
     "debt_tag": "parts"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -65.6,
+     -35.3,
+     -41.1,
+     -45.4,
+     -29.8,
+     260.2,
+     2.1,
+     29.2
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "замедляется, но последний квартал сильнее",
+    "net_income_yoy_pct": [
+     -616.1,
+     null,
+     null,
+     -1638.5,
+     null,
+     null,
+     null,
+     null
+    ],
+    "op_margin_ttm_pct": -116.0,
+    "op_margin_ttm_1y_ago_pct": -155.2,
+    "fcf_ttm_usd": -1970000000,
+    "fcf_margin_ttm_pct": -78.0,
+    "fcf_ttm_1y_ago_usd": -2653000000,
+    "line": "выручка г/г -30% → 260% → 2% → 29% (замедляется, но последний квартал сильнее) · опер. маржа -116.0% против -155.2% год назад (растёт) · FCF -$2.0B против -$2.7B год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -2399,14 +3919,15 @@
     "rev_q_end": "2026-12-03",
     "rev_q_usd": 63613000000,
     "rev_yoy_pct": 366.3,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-12-03",
     "eps_gaap_diluted": 41.19,
     "eps_yoy_pct": 795.4,
     "eps_ttm": 110.86,
-    "price": 806.37,
-    "price_date": "2026-12-18",
-    "pe_ttm": 7.3,
-    "pe_ttm_1y_ago": 23.6,
+    "price": 760.19,
+    "price_date": "2026-12-24",
+    "pe_ttm": 6.9,
+    "pe_ttm_1y_ago": 27.2,
     "op_income_ttm": 145967000000,
     "ebitda_ttm": 155853000000,
     "debt_usd": 2792000000,
@@ -2414,6 +3935,45 @@
     "net_debt_usd": -59701000000,
     "net_debt_ebitda": -0.38,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     38.3,
+     36.6,
+     46.0,
+     56.7,
+     196.3,
+     345.7,
+     379.3,
+     366.3
+    ],
+    "quarters": [
+     "2025-02-27",
+     "2025-05-29",
+     "2025-08-28",
+     "2025-11-27",
+     "2026-02-26",
+     "2026-05-28",
+     "2026-09-03",
+     "2026-12-03"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     99.6,
+     467.8,
+     260.9,
+     180.2,
+     770.8,
+     1398.3,
+     1077.8,
+     801.0
+    ],
+    "op_margin_ttm_pct": 79.7,
+    "op_margin_ttm_1y_ago_pct": 32.5,
+    "fcf_ttm_usd": 90979000000,
+    "fcf_margin_ttm_pct": 49.7,
+    "fcf_ttm_1y_ago_usd": 4652000000,
+    "line": "выручка г/г 196% → 346% → 379% → 366% (ускоряется, но последний квартал слабее) · опер. маржа 79.7% против 32.5% год назад (растёт) · FCF $91.0B против $4.7B год назад"
    },
    "guidance": [
     {
@@ -2454,7 +4014,7 @@
     {
      "period": "2026-12-31",
      "actual": 39.93,
-     "estimate": 39.3884
+     "estimate": 39.4917
     },
     {
      "period": "2026-09-30",
@@ -2478,18 +4038,56 @@
     "rev_q_end": "2026-08-31",
     "rev_q_usd": 11213000000,
     "rev_yoy_pct": -4.3,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-08-31",
     "eps_gaap_diluted": 0.48,
     "eps_yoy_pct": -2.0,
     "eps_ttm": 2.08,
-    "price": 31.75,
-    "price_date": "2026-12-18",
-    "pe_ttm": 15.3,
-    "pe_ttm_1y_ago": 33.7,
+    "price": 33.29,
+    "price_date": "2026-12-24",
+    "pe_ttm": 16.0,
+    "pe_ttm_1y_ago": 30.8,
     "debt_usd": 7942000000,
     "cash_usd": 6903000000,
     "net_debt_usd": 1039000000,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -7.7,
+     -9.3,
+     -12.0,
+     1.1,
+     0.6,
+     0.1,
+     -1.1,
+     -4.3
+    ],
+    "quarters": [
+     "2024-11-30",
+     "2025-02-28",
+     "2025-05-31",
+     "2025-08-31",
+     "2025-11-30",
+     "2026-02-28",
+     "2026-05-31",
+     "2026-08-31"
+    ],
+    "rev_direction": "замедляется",
+    "net_income_yoy_pct": [
+     -26.3,
+     -32.3,
+     -85.9,
+     -30.8,
+     -31.9,
+     -34.5,
+     406.6,
+     -2.1
+    ],
+    "fcf_ttm_usd": 2105000000,
+    "fcf_margin_ttm_pct": 4.6,
+    "fcf_ttm_1y_ago_usd": 3009000000,
+    "line": "выручка г/г 1% → 0% → -1% → -4% (замедляется) · FCF $2.1B против $3.0B год назад"
    },
    "flags": [
     "выручка г/г -4.3%",
@@ -2519,6 +4117,11 @@
    "next_earnings": "2027-03-29",
    "eps_surprises": [
     {
+     "period": "2026-12-31",
+     "actual": 0.37,
+     "estimate": 0.3835
+    },
+    {
      "period": "2026-09-30",
      "actual": 0.48,
      "estimate": 0.4364
@@ -2532,11 +4135,98 @@
      "period": "2026-03-31",
      "actual": 0.35,
      "estimate": 0.2848
+    }
+   ]
+  },
+  "NUE": {
+   "edgar": {
+    "rev_q_end": "2026-10-03",
+    "rev_q_usd": 11249000000,
+    "rev_yoy_pct": 32.0,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "eps_q_end": "2026-10-03",
+    "eps_gaap_diluted": 5.8,
+    "eps_yoy_pct": 120.5,
+    "eps_ttm": 15.71,
+    "price": 275.76,
+    "price_date": "2026-12-24",
+    "pe_ttm": 17.6,
+    "pe_ttm_1y_ago": 23.2,
+    "debt_usd": 4378559000,
+    "cash_usd": 3467000000,
+    "net_debt_usd": 911559000,
+    "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -8.2,
+     -3.8,
+     4.7,
+     14.5,
+     8.6,
+     21.3,
+     23.0,
+     32.0
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-04-05",
+     "2025-07-05",
+     "2025-10-04",
+     "2025-12-31",
+     "2026-04-04",
+     "2026-07-04",
+     "2026-10-03"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -63.4,
+     -81.5,
+     -6.5,
+     142.8,
+     31.7,
+     376.3,
+     91.7,
+     117.3
+    ],
+    "fcf_ttm_usd": 2658000000,
+    "fcf_margin_ttm_pct": 6.8,
+    "fcf_ttm_1y_ago_usd": -331000000,
+    "line": "выручка г/г 9% → 21% → 23% → 32% (ускоряется) · FCF $2.7B против -$331M год назад"
+   },
+   "guidance": [
+    {
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526432117/d129328dex991.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-07-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526318190/d468854dex991.htm",
+     "snippets": []
+    }
+   ],
+   "next_earnings": "2027-01-25",
+   "eps_surprises": [
+    {
+     "period": "2026-09-30",
+     "actual": 5.8,
+     "estimate": 5.9792
+    },
+    {
+     "period": "2026-06-30",
+     "actual": 4.84,
+     "estimate": 4.4227
+    },
+    {
+     "period": "2026-03-31",
+     "actual": 3.23,
+     "estimate": 2.8448
     },
     {
      "period": "2025-12-31",
-     "actual": 0.53,
-     "estimate": 0.3807
+     "actual": 1.73,
+     "estimate": 1.9291
     }
    ]
   },
@@ -2545,14 +4235,15 @@
     "rev_q_end": "2026-10-25",
     "rev_q_usd": 115844000000,
     "rev_yoy_pct": 103.2,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-10-25",
     "eps_gaap_diluted": 2.7,
     "eps_yoy_pct": 107.7,
     "eps_ttm": 9.31,
-    "price": 141.22,
-    "price_date": "2026-12-18",
+    "price": 141.83,
+    "price_date": "2026-12-24",
     "pe_ttm": 15.2,
-    "pe_ttm_1y_ago": 43.1,
+    "pe_ttm_1y_ago": 46.7,
     "op_income_ttm": 239089000000,
     "ebitda_ttm": 243279000000,
     "debt_usd": 32371000000,
@@ -2560,6 +4251,45 @@
     "net_debt_usd": 3282000000,
     "net_debt_ebitda": 0.01,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     77.9,
+     69.2,
+     55.6,
+     62.5,
+     73.2,
+     85.2,
+     105.9,
+     103.2
+    ],
+    "quarters": [
+     "2025-01-26",
+     "2025-04-27",
+     "2025-07-27",
+     "2025-10-26",
+     "2026-01-25",
+     "2026-04-26",
+     "2026-07-26",
+     "2026-10-25"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     79.8,
+     26.2,
+     59.2,
+     65.3,
+     94.5,
+     210.6,
+     125.9,
+     104.6
+    ],
+    "op_margin_ttm_pct": 66.1,
+    "op_margin_ttm_1y_ago_pct": 58.8,
+    "fcf_ttm_usd": 148723000000,
+    "fcf_margin_ttm_pct": 41.1,
+    "fcf_ttm_1y_ago_usd": 77324000000,
+    "line": "выручка г/г 73% → 85% → 106% → 103% (ускоряется) · опер. маржа 66.1% против 58.8% год назад (растёт) · FCF $148.7B против $77.3B год назад"
    },
    "guidance": [
     {
@@ -2645,17 +4375,119 @@
     }
    ]
   },
+  "OMC": {
+   "edgar": {
+    "rev_q_end": "2026-09-30",
+    "rev_q_usd": 6422800000,
+    "rev_yoy_pct": 59.1,
+    "rev_tag": "Revenues",
+    "eps_q_end": "2026-09-30",
+    "eps_gaap_diluted": 2.38,
+    "eps_yoy_pct": 36.0,
+    "eps_ttm": 1.03,
+    "price": 91.25,
+    "price_date": "2026-12-24",
+    "pe_ttm": 88.6,
+    "pe_ttm_1y_ago": 11.8,
+    "op_income_ttm": 1583200000,
+    "ebitda_ttm": 2181300000,
+    "debt_usd": 9334900000,
+    "cash_usd": 3796400000,
+    "net_debt_usd": 5538500000,
+    "net_debt_ebitda": 2.54,
+    "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     6.4,
+     1.6,
+     4.2,
+     4.0,
+     27.9,
+     69.2,
+     63.4,
+     59.1
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     5.2,
+     -9.7,
+     -21.5,
+     -11.6,
+     -310.1,
+     40.8,
+     127.0,
+     92.2
+    ],
+    "op_margin_ttm_pct": 6.4,
+    "op_margin_ttm_1y_ago_pct": 13.1,
+    "fcf_ttm_usd": 2863300000,
+    "fcf_margin_ttm_pct": 11.6,
+    "fcf_ttm_1y_ago_usd": 1668100000,
+    "line": "выручка г/г 28% → 69% → 63% → 59% (ускоряется, но последний квартал слабее) · опер. маржа 6.4% против 13.1% год назад (падает) · FCF $2.9B против $1.7B год назад"
+   },
+   "flags": [
+    "P/E 88.6 > 60",
+    "P/E вырос 11.8 → 88.6 — цена обогнала прибыль"
+   ],
+   "guidance": [
+    {
+     "date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/29989/000002998926000024/a2026q3earningsrelease.htm",
+     "snippets": []
+    },
+    {
+     "date": "2026-07-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/29989/000002998926000018/a2026q2earningsrelease.htm",
+     "snippets": []
+    }
+   ],
+   "next_earnings": "2027-02-16",
+   "eps_surprises": [
+    {
+     "period": "2026-09-30",
+     "actual": 2.73,
+     "estimate": 2.6567
+    },
+    {
+     "period": "2026-06-30",
+     "actual": 2.65,
+     "estimate": 2.6062
+    },
+    {
+     "period": "2026-03-31",
+     "actual": 1.9,
+     "estimate": 1.8665
+    },
+    {
+     "period": "2025-12-31",
+     "actual": 2.59,
+     "estimate": 2.6374
+    }
+   ]
+  },
   "OUST": {
    "edgar": {
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 59325000,
     "rev_yoy_pct": 50.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": -0.2,
     "eps_yoy_pct": 45.9,
     "eps_ttm": -0.65,
-    "price": 30.15,
-    "price_date": "2026-12-18",
+    "price": 28.91,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -57613000,
     "ebitda_ttm": -45845000,
@@ -2664,6 +4496,35 @@
     "net_debt_usd": -48477000,
     "net_debt_ebitda": "EBITDA ≤ 0",
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     23.1,
+     25.8,
+     29.9,
+     40.8,
+     106.6,
+     48.9,
+     55.9,
+     50.1
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "замедляется",
+    "op_margin_ttm_pct": -25.6,
+    "op_margin_ttm_1y_ago_pct": -73.2,
+    "fcf_ttm_usd": -97446000,
+    "fcf_margin_ttm_pct": -43.4,
+    "fcf_ttm_1y_ago_usd": -31683000,
+    "line": "выручка г/г 107% → 49% → 56% → 50% (замедляется) · опер. маржа -25.6% против -73.2% год назад (растёт) · FCF -$97M против -$32M год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -2690,12 +4551,12 @@
     {
      "period": "2026-09-30",
      "actual": -0.2,
-     "estimate": -0.2499
+     "estimate": -0.2448
     },
     {
      "period": "2026-06-30",
      "actual": -0.27,
-     "estimate": -0.2754
+     "estimate": -0.2601
     },
     {
      "period": "2026-03-31",
@@ -2714,14 +4575,15 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 3445000000,
     "rev_yoy_pct": 39.2,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 0.57,
     "eps_yoy_pct": 21.3,
     "eps_ttm": 0.57,
-    "price": 487.45,
-    "price_date": "2026-12-18",
-    "pe_ttm": 855.2,
-    "pe_ttm_1y_ago": 117.6,
+    "price": 500.95,
+    "price_date": "2026-12-24",
+    "pe_ttm": 878.9,
+    "pe_ttm_1y_ago": 118.5,
     "op_income_ttm": 482000000,
     "ebitda_ttm": 1595000000,
     "debt_usd": 1991500000,
@@ -2730,9 +4592,48 @@
     "net_debt_ebitda": -0.38,
     "debt_tag": "LongTermDebt"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     14.3,
+     15.3,
+     15.9,
+     15.7,
+     14.9,
+     31.1,
+     34.5,
+     39.2
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -84.7,
+     -6.0,
+     -29.0,
+     -4.8,
+     61.8,
+     -167.6,
+     -211.2,
+     44.3
+    ],
+    "op_margin_ttm_pct": 3.9,
+    "op_margin_ttm_1y_ago_pct": 13.2,
+    "fcf_ttm_usd": 4268000000,
+    "fcf_margin_ttm_pct": 34.3,
+    "fcf_ttm_1y_ago_usd": 3690000000,
+    "line": "выручка г/г 15% → 31% → 34% → 39% (ускоряется) · опер. маржа 3.9% против 13.2% год назад (падает) · FCF $4.3B против $3.7B год назад"
+   },
    "flags": [
-    "P/E 855.2 > 60",
-    "P/E вырос 117.6 → 855.2 — цена обогнала прибыль"
+    "P/E 878.9 > 60",
+    "P/E вырос 118.5 → 878.9 — цена обогнала прибыль"
    ],
    "guidance": [
     {
@@ -2797,14 +4698,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 2313411000,
     "rev_yoy_pct": 95.9,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.44,
     "eps_yoy_pct": 144.4,
     "eps_ttm": 1.42,
-    "price": 204.26,
-    "price_date": "2026-12-18",
-    "pe_ttm": 143.8,
-    "pe_ttm_1y_ago": 442.1,
+    "price": 208.16,
+    "price_date": "2026-12-24",
+    "pe_ttm": 146.6,
+    "pe_ttm_1y_ago": 462.3,
     "op_income_ttm": 3326241000,
     "ebitda_ttm": 3355290000,
     "debt_usd": 0,
@@ -2813,8 +4715,47 @@
     "net_debt_ebitda": -1.08,
     "debt_tag": "parts"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     36.0,
+     39.3,
+     48.0,
+     62.8,
+     70.0,
+     84.7,
+     92.8,
+     95.9
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -15.4,
+     102.8,
+     143.6,
+     231.4,
+     670.4,
+     306.7,
+     225.0,
+     137.2
+    ],
+    "op_margin_ttm_pct": 45.6,
+    "op_margin_ttm_1y_ago_pct": 21.8,
+    "fcf_ttm_usd": 4053956000,
+    "fcf_margin_ttm_pct": 55.6,
+    "fcf_ttm_1y_ago_usd": 1793789000,
+    "line": "выручка г/г 70% → 85% → 93% → 96% (ускоряется) · опер. маржа 45.6% против 21.8% год назад (растёт) · FCF $4.1B против $1.8B год назад"
+   },
    "flags": [
-    "P/E 143.8 > 60"
+    "P/E 146.6 > 60"
    ],
    "guidance": [
     {
@@ -2878,12 +4819,13 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 1572000000,
     "rev_yoy_pct": 15.6,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": -0.32,
     "eps_yoy_pct": 13.5,
     "eps_ttm": -1.38,
-    "price": 71.85,
-    "price_date": "2026-12-18",
+    "price": 77.61,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -1165342000,
     "ebitda_ttm": -909522000,
@@ -2892,6 +4834,35 @@
     "net_debt_usd": 96370000,
     "net_debt_ebitda": "EBITDA ≤ 0",
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     31.8,
+     29.2,
+     21.0,
+     48.0,
+     43.1,
+     39.3,
+     35.9,
+     15.6
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "замедляется",
+    "op_margin_ttm_pct": -19.8,
+    "op_margin_ttm_1y_ago_pct": -25.0,
+    "fcf_ttm_usd": 1568380000,
+    "fcf_margin_ttm_pct": 26.6,
+    "fcf_ttm_1y_ago_usd": 1166631000,
+    "line": "выручка г/г 43% → 39% → 36% → 16% (замедляется) · опер. маржа -19.8% против -25.0% год назад (растёт) · FCF $1.6B против $1.2B год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -2949,12 +4920,13 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 461514000,
     "rev_yoy_pct": 31.8,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": -0.23,
     "eps_yoy_pct": 28.1,
     "eps_ttm": -1.18,
-    "price": 131.25,
-    "price_date": "2026-12-18",
+    "price": 142.82,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -265324000,
     "ebitda_ttm": -216544000,
@@ -2963,6 +4935,45 @@
     "net_debt_usd": -111888000,
     "net_debt_ebitda": "EBITDA ≤ 0",
     "debt_tag": "parts"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     47.5,
+     48.7,
+     51.2,
+     48.3,
+     46.3,
+     39.0,
+     37.9,
+     31.8
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "замедляется",
+    "net_income_yoy_pct": [
+     null,
+     null,
+     null,
+     null,
+     -74.8,
+     null,
+     null,
+     null
+    ],
+    "op_margin_ttm_pct": -16.0,
+    "op_margin_ttm_1y_ago_pct": -31.7,
+    "fcf_ttm_usd": 324716000,
+    "fcf_margin_ttm_pct": 19.6,
+    "fcf_ttm_1y_ago_usd": 256784000,
+    "line": "выручка г/г 46% → 39% → 38% → 32% (замедляется) · опер. маржа -16.0% против -31.7% год назад (растёт) · FCF $325M против $257M год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -3031,12 +5042,13 @@
     "rev_q_end": "2026-10-02",
     "rev_q_usd": 11031000000,
     "rev_yoy_pct": 377.9,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 52.6,
     "eps_yoy_pct": 6913.3,
     "eps_ttm": 125.12,
-    "price": 92.32,
-    "price_date": "2026-12-18",
+    "price": 87.46,
+    "price_date": "2026-12-24",
     "pe_ttm": 0.7,
     "op_income_ttm": 20993000000,
     "ebitda_ttm": 21149000000,
@@ -3045,6 +5057,45 @@
     "net_debt_usd": -5136000000,
     "net_debt_ebitda": -0.24,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     12.7,
+     -0.6,
+     8.0,
+     22.6,
+     61.2,
+     251.0,
+     371.6,
+     377.9
+    ],
+    "quarters": [
+     "2024-12-27",
+     "2025-03-28",
+     "2025-06-27",
+     "2025-10-03",
+     "2026-01-02",
+     "2026-04-03",
+     "2026-07-03",
+     "2026-10-02"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     null,
+     -7259.3,
+     -119.2,
+     -46.9,
+     672.1,
+     null,
+     null,
+     7133.0
+    ],
+    "op_margin_ttm_pct": 72.5,
+    "op_margin_ttm_1y_ago_pct": -19.2,
+    "fcf_ttm_usd": 17365000000,
+    "fcf_margin_ttm_pct": 59.9,
+    "fcf_ttm_1y_ago_usd": 516000000,
+    "line": "выручка г/г 61% → 251% → 372% → 378% (ускоряется) · опер. маржа 72.5% против -19.2% год назад (растёт) · FCF $17.4B против $516M год назад"
    },
    "guidance": [
     {
@@ -3105,20 +5156,56 @@
   "SOFI": {
    "edgar": {
     "rev_q_end": "2026-09-30",
-    "rev_q_usd": 163396000,
-    "rev_yoy_pct": 4.2,
+    "rev_q_usd": 1385099000,
+    "rev_yoy_pct": 44.0,
+    "rev_tag": "RevenuesNetOfInterestExpense",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.18,
     "eps_yoy_pct": 63.6,
     "eps_ttm": 0.56,
-    "price": 13.13,
-    "price_date": "2026-12-18",
-    "pe_ttm": 23.4,
-    "pe_ttm_1y_ago": 46.9,
+    "price": 13.36,
+    "price_date": "2026-12-24",
+    "pe_ttm": 23.9,
+    "pe_ttm_1y_ago": 49.1,
     "debt_usd": 3862925000,
     "cash_usd": 2809582000,
     "net_debt_usd": 1053343000,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     19.3,
+     19.7,
+     42.8,
+     37.9,
+     39.6,
+     42.6,
+     42.5,
+     44.0
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     593.9,
+     -19.2,
+     458.9,
+     129.5,
+     -47.8,
+     134.4,
+     61.0,
+     72.9
+    ],
+    "financial": true,
+    "line": "выручка г/г 40% → 43% → 42% → 44% (ровно) · маржа и FCF не применяются (финансы)"
    },
    "guidance": [
     {
@@ -3182,14 +5269,15 @@
     "rev_q_end": "2026-10-02",
     "rev_q_usd": 4233000000,
     "rev_yoy_pct": 61.0,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 7.59,
     "eps_yoy_pct": 212.3,
     "eps_ttm": 19.07,
-    "price": 613.57,
-    "price_date": "2026-12-18",
-    "pe_ttm": 32.2,
-    "pe_ttm_1y_ago": 37.4,
+    "price": 601.03,
+    "price_date": "2026-12-24",
+    "pe_ttm": 31.5,
+    "pe_ttm_1y_ago": 36.6,
     "op_income_ttm": 5464000000,
     "ebitda_ttm": 5744000000,
     "debt_usd": 2383000000,
@@ -3197,6 +5285,45 @@
     "net_debt_usd": 1125000000,
     "net_debt_ebitda": 0.2,
     "debt_tag": "DebtLongtermAndShorttermCombinedAmount"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     49.5,
+     30.5,
+     29.5,
+     21.3,
+     21.5,
+     44.1,
+     48.5,
+     61.0
+    ],
+    "quarters": [
+     "2024-12-27",
+     "2025-03-28",
+     "2025-06-27",
+     "2025-10-03",
+     "2026-01-02",
+     "2026-04-03",
+     "2026-07-03",
+     "2026-10-02"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     null,
+     1260.0,
+     -4.9,
+     80.0,
+     76.5,
+     120.0,
+     165.2,
+     220.8
+    ],
+    "op_margin_ttm_pct": 39.6,
+    "op_margin_ttm_1y_ago_pct": 22.8,
+    "fcf_ttm_usd": 4157000000,
+    "fcf_margin_ttm_pct": 30.1,
+    "fcf_ttm_1y_ago_usd": 1218000000,
+    "line": "выручка г/г 22% → 44% → 48% → 61% (ускоряется) · опер. маржа 39.6% против 22.8% год назад (растёт) · FCF $4.2B против $1.2B год назад"
    },
    "guidance": [
     {
@@ -3253,14 +5380,15 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 32322000000,
     "rev_yoy_pct": 5.3,
+    "rev_tag": "Revenues",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.12,
     "eps_yoy_pct": -90.7,
     "eps_ttm": 1.85,
-    "price": 23.62,
-    "price_date": "2026-12-18",
-    "pe_ttm": 12.8,
-    "pe_ttm_1y_ago": 7.9,
+    "price": 24.44,
+    "price_date": "2026-12-24",
+    "pe_ttm": 13.2,
+    "pe_ttm_1y_ago": 8.0,
     "op_income_ttm": 23579000000,
     "ebitda_ttm": 43617000000,
     "debt_usd": 134718000000,
@@ -3269,8 +5397,56 @@
     "net_debt_ebitda": 2.84,
     "debt_tag": "LongTermDebt"
    },
+   "trend": {
+    "rev_yoy_pct": [
+     0.9,
+     2.0,
+     3.5,
+     1.6,
+     3.6,
+     2.9,
+     2.3,
+     5.3
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно, но последний квартал сильнее",
+    "net_income_yoy_pct": [
+     86.5,
+     26.3,
+     25.1,
+     null,
+     -7.2,
+     -12.0,
+     2.8,
+     -90.4
+    ],
+    "op_margin_ttm_pct": 18.3,
+    "op_margin_ttm_1y_ago_pct": 19.0,
+    "fcf_missing": {
+     "cfo_last": "2026-09-30",
+     "capex_last": "2026-09-30",
+     "payments_tags": [
+      "PaymentsForProceedsFromInvestments",
+      "PaymentsForProceedsFromOtherInvestingActivities",
+      "PaymentsForRepurchaseOfCommonStock",
+      "PaymentsOfDividendsCommonStock",
+      "PaymentsToAcquireBusinessesNetOfCashAcquired",
+      "PaymentsToAcquireProductiveAssets"
+     ]
+    },
+    "line": "выручка г/г 4% → 3% → 2% → 5% (ровно, но последний квартал сильнее) · опер. маржа 18.3% против 19.0% год назад (ровно) · FCF н/д"
+   },
    "flags": [
-    "P/E вырос 7.9 → 12.8 — цена обогнала прибыль",
+    "P/E вырос 8.0 → 13.2 — цена обогнала прибыль",
     "EPS г/г -90.7%"
    ],
    "guidance": [
@@ -3314,14 +5490,15 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 27067000000,
     "rev_yoy_pct": 7.1,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": 2.65,
     "eps_yoy_pct": 75.5,
     "eps_ttm": 10.76,
-    "price": 166.83,
-    "price_date": "2026-12-18",
-    "pe_ttm": 15.5,
-    "pe_ttm_1y_ago": 12.0,
+    "price": 157.95,
+    "price_date": "2026-12-24",
+    "pe_ttm": 14.7,
+    "pe_ttm_1y_ago": 11.7,
     "op_income_ttm": 6747000000,
     "ebitda_ttm": 9955000000,
     "debt_usd": 14398000000,
@@ -3329,6 +5506,45 @@
     "net_debt_usd": 9934000000,
     "net_debt_ebitda": 1.0,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     -3.1,
+     -2.8,
+     -0.9,
+     -1.6,
+     -1.5,
+     6.7,
+     5.3,
+     7.1
+    ],
+    "quarters": [
+     "2025-02-01",
+     "2025-05-03",
+     "2025-08-02",
+     "2025-11-01",
+     "2026-01-31",
+     "2026-05-02",
+     "2026-08-01",
+     "2026-10-31"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     -20.2,
+     10.0,
+     -21.6,
+     -19.3,
+     -5.2,
+     -24.6,
+     100.7,
+     75.8
+    ],
+    "op_margin_ttm_pct": 6.2,
+    "op_margin_ttm_1y_ago_pct": 4.9,
+    "fcf_ttm_usd": 4157000000,
+    "fcf_margin_ttm_pct": 3.8,
+    "fcf_ttm_1y_ago_usd": 3009000000,
+    "line": "выручка г/г -2% → 7% → 5% → 7% (ускоряется) · опер. маржа 6.2% против 4.9% год назад (растёт) · FCF $4.2B против $3.0B год назад"
    },
    "guidance": [
     {
@@ -3416,12 +5632,13 @@
     "rev_q_end": "2026-09-30",
     "rev_q_usd": 3420000000,
     "rev_yoy_pct": 9.7,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-09-30",
     "eps_gaap_diluted": 0.45,
     "eps_yoy_pct": 159.2,
     "eps_ttm": -1.26,
-    "price": 97.35,
-    "price_date": "2026-12-18",
+    "price": 96.82,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": 283000000,
     "ebitda_ttm": 549000000,
@@ -3430,6 +5647,45 @@
     "net_debt_usd": 1761000000,
     "net_debt_ebitda": 3.21,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     0.2,
+     0.0,
+     5.0,
+     8.1,
+     6.9,
+     7.4,
+     7.5,
+     9.7
+    ],
+    "quarters": [
+     "2024-12-31",
+     "2025-03-31",
+     "2025-06-30",
+     "2025-09-30",
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "rev_direction": "ровно",
+    "net_income_yoy_pct": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -106.7,
+     null
+    ],
+    "op_margin_ttm_pct": 2.1,
+    "op_margin_ttm_1y_ago_pct": -1.5,
+    "fcf_ttm_usd": 602000000,
+    "fcf_margin_ttm_pct": 4.6,
+    "fcf_ttm_1y_ago_usd": 429000000,
+    "line": "выручка г/г 7% → 7% → 8% → 10% (ровно) · опер. маржа 2.1% против -1.5% год назад (растёт) · FCF $602M против $429M год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
@@ -3476,19 +5732,59 @@
     "rev_q_end": "2026-10-02",
     "rev_q_usd": 4381000000,
     "rev_yoy_pct": 55.5,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-02",
     "eps_gaap_diluted": 4.63,
     "eps_yoy_pct": 50.8,
     "eps_ttm": 25.79,
-    "price": 365.1,
-    "price_date": "2026-12-18",
-    "pe_ttm": 14.2,
-    "pe_ttm_1y_ago": 25.5,
+    "price": 359.77,
+    "price_date": "2026-12-24",
+    "pe_ttm": 13.9,
+    "pe_ttm_1y_ago": 26.1,
     "op_income_ttm": 5707000000,
     "debt_usd": 1052000000,
     "cash_usd": 1314000000,
     "net_debt_usd": -262000000,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     76.2,
+     30.9,
+     30.0,
+     27.4,
+     25.2,
+     45.5,
+     43.8,
+     55.5
+    ],
+    "quarters": [
+     "2024-12-27",
+     "2025-03-28",
+     "2025-06-27",
+     "2025-10-03",
+     "2026-01-02",
+     "2026-04-03",
+     "2026-07-03",
+     "2026-10-02"
+    ],
+    "rev_direction": "ускоряется",
+    "net_income_yoy_pct": [
+     null,
+     285.2,
+     623.1,
+     139.8,
+     210.1,
+     516.3,
+     1033.0,
+     50.5
+    ],
+    "op_margin_ttm_pct": 39.4,
+    "op_margin_ttm_1y_ago_pct": 27.6,
+    "fcf_ttm_usd": 4289000000,
+    "fcf_margin_ttm_pct": 29.6,
+    "fcf_ttm_1y_ago_usd": 1940000000,
+    "line": "выручка г/г 25% → 46% → 44% → 56% (ускоряется) · опер. маржа 39.4% против 27.6% год назад (растёт) · FCF $4.3B против $1.9B год назад"
    },
    "guidance": [
     {
@@ -3560,12 +5856,13 @@
     "rev_q_end": "2026-10-31",
     "rev_q_usd": 949326000,
     "rev_yoy_pct": 20.5,
+    "rev_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
     "eps_q_end": "2026-10-31",
     "eps_gaap_diluted": -0.17,
     "eps_yoy_pct": -142.9,
     "eps_ttm": -0.49,
-    "price": 284.45,
-    "price_date": "2026-12-18",
+    "price": 289.42,
+    "price_date": "2026-12-24",
     "pe_ttm": "убыток TTM",
     "op_income_ttm": -130147000,
     "ebitda_ttm": 24042000,
@@ -3574,6 +5871,45 @@
     "net_debt_usd": -46445000,
     "net_debt_ebitda": -1.93,
     "debt_tag": "LongTermDebt"
+   },
+   "trend": {
+    "rev_yoy_pct": [
+     23.4,
+     22.6,
+     21.3,
+     25.5,
+     25.9,
+     25.4,
+     24.9,
+     20.5
+    ],
+    "quarters": [
+     "2025-01-31",
+     "2025-04-30",
+     "2025-07-31",
+     "2025-10-31",
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "rev_direction": "ровно, но последний квартал слабее",
+    "net_income_yoy_pct": [
+     null,
+     -121.6,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "op_margin_ttm_pct": -3.7,
+    "op_margin_ttm_1y_ago_pct": -4.7,
+    "fcf_ttm_usd": 855539000,
+    "fcf_margin_ttm_pct": 24.3,
+    "fcf_ttm_1y_ago_usd": 924860000,
+    "line": "выручка г/г 26% → 25% → 25% → 20% (ровно, но последний квартал слабее) · опер. маржа -3.7% против -4.7% год назад (растёт) · FCF $856M против $925M год назад"
    },
    "flags": [
     "убыток за 12 мес (P/E не считается)",
