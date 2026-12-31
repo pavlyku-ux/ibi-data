@@ -1,0 +1,46 @@
+name: IBI fetch
+
+on:
+  schedule:
+    - cron: "7 3 * * 2-6"   # Tue-Sat 03:07 UTC = 05:07 Israel winter / 06:07 summer
+  workflow_dispatch:         # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ibi-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Asia/Jerusalem
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Download prices
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+        run: python3 -u ibi_fetch_mac.py --no-push
+
+      - name: Commit and push
+        run: |
+          sed -i '1s/(mac backup)/(github)/' data/_status.txt
+          git config user.name "ibi-fetch"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -q -m "data: github run $(date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs || exit 1
+          done
+          exit 1
+
+      - name: Fail if some tickers are missing
+        run: |
+          if grep FAIL data/_status.txt; then exit 1; fi
+          echo "All tickers OK"
